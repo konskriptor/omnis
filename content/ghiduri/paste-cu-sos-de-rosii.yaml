@@ -1,0 +1,37 @@
+rezumat: 'Sosul se face cât fierb pastele. Secretul e apa în care au fiert: un polonic leagă tot.'
+timp: 25 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- La scurs, aburul arde. Pune strecurătoarea în chiuvetă și toarnă departe de tine.
+materiale:
+- 400 g de paste, 4 litri de apă, 2 linguri rase de sare
+- 1 conservă de roșii de 400 g
+- 2 căței de usturoi, 3 linguri de ulei de măsline, busuioc sau oregano
+pasi:
+- titlu: Pune apa la fiert
+  text: Multă, cu capac. Sarea când dă în clocot.
+- titlu: Începe sosul
+  text: Usturoiul feliat în ulei, la foc mic, un minut. Să miroasă, nu să se rumenească.
+- titlu: Pune roșiile
+  text: Zdrobite, cu sare. Fierbe încet 15 minute.
+- titlu: Fierbe pastele
+  text: Amestecă în primul minut. Gustă cu 2 minute înainte de timpul de pe pungă.
+- titlu: Păstrează apa
+  text: Scoate o cană din apa pastelor înainte să scurgi.
+- titlu: Unește
+  text: Pastele în sos, cu un polonic de apă, 1-2 minute pe foc.
+greseli:
+- Pui ulei în apa de fiert. Nu ajută, iar sosul alunecă de pe paste.
+- Clătești pastele. Pierzi amidonul care leagă sosul.
+intrebari:
+- i: Sosul e prea acru.
+  r: Un praf de zahăr sau o bucățică de unt, la sfârșit.
+- i: Cât țin pastele gătite?
+  r: 3-4 zile la frigider, puse la rece în cel mult 2 ore.
+surse:
+- nume: USDA FSIS – Păstrarea mâncării gătite
+  url: https://www.fsis.usda.gov/es/node/3288
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: 'Din cămară: în loc de roșii, o conservă de ton sau de năut, cu usturoi, ulei și lămâie.'

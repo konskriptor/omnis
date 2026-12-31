@@ -1,0 +1,39 @@
+rezumat: O măsură de orez cu bob lung la 1,5-2 măsuri de apă, 15-18 minute cu capac, apoi 10 minute fără foc.
+timp: 35 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Orezul fiert nu se lasă la cald pe masă. Face o toxină care nu dispare la încălzire.
+materiale:
+- 1 cană de orez cu bob lung
+- 1,5-2 căni de apă sau supă
+- 1 lingură de ulei sau unt, sare
+- 'Pentru pilaf: 1 ceapă, 1 morcov'
+pasi:
+- titlu: Spală
+  text: În apă rece, până nu mai e tulbure. Scurge bine.
+- titlu: Pentru pilaf, călește
+  text: Ceapa și morcovul mărunt, apoi orezul, 2-3 minute, până lucește.
+- titlu: Adaugă apa
+  text: Cu sare. Dă în clocot și amestecă o singură dată.
+- titlu: Foc foarte mic
+  text: Cu capac, 15-18 minute. Nu ridica, nu amesteca.
+- titlu: Lasă-l
+  text: 10 minute fără foc, tot acoperit. Apoi desfă-l cu furculița.
+greseli:
+- Amesteci mereu. Iese lipicios.
+- Lași oala pe aragaz peste noapte. Aruncă orezul, chiar dacă miroase bine.
+intrebari:
+- i: Cum păstrez ce rămâne?
+  r: Răcește-l repede, întins pe o tavă, ideal într-o oră. La frigider o zi, apoi încălzit o singură dată, până iese abur din tot.
+surse:
+- nume: Food Standards Scotland – Orezul gătit
+  url: https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice
+  limba: en
+- nume: Food Network – Cum fierbi orezul
+  url: https://www.foodnetwork.com/how-to/packages/help-around-the-kitchen/photos/how-to-make-perfect-rice
+  limba: en
+- nume: Love and Lemons – Orez pe aragaz
+  url: https://www.loveandlemons.com/how-to-cook-rice/comment-page-1/
+  limba: en
+planb: Nu îți iese cu măsura? Fierbe-l ca pe paste, în multă apă cu sare, gustă de la minutul 12 și scurge-l.

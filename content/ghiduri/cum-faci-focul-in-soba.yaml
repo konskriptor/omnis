@@ -23,11 +23,17 @@ pasi:
 - titlu: Reglează
   text: Micșorează aerul când arde bine. Flacăra trebuie să fie vie, nu înecată.
 - titlu: Cenușa
-  text: În vas de metal cu capac, afară, departe de lemn. Poate ține jar și trei zile.
+  text: În vas de metal cu capac, afară, la cel puțin 3 metri de casă. Jarul din cenușă poate mocni zile întregi.
 greseli:
 - Usuci rufe pe sobă.
 - Arzi lemn ud. Face funingine, iar funinginea ia foc.
 surse:
+- nume: EPA, Learn Before You Burn Wood
+  url: https://epa.gov/burnwise/learn-you-burn-wood-what-you-can-do
+  limba: en
+- nume: Pompierii din Lawrence, Fireplace & Wood Stove Safety
+  url: https://lawrenceks.gov/fire_medical/fireplace-wood-stove-safety
+  limba: en
 - nume: CDC, Carbon Monoxide Poisoning Basics
   url: https://www.cdc.gov/carbon-monoxide/about/index.html
   limba: en

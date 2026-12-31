@@ -27,7 +27,10 @@ greseli:
 - Cumperi cea mai ieftină baterie fără marcă.
 - Arunci bateria veche la gunoi. Se duce la colectare.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: iFixit, What to do with a swollen battery
+  url: https://www.ifixit.com/Wiki/What_to_do_with_a_swollen_battery
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Laptopul merge direct din priză cu bateria scoasă? La multe modele da. E o soluție provizorie bună.
 maimult:
 - nume: iFixit, ghiduri de reparații cu poze

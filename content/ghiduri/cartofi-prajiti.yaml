@@ -1,0 +1,51 @@
+rezumat: 'Prăjiți de două ori ies crocanți: întâi la 150 de grade, pauză, apoi la 175. Uleiul nu se lasă nicio clipă singur.'
+timp: 1 oră, din care 20 de minute de lucru
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Uleiul scoate fum? Stinge focul imediat. Urmează flacăra.
+- 'A luat foc: acoperă cu un capac, stinge aragazul dacă ajungi fără risc, nu muta oala. NICIODATĂ apă. Lasă capacul până se răcește.'
+- 'Focul nu se stinge sau trece de oală: ieșiți, închide ușa și sună la 112.'
+materiale:
+- 1 kg de cartofi, ulei de floarea-soarelui
+- Oală adâncă, plină cel mult pe jumătate
+- Capac potrivit, ținut la îndemână, termometru de bucătărie
+pasi:
+- titlu: Taie
+  text: Bețe egale, cam cât degetul mic la grosime.
+- titlu: Spală de amidon
+  text: Ține-i în apă rece cel puțin 30 de minute.
+- titlu: Usucă foarte bine
+  text: Cu prosop curat. Apa face uleiul să sară și să dea pe dinafară.
+- titlu: Prima prăjire
+  text: Ulei la 150 de grade, porții mici, 6-7 minute. Trebuie să fie moi, nu rumeni.
+- titlu: Pauză
+  text: Scoate-i pe grătar sau hârtie, 30 de minute.
+- titlu: A doua prăjire
+  text: Ulei la 175 de grade, 3-4 minute, până sunt aurii. Nu maronii.
+- titlu: Sare la sfârșit
+  text: Imediat ce ies, cât sunt fierbinți.
+greseli:
+- Pui prea mulți deodată. Uleiul se răcește și cartofii ies moi și uleioși.
+- Torni uleiul vechi în chiuvetă. Înfundă țeava. Pune-l rece într-o sticlă și du-l la colectare.
+- Ții cartofii cruzi la frigider. Se îndulcesc și se înnegresc la prăjit.
+intrebari:
+- i: Nu am termometru.
+  r: Pune un singur cartof. Dacă face bule mici și liniștite, e bun pentru prima prăjire. Dacă scoate fum, e mult prea fierbinte.
+- i: De câte ori folosesc uleiul?
+  r: De câteva ori, strecurat și ținut la rece. Aruncă-l dacă e închis la culoare, miroase sau face spumă.
+surse:
+- nume: Well Seasoned Studio – Cartofi prăjiți de două ori
+  url: https://www.wellseasonedstudio.com/twice-fried-french-fries/
+  limba: en
+- nume: Pompierii din West Sussex – Siguranța în bucătărie
+  url: https://www.westsussex.gov.uk/living/emergencies/fire_and_rescue_service/home_safety/kitchen_safety.aspx
+  limba: en
+- nume: Pompierii din Los Angeles – Siguranța la gătit
+  url: https://lafd.org/cooking-safety
+  limba: en
+- nume: Universitatea Illinois – Incendii în bucătărie
+  url: https://extension.illinois.edu/food-safety/kitchen-fires
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: 'Mai sigur și cu mai puțin ulei: la cuptor, un singur strat, 2 linguri de ulei la kilogram, 220 de grade, 35-40 de minute, întorși o dată.'

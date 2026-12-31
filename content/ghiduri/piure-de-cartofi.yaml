@@ -1,0 +1,38 @@
+rezumat: Cartofi făinoși porniți în apă rece, lapte cald și unt. Zdrobiți cu mâna, niciodată cu blenderul.
+timp: 35 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- La scurs, aburul arde. Înclină oala cu gura departe de tine.
+materiale:
+- 1 kg de cartofi făinoși
+- 100-200 ml de lapte cald, 50 g de unt
+- Sare
+pasi:
+- titlu: Taie
+  text: Curăță-i și taie-i în bucăți egale, de 3-4 cm.
+- titlu: Pornește la rece
+  text: Acoperă cu apă rece și sare. Așa fierb la fel peste tot.
+- titlu: Fierbe
+  text: Foc mic după ce dă în clocot, 15-20 de minute, până intră cuțitul fără efort.
+- titlu: Usucă
+  text: Scurge și pune oala un minut pe foc mic, ca să iasă aburul.
+- titlu: Zdrobește
+  text: Întâi cu untul, apoi pune laptele cald puțin câte puțin, până e cum îți place.
+greseli:
+- Folosești blenderul. Amidonul se întinde și piureul se face clei.
+- Pui lapte rece. Răcește piureul și îl îngreunează.
+intrebari:
+- i: Ce fac cu ce rămâne?
+  r: În 2 ore la frigider. A doua zi îl amesteci cu un ou și puțină făină și faci chiftele.
+surse:
+- nume: Canadian Food Focus – Piure clasic
+  url: https://canadianfoodfocus.org/recipes/classic-mashed-potatoes/
+  limba: en
+- nume: Food Network – Piure de cartofi
+  url: https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-make-mashed-potatoes
+  limba: en
+- nume: Arla – Piure de cartofi
+  url: https://www.arlafoods.co.uk/recipes/mashed-potatoes
+  limba: en
+planb: 'De post: în loc de lapte și unt, pune din apa în care au fiert și ulei de măsline.'

@@ -1,0 +1,48 @@
+rezumat: 'Pui legumele după cât fierb: întâi rădăcinoasele, apoi cartofii, la urmă ce e moale. Borșul și verdeața, la sfârșit.'
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Oala plină și fierbinte se duce cu două mâini și mănuși. Ține copiii departe de aragaz.
+materiale:
+- 2 morcovi, 1 ceapă mare, 1 păstârnac, o felie de țelină, 1 ardei
+- 3-4 cartofi, 1 dovlecel sau o mână de fasole verde
+- 200 ml suc de roșii, 200 ml borș, 2 linguri de ulei
+- 2 litri de apă, sare, leuștean
+pasi:
+- titlu: Taie legumele
+  text: Bucăți mici și egale, ca să fiarbă la fel. Ține-le în grămezi separate.
+- titlu: Călește ușor
+  text: Ceapa, morcovul, păstârnacul și țelina în ulei, 5 minute la foc mic, cu puțină sare.
+- titlu: Adaugă apa
+  text: 2 litri de apă fierbinte. Fierbe la foc mic 15 minute.
+- titlu: Pune restul
+  text: Cartofii, ardeiul și dovlecelul sau fasolea verde. Încă 15-20 de minute, până intră furculița ușor.
+- titlu: Acrește
+  text: Fierbe borșul separat și ia-i spuma. Pune întâi sucul de roșii, apoi borșul, puțin câte puțin, și gustă. Mai dă 10 minute.
+- titlu: Termină
+  text: Stinge focul, pune leușteanul tocat și lasă 10 minute cu capac.
+greseli:
+- Pui roșiile sau borșul de la început. Acreala ține cartofii tari.
+- Fierbi în clocote mari. Legumele se sfarmă și zeama se tulbură.
+- Lași oala pe aragaz până a doua zi. În cel mult 2 ore pune ciorba la frigider, în vase puțin adânci.
+intrebari:
+- i: Cât ține la frigider?
+  r: 3-4 zile. La încălzit, adu-o din nou la fiert.
+- i: Cum fac ciorba cu carne?
+  r: Fierbe întâi carnea, singură, la foc mic și ia spuma. Pune legumele când carnea e aproape moale.
+surse:
+- nume: BZI – Ciorbă de vită cu legume
+  url: https://www.bzi.ro/ciorba-de-vita-cu-legume-reteta-cu-un-gust-autentic-foarte-usor-de-preparat-5270402
+  limba: ro
+- nume: BZI – Ciorbă de legume, sfaturi
+  url: https://www.bzi.ro/reteta-ciorba-de-legume-secretul-unei-ciorbe-facute-ca-la-carte-4005272
+  limba: ro
+- nume: USDA FSIS – Păstrarea mâncării gătite
+  url: https://www.fsis.usda.gov/es/node/3288
+  limba: en
+- nume: USDA – Reîncălzirea mâncării
+  url: https://www.usda.gov/node/15671
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: 'Fără borș: zeamă de varză, zeamă de lămâie sau puțin oțet, tot la sfârșit și după gust.'

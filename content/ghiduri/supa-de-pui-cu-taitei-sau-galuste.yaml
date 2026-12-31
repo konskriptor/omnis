@@ -1,0 +1,48 @@
+rezumat: 'Pui în apă rece, foc mic și spumă luată des. Așa iese limpede. Găluștele: la un ou, tot atâta griș.'
+timp: 1 oră și jumătate
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu spăla puiul la chiuvetă. Stropii duc microbii prin bucătărie. Spală-te pe mâini și spală tocătorul după el.
+- Puiul e gata la 74 de grade în partea cea mai groasă, fără carne roz.
+materiale:
+- 1 kg de pui cu os (pulpe, aripi, spate)
+- 2,5 litri de apă, 2 morcovi, 1 ceapă, 1 păstârnac, o felie de țelină
+- 100 g de tăiței sau, pentru găluște, 1 ou și cam 70 g de griș
+- Sare, pătrunjel
+pasi:
+- titlu: Pornește la rece
+  text: Puiul în apă rece, cu o linguriță de sare. Dă-l la foc mic.
+- titlu: Ia spuma
+  text: De câte ori se strânge. Nu lăsa să clocotească tare, se tulbură.
+- titlu: Pune legumele
+  text: Întregi sau tăiate mare. Fierbe încet, cam o oră, până se desprinde carnea de os.
+- titlu: Strecoară
+  text: Scoate carnea și legumele, strecoară zeama și pune-o la loc pe foc.
+- titlu: Cu tăiței
+  text: Fierbe-i în supă cât scrie pe pungă. Cei de casă sunt gata în câteva minute.
+- titlu: Sau cu găluște
+  text: Bate oul cu sare, pune grișul treptat, lasă 10 minute. Ia cu lingura udă și pune în supa care abia fierbe. 10 minute, apoi stinge și lasă 10 minute cu capac.
+- titlu: Termină
+  text: Pune carnea și morcovul înapoi, cu pătrunjel tocat.
+greseli:
+- Prea mult griș. Găluștele ies tari ca piatra.
+- Fierbi tăițeii în toată supa și o păstrezi. A doua zi au băut zeama. Fierbe-i separat.
+intrebari:
+- i: Cât ține?
+  r: 3-4 zile la frigider sau 3-4 luni la congelator, fără tăiței. Încălzește până fierbe.
+surse:
+- nume: BZI – Găluște, rețeta simplă
+  url: https://www.bzi.ro/cum-se-fac-galustele-reteta-cea-mai-simpla-pe-care-trebuie-sa-o-stie-orice-gospodina-4217534
+  limba: ro
+- nume: BZI – Supă și ciorbă de pui cu tăiței
+  url: https://www.bzi.ro/ciorba-de-pui-cu-legume-reteta-ardeleneasca-ce-trebuie-incercata-5346707
+  limba: ro
+- nume: USDA FSIS – Păstrarea mâncării gătite
+  url: https://www.fsis.usda.gov/es/node/3288
+  limba: en
+- nume: USDA – Reîncălzirea mâncării
+  url: https://www.usda.gov/node/15671
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Dacă nu știi cât griș să pui, încearcă întâi o singură gălușcă. Dacă se desface, mai adaugă puțin griș.

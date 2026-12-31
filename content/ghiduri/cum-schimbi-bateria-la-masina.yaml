@@ -27,5 +27,10 @@ greseli:
 - Pui baterie obișnuită la o mașină cu Start-Stop.
 - Inversezi bornele. Arzi electronica.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: The AA, How to replace a car battery
+  url: https://www.theaa.com/breakdown-cover/advice/how-to-replace-a-car-battery
+  limba: en
+- nume: ClickMechanic, How to Change a Car Battery
+  url: https://www.clickmechanic.com/blog/how-to-change-a-car-battery/
+  limba: en
 planb: Mașină nouă, cu management de baterie? Bateria trebuie înregistrată cu testerul. Multe magazine montează gratuit.

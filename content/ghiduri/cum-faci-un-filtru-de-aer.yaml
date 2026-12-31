@@ -3,7 +3,7 @@ timp: 20 de minute
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
-- Nu-l lăsa pornit nesupravegheat și nu acoperi motorul. Ventilator nou, nedeteriorat.
+- Nu-l lăsa pornit nesupravegheat și nu acoperi motorul. Ventilator fabricat după 2012, nedeteriorat, fără prelungitor.
 - Nu oprește monoxidul de carbon și gazele.
 materiale:
 - Ventilator pătrat sau rotund, de podea
@@ -26,5 +26,10 @@ greseli:
 - Pui filtrul invers.
 - Folosești filtru gros pe un ventilator slab și abia mai trage.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: EPA, Research on DIY Air Cleaners
+  url: https://www.epa.gov/air-research/research-diy-air-cleaners-reduce-wildfire-smoke-indoors
+  limba: en
+- nume: EPA, How to Create a Cleaner Air Room at Home
+  url: https://www.epa.gov/wildfires/how-create-cleaner-air-room-home
+  limba: en
 planb: Pe fum de la incendii, stai într-o singură cameră, cu cârpe umede la uși, și pornește filtrul acolo.

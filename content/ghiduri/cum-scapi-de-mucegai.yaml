@@ -6,7 +6,7 @@ pericole:
 - Mască FFP2, mănuși și geam deschis. Copiii, gravidele și astmaticii stau în altă cameră.
 - Nu amesteca niciodată clorul cu oțet, acid sau amoniac. Iese gaz toxic.
 materiale:
-- Soluție antimucegai sau alcool de 70%
+- Apă cu detergent și o perie
 - Cârpe de unică folosință, găleată, sac
 - Termometru cu higrometru
 pasi:
@@ -15,7 +15,7 @@ pasi:
 - titlu: Nu-l freca uscat
   text: Umezește-l întâi, ca să nu împrăștie spori.
 - titlu: Curăță
-  text: Șterge cu soluția aleasă, din margine spre mijloc. Lasă cât scrie pe etichetă și șterge din nou.
+  text: Freacă suprafețele tari cu apă și detergent, din margine spre mijloc, apoi usucă-le complet. Soluțiile care omoară mucegaiul nu sunt necesare de obicei.
 - titlu: Aruncă
   text: Cârpele, tapetul și gips-cartonul pătrunse, în sac închis.
 - titlu: Usucă
@@ -26,5 +26,10 @@ greseli:
 - Vopsești direct peste mucegai.
 - Lași geamul rabatat toată ziua iarna. Răcești peretele și apare condens.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: EPA, A Brief Guide to Mold, Moisture and Your Home
+  url: https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+  limba: en
+- nume: EPA, Mold Cleanup in Your Home
+  url: https://www.epa.gov/mold/mold-cleanup-your-home
+  limba: en
 planb: Pată mai mare de un metru pătrat sau care revine? Cheamă un specialist să găsească sursa apei.

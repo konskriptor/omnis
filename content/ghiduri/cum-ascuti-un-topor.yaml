@@ -8,6 +8,8 @@ materiale:
 - Pilă lată, menghină, piatră de ascuțit
 - Marker, ochelari, mănuși
 pasi:
+- titlu: Verifică-l
+  text: Dacă capul are crăpături, nu-l mai folosi.
 - titlu: Fixează-l
   text: Lama în sus, prinsă bine, cu lemn între fălci.
 - titlu: Colorează tăișul
@@ -24,5 +26,10 @@ greseli:
 - Folosești polizorul prea mult. Oțelul devine albastru și moale.
 - Faci tăișul prea subțire și se ciobește în noduri.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: US Forest Service, întreținerea și ascuțirea topoarelor
+  url: https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm05232810/page05.htm
+  limba: en
+- nume: Bob Vila, How to Sharpen an Axe
+  url: https://www.bobvila.com/articles/how-to-sharpen-an-axe/
+  limba: en
 planb: Fără menghină, prinde toporul cu două cleme de marginea mesei.

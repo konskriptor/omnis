@@ -10,7 +10,7 @@ pasi:
 - titlu: Ce fac cele trei metode
   text: Sarea scoate apa. Uscarea o termină. Fumul rece dă gust și protejează suprafața, dar nu gătește.
 - titlu: Temperatura
-  text: Sărarea și uscarea se fac la 2-5 grade. De aceea porcul se taie iarna.
+  text: Sărarea se face la 0-4 grade, tot timpul. De aceea porcul se taie iarna.
 - titlu: Slănina
   text: Cel mai simplu început. Bucăți acoperite complet cu sare grunjoasă, 2-3 săptămâni la rece, întoarse săptămânal.
 - titlu: Carnea
@@ -25,6 +25,15 @@ greseli:
 - Dai carne crud-uscată gravidelor, copiilor sau bolnavilor.
 - Afumi cu lemn de brad sau lemn vopsit.
 surse:
+- nume: Mississippi State University, Curing Pork Products at Home
+  url: https://extension.msstate.edu/publications/curing-pork-products-home
+  limba: en
+- nume: Oregon State University, Making cured bacon at home
+  url: https://extension.oregonstate.edu/catalog/pnw-784-making-cured-bacon-home
+  limba: en
+- nume: NCHFP, Critical preservation points
+  url: https://nchfp.uga.edu/publications/nchfp-publications/literature-reviews/cure-smoke-review-preservation/
+  limba: en
 - nume: CDC, Home canning and botulism
   url: https://www.cdc.gov/foodsafety/communication/home-canning-and-botulism.html
   limba: en

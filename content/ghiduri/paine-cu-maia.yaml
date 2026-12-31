@@ -10,7 +10,7 @@ materiale:
 - Oală de fontă cu capac
 pasi:
 - titlu: Fă maiaua
-  text: 50 g de făină integrală și 50 g de apă. Zilnic arunci jumătate și pui la loc 50 cu 50. E gata în 7-10 zile, când se dublează în 4-6 ore.
+  text: 50 g de făină integrală și 50 g de apă. Zilnic arunci jumătate și pui la loc 50 cu 50. E gata în 7-14 zile, când se dublează în 4-6 ore.
 - titlu: Amestecă
   text: 100 g de maia, 350 g de apă, 500 g de făină. Lasă o oră. Adaugă 10 g de sare.
 - titlu: Întinde și împăturește
@@ -27,5 +27,11 @@ greseli:
 - Folosești maia adormită. Un strop trebuie să plutească în apă.
 - Te iei după ceas, nu după aluat. Iarna crește mai greu.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Illinois – Pâine cu maia
+  url: https://extension.illinois.edu/media/8392/download
+  limba: en
+- nume: King Arthur – Cum faci maia de la zero
+  url: https://www.kingarthurbaking.com/learn/guides/sourdough/create
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără fontă: pe tavă încinsă, cu un vas de apă fierbinte jos în cuptor, primele 15 minute.'

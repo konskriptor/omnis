@@ -25,7 +25,13 @@ greseli:
 - Crezi puterea scrisă pe cutie. E la furtună.
 - Pui eoliana pe acoperiș. Vibrațiile intră în casă.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Departamentul Energiei SUA, Small Wind Guidebook
+  url: https://windexchange.energy.gov/small-wind-guidebook
+  limba: en
+- nume: Departamentul Energiei SUA, 5 pași înainte să investești în eoliană
+  url: https://www.energy.gov/energysaver/articles/saving-energy-and-money-wind-5-steps-you-invest-new-wind-energy-system
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Pentru lumină în șopron, un panou solar de 50-100 W cu regulator e mai ieftin și mai sigur.
 maimult:
 - nume: Low-tech Lab, tutoriale pas cu pas

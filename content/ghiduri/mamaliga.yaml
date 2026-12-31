@@ -1,0 +1,43 @@
+rezumat: O măsură de mălai la 4 măsuri de apă. La 3 măsuri iese tare, la 5 iese moale.
+timp: 20-45 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Mămăliga care bolborosește sare și arde rău, pentru că se lipește de piele. Foc mic, mănușă și lingură cu coadă lungă.
+materiale:
+- 250 g de mălai, 1 litru de apă
+- O linguriță de sare, o bucată de unt opțional
+- Ceaun sau oală cu fundul gros, tel și lingură de lemn
+pasi:
+- titlu: Fierbe apa
+  text: Cu sarea. Aproape de clocot, dă focul mai mic.
+- titlu: Pune mălaiul în ploaie
+  text: Cu o mână torni încet, cu cealaltă amesteci cu telul. Așa nu face cocoloașe.
+- titlu: Foc mic
+  text: Când se îngroașă, treci la lingura de lemn. Amestecă des, până la fund.
+- titlu: Cât fierbe
+  text: Mălaiul fin, cam 15 minute. Cel grișat, de moară, 30-45 de minute. Pe pungă scrie timpul.
+- titlu: Vezi dacă e gata
+  text: Se desprinde de pe oală și nu mai scârțâie între dinți.
+- titlu: Răstoarnă
+  text: Lasă 2-3 minute fără foc, apoi răstoarn-o pe fund de lemn. Cea tare se taie cu ața.
+greseli:
+- Torni tot mălaiul deodată. Cocoloașele nu se mai desfac.
+- O iei repede de pe foc. Rămâne amară și nisipoasă.
+intrebari:
+- i: Ce fac cu ce rămâne?
+  r: La frigider. A doua zi o tai felii și o prăjești sau faci bulz la cuptor, cu brânză.
+- i: Cum curăț ceaunul?
+  r: Umple-l cu apă rece și lasă-l câteva ore. Coaja se desprinde singură.
+surse:
+- nume: BZI – Cum se face mămăliga
+  url: https://www.bzi.ro/cum-se-face-mamaliga-secretul-pe-care-il-stie-orice-gospodina-4178034
+  limba: ro
+- nume: Adevărul – Mămăligă pripită
+  url: https://adevarul.ro/stiri-locale/vaslui/ce-este-mamaliga-pripita-si-cum-se-pregateste-o-1839737.html
+  limba: ro
+- nume: Gândul – Mămăliga care se taie cu ața
+  url: https://www.gandul.ro/actualitate/reteta-de-mamaliga-ca-la-bunica-acasa-cum-prepari-mamaliga-care-se-taie-cu-ata-20328202
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: A ieșit prea tare? Adaugă apă fierbinte, puțină, și amestecă energic. Prea moale? Mai las-o pe foc.

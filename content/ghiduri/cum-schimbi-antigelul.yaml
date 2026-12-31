@@ -25,5 +25,10 @@ greseli:
 - Amesteci tipuri diferite. Poate face gel și înfunda radiatorul.
 - Pui apă de la robinet. Lasă calcar.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Haynes, How to flush your coolant
+  url: https://us.haynes.com/blogs/tips-tutorials/how-flush-your-coolant
+  limba: en
+- nume: Haynes, Coolant replacement
+  url: https://haynes.com/en-gb/tips-tutorials/coolant-replacement
+  limba: en
 planb: Unele mașini cer scoaterea aerului cu un aparat special. Dacă manualul spune asta, mergi la service.

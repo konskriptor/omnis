@@ -1,9 +1,10 @@
-rezumat: Pentru varză tocată, 20 g de sare la kilogram. Pentru varză întreagă, saramură de 40-50 g la litru.
-timp: o oră, plus 3-4 săptămâni
+rezumat: Pentru varză tocată, 23 g de sare la kilogram, cântărite. Pentru varză întreagă, saramură de 50 g la litru.
+timp: o oră, plus 3-6 săptămâni
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
-- 'Miros putred, varză moale și roz sau mucegai pufos: se aruncă.'
+- 'Mucegai, varză lipicioasă sau miros urât: nu gusta, aruncă tot.'
+- Nu pune mai puțină sare. Cantitatea ține în frâu bacteriile periculoase.
 materiale:
 - Varză tare de toamnă, sare neiodată
 - Butoi alimentar sau borcane, greutate
@@ -12,20 +13,29 @@ pasi:
 - titlu: Pregătește
   text: Scoate frunzele verzi de afară. La varza întreagă, scobește cotorul și umple-l cu sare.
 - titlu: Varianta tocată
-  text: Taie fin, freacă bine cu 20 g de sare la kilogram, până lasă zeamă, apoi îndeas-o tare în borcan.
+  text: Taie fin, freacă bine cu 23 g de sare la kilogram, până lasă zeamă, apoi îndeas-o tare în borcan.
 - titlu: Varianta întreagă
   text: Așază verzele strâns, cu hrean și mărar, și toarnă saramura până le acoperă.
 - titlu: Pune greutate
-  text: Totul stă sub zeamă.
+  text: Zeama trebuie să acopere varza cu 2-5 cm. Dacă nu ajunge, adaugă saramură fiartă și răcită.
 - titlu: Pritocește
   text: La butoi, în primele 2 săptămâni mută zeama la 2-3 zile, ca să se împartă sarea.
 - titlu: Așteaptă
-  text: 15-20 de grade, 3-4 săptămâni. Apoi la rece, 0-8 grade.
+  text: La 21-23 de grade e gata în 3-4 săptămâni, la 15-18 în 5-6. Peste 24 se înmoaie. Apoi la rece.
 - titlu: Scoate curat
   text: Cu mână sau clește curat, nu lăsa varza afară din zeamă.
 greseli:
 - Pui prea multă sare și nu mai fermentează.
 - O ții la cald după ce s-a acrit. Se înmoaie.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: 'Penn State Extension, Let''s Preserve: Sauerkraut'
+  url: https://extension.psu.edu/lets-preserve-sauerkraut
+  limba: en
+- nume: University of Illinois Extension, ghid de fermentare a legumelor
+  url: https://extension.illinois.edu/media/6878/download
+  limba: en
+- nume: 'Oregon State University, Sauerkraut: Problems and solutions'
+  url: https://extension.oregonstate.edu/food/preservation/sauerkraut-problems-solutions-sp-50-745
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Prea sărată? Ține frunzele în apă rece câteva ore înainte de sarmale.

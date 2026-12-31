@@ -28,7 +28,13 @@ greseli:
 - Pui un șurub lung în locul unuia scurt și găurești placa.
 - Crezi că mai rezistă la apă după reparație.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: iFixit, What to do with a swollen battery
+  url: https://www.ifixit.com/Wiki/What_to_do_with_a_swollen_battery
+  limba: en
+- nume: iFixit, Safety Precautions
+  url: https://www.ifixit.com/Guide/Safety+Precautions/170793
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Telefon udat? Oprește-l, nu-l încărca, scoate cartela și lasă-l la aer. Orezul nu ajută. Du-l repede la service.
 maimult:
 - nume: iFixit, ghiduri de reparații cu poze

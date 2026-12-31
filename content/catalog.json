@@ -91,6 +91,12 @@
    "descriere": "Stupi, miere, găini."
   },
   {
+   "slug": "retete-simple",
+   "nume": "Rețete simple",
+   "icon": "pot",
+   "descriere": "Ciorbe, supe, ouă, cartofi, pâine."
+  },
+  {
    "slug": "gastronomie-si-conservare",
    "nume": "Gastronomie și conservare",
    "icon": "pot",
@@ -1354,6 +1360,102 @@
    "slug": "cum-citesti-vremea-dupa-nori",
    "titlu": "Cum citești vremea după nori",
    "categorie": "geografie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "ciorba-de-legume",
+   "titlu": "Ciorbă de legume",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "ciorba-de-cartofi",
+   "titlu": "Ciorbă de cartofi",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "ciorba-de-fasole-boabe",
+   "titlu": "Ciorbă de fasole boabe",
+   "categorie": "retete-simple",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "supa-de-pui-cu-taitei-sau-galuste",
+   "titlu": "Supă de pui cu tăiței sau găluște",
+   "categorie": "retete-simple",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "oua-ochiuri-omleta-si-oua-fierte",
+   "titlu": "Ouă ochiuri, omletă și ouă fierte",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cartofi-prajiti",
+   "titlu": "Cartofi prăjiți",
+   "categorie": "retete-simple",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "piure-de-cartofi",
+   "titlu": "Piure de cartofi",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "mamaliga",
+   "titlu": "Mămăligă",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "paine-simpla-cu-drojdie",
+   "titlu": "Pâine simplă cu drojdie",
+   "categorie": "retete-simple",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "clatite",
+   "titlu": "Clătite",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "orez-si-pilaf",
+   "titlu": "Orez fiert și pilaf",
+   "categorie": "retete-simple",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "paste-cu-sos-de-rosii",
+   "titlu": "Paste cu sos de roșii",
+   "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
    "lansare": false
