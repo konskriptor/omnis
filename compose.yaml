@@ -1,0 +1,41 @@
+name: omnis
+services:
+  web:
+    build: .
+    image: omnis-web
+    container_name: omnis-web
+    restart: unless-stopped
+    ports:
+      - "3400:3000"
+    environment:
+      # adresa scrisa in codurile QR
+      SITE_URL: ${SITE_URL:-https://omnis.neuronul.ro}
+      # cine raspunde de date si unde i se scrie; se completeaza in fisierul .env
+      OPERATOR: ${OPERATOR:-Aurelian (Bobi)}
+      CONTACT_EMAIL: ${CONTACT_EMAIL:-}
+      TZ: Europe/Bucharest
+    volumes:
+      # ghidurile stau in afara containerului: le modifici fara sa reconstruiesti site-ul
+      - ./content:/app/content:ro
+      # propunerile primite prin formular
+      - ./date:/app/date
+      - ../arhive:/app/arhive:ro
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/sanatate"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # Porneste numai cu: docker compose --profile arhive up -d
+  kiwix:
+    image: ghcr.io/kiwix/kiwix-serve:latest
+    container_name: omnis-kiwix
+    profiles: ["arhive"]
+    restart: unless-stopped
+    command: ["*.zim"]
+    ports:
+      - "3401:8080"
+    volumes:
+      - ../arhive:/data:ro
+    mem_limit: 1g

@@ -1,0 +1,1362 @@
+{
+ "categorii": [
+  {
+   "slug": "supravietuire",
+   "nume": "Supraviețuire",
+   "icon": "flame",
+   "descriere": "Foc, adăpost, apă, hrană."
+  },
+  {
+   "slug": "orientare-si-navigatie",
+   "nume": "Orientare și navigație",
+   "icon": "compass",
+   "descriere": "Hartă, busolă, stele, GPS."
+  },
+  {
+   "slug": "outdoor",
+   "nume": "Outdoor",
+   "icon": "tent",
+   "descriere": "Drumeții, pescuit, munte."
+  },
+  {
+   "slug": "comunicatii-de-urgenta",
+   "nume": "Comunicații de urgență",
+   "icon": "radio",
+   "descriere": "Morse, radio, semnale."
+  },
+  {
+   "slug": "prim-ajutor",
+   "nume": "Prim ajutor",
+   "icon": "heart",
+   "descriere": "Urgențe și primele minute."
+  },
+  {
+   "slug": "scule-si-bricolaj",
+   "nume": "Scule și bricolaj",
+   "icon": "drill",
+   "descriere": "Bormașină, șuruburi, lemn, sudură."
+  },
+  {
+   "slug": "casa-si-instalatii",
+   "nume": "Casă și instalații",
+   "icon": "house",
+   "descriere": "Apă, curent, încălzire, reparații."
+  },
+  {
+   "slug": "energie",
+   "nume": "Energie",
+   "icon": "zap",
+   "descriere": "Solar, vânt, baterii."
+  },
+  {
+   "slug": "apa-si-fantani",
+   "nume": "Apă și fântâni",
+   "icon": "droplet",
+   "descriere": "Pompe, fântâni, filtrare."
+  },
+  {
+   "slug": "electronica-si-it",
+   "nume": "Electronică și IT",
+   "icon": "cpu",
+   "descriere": "TV, telefoane, calculatoare."
+  },
+  {
+   "slug": "tehnologie",
+   "nume": "Tehnologie",
+   "icon": "house-plug",
+   "descriere": "AI, automatizări, smart home."
+  },
+  {
+   "slug": "auto-si-mecanica",
+   "nume": "Auto și mecanică",
+   "icon": "car",
+   "descriere": "Întreținere și reparații."
+  },
+  {
+   "slug": "bicicleta",
+   "nume": "Bicicletă",
+   "icon": "bike",
+   "descriere": "Cauciucuri, lanț, frâne, spițe."
+  },
+  {
+   "slug": "gradinarit-si-agricultura",
+   "nume": "Grădinărit și agricultură",
+   "icon": "sprout",
+   "descriere": "Legume, pomi, sol, solar."
+  },
+  {
+   "slug": "animale-si-stupina",
+   "nume": "Animale și stupină",
+   "icon": "bee",
+   "descriere": "Stupi, miere, găini."
+  },
+  {
+   "slug": "gastronomie-si-conservare",
+   "nume": "Gastronomie și conservare",
+   "icon": "pot",
+   "descriere": "Conserve, murături, carne, pâine."
+  },
+  {
+   "slug": "facut-in-casa",
+   "nume": "Făcut în casă",
+   "icon": "soap",
+   "descriere": "Săpun, lumânări, hârtie, croitorie."
+  },
+  {
+   "slug": "finante-personale",
+   "nume": "Finanțe personale",
+   "icon": "wallet",
+   "descriere": "Buget, credite, economii."
+  },
+  {
+   "slug": "viata-de-zi-cu-zi",
+   "nume": "Viața de zi cu zi",
+   "icon": "key",
+   "descriere": "Ce ar trebui să știe oricine."
+  },
+  {
+   "slug": "stiinta",
+   "nume": "Știință",
+   "icon": "flask",
+   "descriere": "Experimente și explicații."
+  },
+  {
+   "slug": "istorie-si-cultura",
+   "nume": "Istorie și cultură",
+   "icon": "landmark",
+   "descriere": "Tradiții și meșteșuguri."
+  },
+  {
+   "slug": "geografie",
+   "nume": "Geografie",
+   "icon": "globe",
+   "descriere": "Hărți, vreme, fenomene."
+  }
+ ],
+ "ghiduri": [
+  {
+   "slug": "cum-aprinzi-focul-metode-amnar-vreascuri-vreme-umeda",
+   "titlu": "Cum aprinzi focul: metode, amnar, vreascuri, vreme umedă",
+   "categorie": "supravietuire",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": true
+  },
+  {
+   "slug": "cum-faci-un-adapost-sau-cort-din-materiale-din-natura",
+   "titlu": "Cum faci un adăpost sau cort din materiale din natură",
+   "categorie": "supravietuire",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-iti-faci-un-cort-din-prelata",
+   "titlu": "Cum îți faci un cort din prelată",
+   "categorie": "supravietuire",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-filtru-de-apa-si-cum-o-faci-buna-de-baut",
+   "titlu": "Cum faci un filtru de apă și cum o faci bună de băut",
+   "categorie": "supravietuire",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-noduri-12-noduri-de-baza",
+   "titlu": "Cum faci noduri: 12 noduri de bază",
+   "categorie": "supravietuire",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-franghie-din-fibre-vegetale",
+   "titlu": "Cum faci o frânghie din fibre vegetale",
+   "categorie": "supravietuire",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-arc",
+   "titlu": "Cum faci un arc",
+   "categorie": "supravietuire",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-sageti-pentru-arc",
+   "titlu": "Cum faci săgeți pentru arc",
+   "categorie": "supravietuire",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-functioneaza-capcanele-de-hrana",
+   "titlu": "Cum funcționează capcanele de hrană",
+   "categorie": "supravietuire",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-cutit-fara-fier-silex-os-lemn",
+   "titlu": "Cum faci un cuțit fără fier: silex, os, lemn",
+   "categorie": "supravietuire",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-topor-fara-fier",
+   "titlu": "Cum faci un topor fără fier",
+   "categorie": "supravietuire",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "rucsacul-de-urgenta-pentru-72-de-ore",
+   "titlu": "Rucsacul de urgență pentru 72 de ore",
+   "categorie": "supravietuire",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "ce-faci-o-saptamana-fara-curent-apa-sau-gaz",
+   "titlu": "Ce faci o săptămână fără curent, apă sau gaz",
+   "categorie": "supravietuire",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "plante-salbatice-comestibile-din-romania",
+   "titlu": "Plante sălbatice comestibile din România",
+   "categorie": "supravietuire",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "ciuperci-de-ce-nu-le-culegi-dupa-poze",
+   "titlu": "Ciuperci: de ce nu le culegi după poze",
+   "categorie": "supravietuire",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-folosesti-o-busola",
+   "titlu": "Cum folosești o busolă",
+   "categorie": "orientare-si-navigatie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": true
+  },
+  {
+   "slug": "cum-te-orientezi-noaptea-dupa-stele",
+   "titlu": "Cum te orientezi noaptea după stele",
+   "categorie": "orientare-si-navigatie",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-ceas-solar",
+   "titlu": "Cum faci un ceas solar",
+   "categorie": "orientare-si-navigatie",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-citesti-o-harta-topografica",
+   "titlu": "Cum citești o hartă topografică",
+   "categorie": "orientare-si-navigatie",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-folosesti-harti-offline-si-gps-pe-telefon",
+   "titlu": "Cum folosești hărți offline și GPS pe telefon",
+   "categorie": "orientare-si-navigatie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "marcajele-turistice-din-muntii-romaniei",
+   "titlu": "Marcajele turistice din munții României",
+   "categorie": "orientare-si-navigatie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-pescuiesti-incepator",
+   "titlu": "Cum pescuiești: începător",
+   "categorie": "outdoor",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-carlig-de-pescuit",
+   "titlu": "Cum faci un cârlig de pescuit",
+   "categorie": "outdoor",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-te-porti-daca-intalnesti-un-urs",
+   "titlu": "Cum te porți dacă întâlnești un urs",
+   "categorie": "outdoor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-alegi-echipamentul-pentru-drumetie",
+   "titlu": "Cum alegi echipamentul pentru drumeție",
+   "categorie": "outdoor",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "codul-morse-sunet-si-lumina",
+   "titlu": "Codul Morse: sunet și lumină",
+   "categorie": "comunicatii-de-urgenta",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-telegraf-simplu",
+   "titlu": "Cum faci un telegraf simplu",
+   "categorie": "comunicatii-de-urgenta",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-radio-cu-galena",
+   "titlu": "Cum faci un radio cu galenă",
+   "categorie": "comunicatii-de-urgenta",
+   "dificultate": "Greu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "semnale-de-salvare-si-cum-chemi-salvamont",
+   "titlu": "Semnale de salvare și cum chemi Salvamont",
+   "categorie": "comunicatii-de-urgenta",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-suni-la-112-si-ce-spui",
+   "titlu": "Cum suni la 112 și ce spui",
+   "categorie": "prim-ajutor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "resuscitare-rcp-si-defibrilator",
+   "titlu": "Resuscitare (RCP) și defibrilator",
+   "categorie": "prim-ajutor",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "inec-cu-mancare-adult-copil-sugar",
+   "titlu": "Înec cu mâncare: adult, copil, sugar",
+   "categorie": "prim-ajutor",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-opresti-o-sangerare",
+   "titlu": "Cum oprești o sângerare",
+   "categorie": "prim-ajutor",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "arsuri",
+   "titlu": "Arsuri",
+   "categorie": "prim-ajutor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "hipotermie-si-insolatie",
+   "titlu": "Hipotermie și insolație",
+   "categorie": "prim-ajutor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "electrocutare-ce-faci-si-ce-nu",
+   "titlu": "Electrocutare: ce faci și ce nu",
+   "categorie": "prim-ajutor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "intoxicatie-cu-monoxid-de-carbon",
+   "titlu": "Intoxicație cu monoxid de carbon",
+   "categorie": "prim-ajutor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "muscatura-de-vipera-caine-capusa",
+   "titlu": "Mușcătură de viperă, câine, căpușă",
+   "categorie": "prim-ajutor",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-folosesti-o-surubelnita",
+   "titlu": "Cum folosești o șurubelniță",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "tipuri-de-suruburi-capete-si-dibluri",
+   "titlu": "Tipuri de șuruburi, capete și dibluri",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": true
+  },
+  {
+   "slug": "cum-folosesti-o-bormasina",
+   "titlu": "Cum folosești o bormașină",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-ascuti-un-cutit",
+   "titlu": "Cum ascuți un cuțit",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": true
+  },
+  {
+   "slug": "cum-ascuti-un-topor",
+   "titlu": "Cum ascuți un topor",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-cutit",
+   "titlu": "Cum faci un cuțit",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-topor",
+   "titlu": "Cum faci un topor",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-lipesti-cu-letcon-sau-pistol-de-lipit",
+   "titlu": "Cum lipești cu letcon sau pistol de lipit",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-sudezi-cu-un-aparat-standard-electrod",
+   "titlu": "Cum sudezi cu un aparat standard (electrod)",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "vaselina-wd-40-si-altele-ce-pui-si-unde",
+   "titlu": "Vaselină, WD-40 și altele: ce pui și unde",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-cutie-din-lemn",
+   "titlu": "Cum faci o cutie din lemn",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-mobila-simpla",
+   "titlu": "Cum faci o mobilă simplă",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-pat",
+   "titlu": "Cum faci un pat",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-scoti-un-surub-rupt-sau-tocit",
+   "titlu": "Cum scoți un șurub rupt sau tocit",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-masori-ruleta-subler-nivela-multimetru",
+   "titlu": "Cum măsori: ruletă, șubler, nivelă, multimetru",
+   "categorie": "scule-si-bricolaj",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-un-bec",
+   "titlu": "Cum schimbi un bec",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-o-priza",
+   "titlu": "Cum schimbi o priză",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-montezi-o-dulie",
+   "titlu": "Cum montezi o dulie",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-e-facuta-instalatia-electrica-a-unei-case",
+   "titlu": "Cum e făcută instalația electrică a unei case",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-un-robinet",
+   "titlu": "Cum schimbi un robinet",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-montezi-o-chiuveta",
+   "titlu": "Cum montezi o chiuvetă",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-un-furtun-de-dus",
+   "titlu": "Cum schimbi un furtun de duș",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-montezi-un-frigider",
+   "titlu": "Cum montezi un frigider",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-montezi-o-masina-de-spalat",
+   "titlu": "Cum montezi o mașină de spălat",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-un-butuc-de-usa",
+   "titlu": "Cum schimbi un butuc de ușă",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-reglezi-balamalele-unui-dulap",
+   "titlu": "Cum reglezi balamalele unui dulap",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-aranjezi-un-pat",
+   "titlu": "Cum aranjezi un pat",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-focul-in-soba",
+   "titlu": "Cum faci focul în sobă",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-acoperis",
+   "titlu": "Cum faci un acoperiș",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-caramida-din-pamant",
+   "titlu": "Cum faci cărămidă din pământ",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-filtru-de-aer",
+   "titlu": "Cum faci un filtru de aer",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "racitor-de-aer-facut-acasa",
+   "titlu": "Răcitor de aer făcut acasă",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "radiator-electric-cum-functioneaza-si-cum-il-repari",
+   "titlu": "Radiator electric: cum funcționează și cum îl repari",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "unde-opresti-apa-gazul-si-curentul",
+   "titlu": "Unde oprești apa, gazul și curentul",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-desfunzi-o-chiuveta-sau-un-wc",
+   "titlu": "Cum desfunzi o chiuvetă sau un WC",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "teava-sparta-primele-10-minute",
+   "titlu": "Țeavă spartă: primele 10 minute",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-scapi-de-mucegai",
+   "titlu": "Cum scapi de mucegai",
+   "categorie": "casa-si-instalatii",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-lanterna",
+   "titlu": "Cum faci o lanternă",
+   "categorie": "energie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-dinam",
+   "titlu": "Cum faci un dinam",
+   "categorie": "energie",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-eoliana-de-12-v",
+   "titlu": "Cum faci o eoliană de 12 V",
+   "categorie": "energie",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-incalzesti-apa-la-soare-panou-solar-termic",
+   "titlu": "Cum încălzești apa la soare: panou solar termic",
+   "categorie": "energie",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "sistem-mic-panou-solar-baterie-invertor",
+   "titlu": "Sistem mic: panou solar, baterie, invertor",
+   "categorie": "energie",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-folosesti-un-generator-in-siguranta",
+   "titlu": "Cum folosești un generator în siguranță",
+   "categorie": "energie",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-pompa-de-apa",
+   "titlu": "Cum faci o pompă de apă",
+   "categorie": "apa-si-fantani",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "pompa-fara-curent-manuala-si-berbec-hidraulic",
+   "titlu": "Pompă fără curent: manuală și berbec hidraulic",
+   "categorie": "apa-si-fantani",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-fantana",
+   "titlu": "Cum faci o fântână",
+   "categorie": "apa-si-fantani",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-benzile-led-la-un-televizor",
+   "titlu": "Cum schimbi benzile LED la un televizor",
+   "categorie": "electronica-si-it",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-repari-un-telefon-ecran-baterie-mufa",
+   "titlu": "Cum repari un telefon: ecran, baterie, mufă",
+   "categorie": "electronica-si-it",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-bateria-la-un-laptop",
+   "titlu": "Cum schimbi bateria la un laptop",
+   "categorie": "electronica-si-it",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-asamblezi-un-pc",
+   "titlu": "Cum asamblezi un PC",
+   "categorie": "electronica-si-it",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-instalezi-o-imprimanta",
+   "titlu": "Cum instalezi o imprimantă",
+   "categorie": "electronica-si-it",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-server-de-imprimante",
+   "titlu": "Cum faci un server de imprimante",
+   "categorie": "electronica-si-it",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-arhivezi-mailuri-in-pst",
+   "titlu": "Cum arhivezi mailuri în PST",
+   "categorie": "electronica-si-it",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-site-in-wordpress",
+   "titlu": "Cum faci un site în WordPress",
+   "categorie": "electronica-si-it",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-setezi-cloudflare",
+   "titlu": "Cum setezi Cloudflare",
+   "categorie": "electronica-si-it",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-setezi-tailscale",
+   "titlu": "Cum setezi Tailscale",
+   "categorie": "electronica-si-it",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-backup-regula-3-2-1",
+   "titlu": "Cum faci backup: regula 3-2-1",
+   "categorie": "electronica-si-it",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-recunosti-o-inselatorie-online",
+   "titlu": "Cum recunoști o înșelătorie online",
+   "categorie": "electronica-si-it",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-iti-faci-un-home-assistant",
+   "titlu": "Cum îți faci un Home Assistant",
+   "categorie": "tehnologie",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-rulezi-un-ai-local",
+   "titlu": "Cum rulezi un AI local",
+   "categorie": "tehnologie",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-uleiul-de-motor",
+   "titlu": "Cum schimbi uleiul de motor",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": true
+  },
+  {
+   "slug": "cum-schimbi-antigelul",
+   "titlu": "Cum schimbi antigelul",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-placutele-de-frana",
+   "titlu": "Cum schimbi plăcuțele de frână",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-bateria-la-masina",
+   "titlu": "Cum schimbi bateria la mașină",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-o-roata-cu-pana",
+   "titlu": "Cum schimbi o roată cu pană",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-umfli-o-roata-de-masina",
+   "titlu": "Cum umfli o roată de mașină",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-alimentezi-benzina-motorina-gpl",
+   "titlu": "Cum alimentezi: benzină, motorină, GPL",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-pornesti-masina-cu-cabluri",
+   "titlu": "Cum pornești mașina cu cabluri",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "ce-inseamna-martorii-din-bord",
+   "titlu": "Ce înseamnă martorii din bord",
+   "categorie": "auto-si-mecanica",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-cauciucul-si-camera",
+   "titlu": "Cum schimbi cauciucul și camera",
+   "categorie": "bicicleta",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-lantul",
+   "titlu": "Cum schimbi lanțul",
+   "categorie": "bicicleta",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-schimbi-si-reglezi-franele",
+   "titlu": "Cum schimbi și reglezi frânele",
+   "categorie": "bicicleta",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-reglezi-spitele",
+   "titlu": "Cum reglezi spițele",
+   "categorie": "bicicleta",
+   "dificultate": "Greu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-solar",
+   "titlu": "Cum faci un solar",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-ingrijesti-plantele-din-solar",
+   "titlu": "Cum îngrijești plantele din solar",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-uzi-in-solar-si-in-camp",
+   "titlu": "Cum uzi: în solar și în câmp",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-pregatesti-terenul-arat-sapat-prasit",
+   "titlu": "Cum pregătești terenul: arat, săpat, prășit",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-semeni-castraveti-rosii-vinete-ardei",
+   "titlu": "Cum semeni castraveți, roșii, vinete, ardei",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-semeni-grau-si-porumb",
+   "titlu": "Cum semeni grâu și porumb",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-recoltezi-legumele",
+   "titlu": "Cum recoltezi legumele",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-recoltezi-graul-si-porumbul",
+   "titlu": "Cum recoltezi grâul și porumbul",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-plantezi-un-pom-fructifer",
+   "titlu": "Cum plantezi un pom fructifer",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "tutun-plantare-recoltare-depozitare",
+   "titlu": "Tutun: plantare, recoltare, depozitare",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "calendarul-gradinii-luna-de-luna",
+   "titlu": "Calendarul grădinii, lună de lună",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "compost",
+   "titlu": "Compost",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-tai-si-altoiesti-pomii",
+   "titlu": "Cum tai și altoiești pomii",
+   "categorie": "gradinarit-si-agricultura",
+   "dificultate": "Greu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-un-stup",
+   "titlu": "Cum faci un stup",
+   "categorie": "animale-si-stupina",
+   "dificultate": "Greu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-recoltezi-mierea-si-ceara",
+   "titlu": "Cum recoltezi mierea și ceara",
+   "categorie": "animale-si-stupina",
+   "dificultate": "Mediu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-cresti-gaini",
+   "titlu": "Cum crești găini",
+   "categorie": "animale-si-stupina",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "faina-de-porumb-si-de-grau",
+   "titlu": "Făină de porumb și de grâu",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "muraturi",
+   "titlu": "Murături",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "varza-murata",
+   "titlu": "Varză murată",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-pastrezi-fructe-si-legume-iarna",
+   "titlu": "Cum păstrezi fructe și legume iarna",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-pastrezi-carnea-la-frigider-si-congelator",
+   "titlu": "Cum păstrezi carnea la frigider și congelator",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-pastrezi-carnea-fara-curent-sarare-afumare-uscare",
+   "titlu": "Cum păstrezi carnea fără curent: sărare, afumare, uscare",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "sacrificarea-animalelor-pentru-hrana",
+   "titlu": "Sacrificarea animalelor pentru hrană",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-transezi-porc-vita-pui-curcan-rata-gasca",
+   "titlu": "Cum tranșezi porc, vită, pui, curcan, rață, gâscă",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "zahar-si-sirop-din-sfecla",
+   "titlu": "Zahăr și sirop din sfeclă",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Greu",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "ceaiuri-tei-musetel-menta",
+   "titlu": "Ceaiuri: tei, mușețel, mentă",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "paine-cu-maia",
+   "titlu": "Pâine cu maia",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "conserve-la-borcan-fara-risc",
+   "titlu": "Conserve la borcan fără risc",
+   "categorie": "gastronomie-si-conservare",
+   "dificultate": "Mediu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-sapun",
+   "titlu": "Cum faci săpun",
+   "categorie": "facut-in-casa",
+   "dificultate": "Greu",
+   "risc": "Ridicat",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-detergent-de-rufe",
+   "titlu": "Cum faci detergent de rufe",
+   "categorie": "facut-in-casa",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-sampon",
+   "titlu": "Cum faci șampon",
+   "categorie": "facut-in-casa",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-o-lumanare",
+   "titlu": "Cum faci o lumânare",
+   "categorie": "facut-in-casa",
+   "dificultate": "Ușor",
+   "risc": "Mediu",
+   "lansare": false
+  },
+  {
+   "slug": "cum-faci-hartie",
+   "titlu": "Cum faci hârtie",
+   "categorie": "facut-in-casa",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-cosi-o-haina",
+   "titlu": "Cum coși o haină",
+   "categorie": "facut-in-casa",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-cosi-un-nasture-si-un-fermoar",
+   "titlu": "Cum coși un nasture și un fermoar",
+   "categorie": "facut-in-casa",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "buget-de-familie",
+   "titlu": "Buget de familie",
+   "categorie": "finante-personale",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-citesti-o-oferta-de-credit-dae-ircc",
+   "titlu": "Cum citești o ofertă de credit: DAE, IRCC",
+   "categorie": "finante-personale",
+   "dificultate": "Mediu",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-scoti-petele",
+   "titlu": "Cum scoți petele",
+   "categorie": "viata-de-zi-cu-zi",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "ce-acte-iti-trebuie-si-unde-buletin-pasaport",
+   "titlu": "Ce acte îți trebuie și unde: buletin, pașaport",
+   "categorie": "viata-de-zi-cu-zi",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "experimente-sigure-cu-copiii",
+   "titlu": "Experimente sigure cu copiii",
+   "categorie": "stiinta",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "mestesuguri-romanesti-pe-cale-de-disparitie",
+   "titlu": "Meșteșuguri românești pe cale de dispariție",
+   "categorie": "istorie-si-cultura",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  },
+  {
+   "slug": "cum-citesti-vremea-dupa-nori",
+   "titlu": "Cum citești vremea după nori",
+   "categorie": "geografie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut",
+   "lansare": false
+  }
+ ]
+}
