@@ -1,6 +1,6 @@
 rezumat: Se face pe rând, roată cu roată, ambele de pe aceeași punte. Prima dată doar lângă cineva cu experiență.
 timp: 2 ore
-stare: Cere părerea unui specialist
+stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - O greșeală te lasă fără frâne. Dacă ai orice îndoială, mergi la service.
@@ -30,5 +30,13 @@ greseli:
 - Uiți să pompezi pedala.
 - Schimbi doar o parte a punții.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Haynes, Change front brake pads
+  url: https://us.haynes.com/pages/repair-guides-change-front-brake-pads-car
+  limba: en
+- nume: Edmunds, How to change your brake pads
+  url: https://www.edmunds.com/how-to/how-to-change-your-brake-pads.html
+  limba: en
+- nume: Halfords, How to change your brake pads
+  url: https://halfords.com/motoring/how-to-guides/change-your-brake-pads.html
+  limba: en
 planb: Poți economisi cumpărând tu piesele și plătind doar manopera.

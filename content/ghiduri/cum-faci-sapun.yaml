@@ -1,6 +1,6 @@
 rezumat: Ulei, apă și sodă caustică cântărite la gram. Soda dispare în reacție, dacă rețeta e corectă.
 timp: 2 ore, plus 4-6 săptămâni
-stare: Cere părerea unui specialist
+stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Soda caustică orbește și arde pielea. Ochelari etanși, mănuși lungi, mâneci lungi, geam deschis, fără copii și animale.
@@ -30,5 +30,13 @@ greseli:
 - Măsori cu lingura în loc de cântar.
 - Folosești soluție de desfundat țevi cu aditivi.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: SARE, Soap making manual
+  url: https://projects.sare.org/media/pdf/S/o/a/Soap-making-Manual-3-22-18-11.pdf
+  limba: en
+- nume: Sierra Club, rețetă de săpun din ulei de măsline
+  url: https://sierraclub.org/sierra/2012-5-september-october/green-life/diy-natural-olive-oil-soap
+  limba: en
+- nume: Poison Control, Is it safe to make soap?
+  url: https://poison.org/articles/is-it-safe-to-make-soap
+  limba: en
 planb: 'Fără sodă: cumpără bază de săpun gata făcută, topește-o și adaugă ce vrei. O pot face și copiii, cu un adult.'

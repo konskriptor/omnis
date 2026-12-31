@@ -14,7 +14,9 @@ pasi:
 - titlu: Păpădia
   text: Frunze în rozetă, cu dinți, tulpină goală cu lapte alb și o singură floare galbenă. Frunzele tinere merg în salată.
 - titlu: Leurda
-  text: 'Fiecare frunză iese separat din pământ și miroase tare a usturoi când o freci. Verifică frunză cu frunză: mirosul rămâne pe degete și te poate păcăli.'
+  text: 'Frunză ovală, moale, cu codiță lungă și miros puternic de usturoi când o freci. Verifică frunză cu frunză: mirosul rămâne pe degete și te poate păcăli.'
+- titlu: Brândușa de toamnă, otrăvitoare
+  text: Frunze mai rigide, fără codiță, care ies direct din pământ, fără miros de usturoi. Primăvara are doar frunze. Dacă ai orice dubiu sau gustul e amar, nu mânca.
 - titlu: Măceșele și murele
   text: Ușor de recunoscut. Din măceșe scoți semințele și perii, care irită gâtul.
 - titlu: Unde nu culegi
@@ -23,5 +25,11 @@ greseli:
 - Culegi o mână întreagă de frunze fără să te uiți la fiecare.
 - Crezi că dacă mănâncă un animal, poți mânca și tu.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: ANSES, brândușa de toamnă confundată cu leurda
+  url: https://www.anses.fr/en/node/154198
+  limba: en
+- nume: Newsweek România, intoxicații după confuzia cu leurda
+  url: https://newsweek.ro/actualitate/au-crezut-ca-mananca-leurda-dar-au-ajuns-la-spital-au-cules-plante-otravitoare-si-le-au-gatit
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Începe cu plante pe care le cumperi din piață de la producători, ca să le înveți mirosul și forma.

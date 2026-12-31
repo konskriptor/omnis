@@ -24,5 +24,11 @@ greseli:
 - Pui izolația lipită de folie, fără spațiu de aer.
 - Alegi doar după preț, fără garanție scrisă.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: HSE, sfaturi pentru lucrări la acoperișul casei
+  url: https://www.hse.gov.uk/PUBNS/cis60.pdf
+  limba: en
+- nume: HSE, Roof work
+  url: https://hse.gov.uk/construction/safetytopics/roofwork.htm
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Furtuna a smuls acoperișul? Oprește curentul în camerele ude, fotografiază pentru asigurare și cheamă o echipă cu ham.

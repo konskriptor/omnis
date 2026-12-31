@@ -29,5 +29,11 @@ greseli:
 - 'Electrodul se lipește: curent prea mic sau mână prea lentă.'
 - 'Găurești tabla: curent prea mare.'
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: HSE, Safety risks from welding
+  url: https://www.hse.gov.uk/Welding/other-welding-risks.htm
+  limba: en
+- nume: HSE, Health risks from welding
+  url: https://hse.gov.uk/welding/health-risks-welding.htm
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Pentru rezistență, cum ar fi scări, cârlige de remorcare, cadre sau balcoane, lucrează un sudor autorizat.

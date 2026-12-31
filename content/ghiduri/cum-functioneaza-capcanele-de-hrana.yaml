@@ -3,7 +3,7 @@ timp: 5 minute
 stare: Cere părerea unui specialist
 actualizat: 31 decembrie 2026
 pericole:
-- Prinderea animalelor sălbatice cu lațuri și capcane e braconaj și se pedepsește.
+- Vânătoarea cu capcane neautorizate e trecută la braconaj în legea vânătorii și se pedepsește.
 - O capcană uitată continuă să rănească după ce ai plecat.
 pasi:
 - titlu: Ideea de bază
@@ -19,5 +19,11 @@ pasi:
 greseli:
 - Crezi că mâncarea e prima problemă. Frigul și lipsa apei sunt mai urgente.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Alba24, regulile din legea vânătorii
+  url: https://alba24.ro/reguli-pentru-a-vana-legal-precizari-privind-autorizarea-organizarea-si-practicarea-vanatorii-609675.html
+  limba: ro
+- nume: Universul Argeșean, ce e interzis în legea vânătorii
+  url: https://www.universulargesean.ro/daca-esti-pasionat-de-vanatoare-trebuie-sa-stii-si-prevederile-legale-totul-despre-vanatoare/
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Dacă ești blocat, rămâi pe loc, ține-te cald, bea apă sigură și sună la 112.

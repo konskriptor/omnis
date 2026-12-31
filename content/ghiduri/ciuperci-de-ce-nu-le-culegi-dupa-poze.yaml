@@ -1,6 +1,6 @@
 rezumat: Ciupercile mortale seamănă cu cele bune. O poză sau o aplicație nu poate face diferența în locul unui specialist.
 timp: 5 minute
-stare: Cere părerea unui specialist
+stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Buretele viperei poate distruge ficatul. Simptomele apar adesea abia după 6-24 de ore, când e deja târziu.
@@ -9,7 +9,7 @@ pasi:
 - titlu: De ce păcălesc pozele
   text: Culoarea se schimbă cu vârsta, ploaia și lumina. Semnele sigure sunt la baza piciorului, sub pământ, și nu apar în poză.
 - titlu: Miturile periculoase
-  text: Fierberea nu scoate toxina din cele mortale. Lingurița de argint nu se înnegrește. Viermii mănâncă și ciuperci otrăvitoare.
+  text: Fierberea nu scoate toxina din cele mortale. Lingurița de argint nu se înnegrește. Viermii mănâncă și ciuperci otrăvitoare, iar cele mâncate de viermi sau putrede se aruncă oricum.
 - titlu: Falsa însănătoșire
   text: După primele vărsături poți să te simți bine o zi, timp în care ficatul e atacat. De aceea mergi la spital oricum.
 - titlu: Cum înveți corect
@@ -20,5 +20,10 @@ greseli:
 - Te bazezi pe o aplicație de telefon.
 - Dai copiilor ciuperci culese din pădure.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Institutul Norvegian de Sănătate Publică, ciuperci otrăvitoare (broșură în română)
+  url: https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/rumensk_giftige-sopper-i-norge-2026.pdf
+  limba: ro
+- nume: Alba24, recomandările DSP Alba despre ciuperci
+  url: https://alba24.ro/dsp-alba-sfaturi-si-recomandari-privind-consumul-de-ciuperci-simptomele-care-anunta-intoxicatia-665922.html
+  limba: ro
 planb: Dacă ai cules deja și nu ești sigur, aruncă-le pe toate, inclusiv pe cele care le-au atins.

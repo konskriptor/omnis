@@ -8,9 +8,9 @@ pericole:
 - Dacă cineva a leșinat în fântână, nu coborî după el. Sună la 112.
 pasi:
 - titlu: Actele
-  text: Întreabă primăria și Apele Române înainte. Regulile diferă după adâncime și folosință.
+  text: Pentru gospodăria proprie, Apele Române spun că poți lua până la 0,2 litri pe secundă fără aviz. Pentru foraje mai adânci sau alte folosințe, presa indică acorduri și praguri diferite, așa că întreabă în scris primăria și Apele Române înainte să începi.
 - titlu: Locul
-  text: Cât mai departe și mai sus de fosă, grajd și gunoi. Regula obișnuită e minimum 30 de metri. Întreabă DSP-ul.
+  text: Cât mai departe și mai sus de fosă, grajd și gunoi. Presa citează un minimum legal de 10 metri față de fosă, din Ordinul 119/2014. Mai departe e mai sigur. Confirmă la DSP.
 - titlu: Puț forat sau fântână săpată
   text: Forajul e mai sigur, mai rapid și mai curat. Fântâna largă ține apă de rezervă.
 - titlu: Cum se sapă
@@ -25,5 +25,14 @@ greseli:
 - Bei apa pentru că e limpede. Nitrații nu se văd și sunt periculoși la sugari.
 - Lași fântâna descoperită.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Digi24, precizările Apelor Române despre fântâni
+  url: https://digi24.ro/stiri/actualitate/stire-falsa-din-online-demontata-de-autoritati-nu-se-pedepseste-penal-folosirea-apei-din-fantanile-proprii-si-nici-nu-se-platesc-taxe-3867209
+  limba: ro
+- nume: Capital, acte și avize pentru fântâni și puțuri
+  url: https://www.capital.ro/reguli-in-curte-sau-teren-daca-vrei-o-fantana-sau-un-put-de-apa-lista-completa-de-acte-avize-si-obligatii-pentru-proprietari.html
+  limba: ro
+- nume: Playtech, distanțele legale față de fosă
+  url: https://playtech.ro/2025/ce-distanta-trebuie-sa-existe-intre-fosa-casa-si-vecini-reguli-legale-obligatorii/
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Apa are nitrați? Fierberea nu ajută, îi concentrează. Folosește apă îmbuteliată pentru copii.

@@ -1,9 +1,9 @@
 rezumat: 'Ecran negru, dar cu sunet: de multe ori s-a ars iluminarea din spate. Se schimbă benzile, cu ecranul scos foarte atent.'
 timp: 2-3 ore
-stare: Cere părerea unui specialist
+stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
-- Scoate televizorul din priză și așteaptă cel puțin 30 de minute. Placa de alimentare rămâne încărcată și poate ucide.
+- Scoate televizorul din priză înainte să-l deschizi. Condensatoarele de pe placa de alimentare pot rămâne încărcate și nu există un timp de așteptare care să garanteze că s-au golit.
 - Nu atinge placa de alimentare și nu măsura cu televizorul deschis în priză.
 - Ecranul se crapă la o apăsare. Lucrați doi.
 materiale:
@@ -29,5 +29,13 @@ greseli:
 - Comanzi după diagonală, nu după cod.
 - Lași praf sau amprente între foi. Se văd pe ecran.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: iFixit, General Safety Warnings
+  url: https://www.ifixit.com/Info/Device_Safety
+  limba: en
+- nume: iFixit, TV Backlight Issue
+  url: https://www.ifixit.com/Wiki/TV_Backlight_Issue
+  limba: en
+- nume: TV Parts Today, DIY TV Repair Safety Guide
+  url: https://tvpartstoday.com/blogs/blog/diy-tv-repair-safety-guide-how-to-fix-your-tv-safely-and-avoid-common-mistakes
+  limba: en
 planb: Costul la service e de multe ori apropiat de cel al pieselor plus riscul ecranului. Cere întâi un preț.

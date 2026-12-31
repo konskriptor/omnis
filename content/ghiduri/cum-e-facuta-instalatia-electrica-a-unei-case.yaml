@@ -10,7 +10,7 @@ pasi:
 - titlu: Tabloul
   text: Întrerupătorul general oprește tot. Siguranțele automate taie circuitul la suprasarcină sau scurtcircuit.
 - titlu: Protecția diferențială
-  text: 'Oprește în fracțiuni de secundă când curentul scapă printr-un om. Apasă butonul T o dată pe lună: trebuie să cadă.'
+  text: 'Oprește în fracțiuni de secundă când curentul scapă printr-un om. Apasă butonul T cel puțin o dată la 3 luni: trebuie să cadă. Dacă nu cade, cheamă electricianul.'
 - titlu: Circuitele
   text: Lumina, prizele, cuptorul, mașina de spălat și boilerul au linii separate, cu cabluri de grosimi diferite.
 - titlu: Culorile
@@ -23,5 +23,11 @@ greseli:
 - Înlocuiești o siguranță cu una mai mare ca să nu mai cadă. Cablul ia foc.
 - Legi prelungitoare unul de altul.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Electrical Safety First, RCDs explained
+  url: https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/rcds-explained/
+  limba: en
+- nume: Newham Council, ghid vizual de siguranță electrică
+  url: https://www.newham.gov.uk/downloads/file/851/visualelectricalguidance
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Casă veche, cu fire de aluminiu sau fără diferențial? Cere o verificare. E mai ieftină decât un incendiu.

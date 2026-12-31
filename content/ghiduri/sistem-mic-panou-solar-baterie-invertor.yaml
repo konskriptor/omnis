@@ -25,5 +25,8 @@ greseli:
 - Pui cabluri subțiri. Se încălzesc.
 - Aștepți iarna aceeași energie ca vara.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: 'Victron, manualul regulatorului MPPT: siguranțe și ordinea de legare'
+  url: https://www.victronenergy.com/media/pg/Manual_BlueSolar_MPPT_75-10_up_to_100-20/en/installation.html
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Cel mai simplu și mai sigur: o stație portabilă gata făcută, cu panou pliabil. Pentru casă, lucrează firmă atestată ANRE.'

@@ -1,6 +1,6 @@
 rezumat: Curentul încălzește o rezistență, termostatul o oprește, iar siguranțele termice previn incendiul. Verifici doar ce e în afara carcasei.
 timp: 10 minute
-stare: Cere părerea unui specialist
+stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Nu deschide radiatorul și nu ocoli termostatul sau siguranța termică. Sunt tot ce stă între tine și incendiu.
@@ -23,5 +23,10 @@ greseli:
 - Usuci haine pe el.
 - Îl lași pornit când dormi sau pleci.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: CPSC, Reducing Fire Hazards for Portable Electric Heaters
+  url: https://www.cpsc.gov/s3fs-public/pdfs/blk_media_098.pdf
+  limba: en
+- nume: Statul Massachusetts, Space Heater Safety
+  url: https://www.mass.gov/info-details/space-heater-safety
+  limba: en
 planb: Costă mult? Etanșează geamurile și încălzește o singură cameră.

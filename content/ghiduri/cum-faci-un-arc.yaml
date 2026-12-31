@@ -4,7 +4,7 @@ stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Doar pentru tras la țintă, pe teren deschis, cu un mal sau un panou în spate. Nimeni nu stă în fața ta sau lângă țintă.
-- Vânătoarea cu arcul este interzisă în România.
+- Vânătoarea cu arcul e trecută la braconaj în legea vânătorii.
 - Poartă ochelari. Un arc prost făcut se rupe în fața ta. Nu-l întinde și nu-i da drumul fără săgeată.
 materiale:
 - O nuia dreaptă, fără noduri, de alun sau frasin, groasă de 3-4 cm și cât tine de înaltă
@@ -27,5 +27,8 @@ greseli:
 - Subțiezi partea din față și arcul se rupe.
 - Te grăbești să-l întinzi la maximum.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universul Argeșean, ce e interzis în legea vânătorii
+  url: https://www.universulargesean.ro/daca-esti-pasionat-de-vanatoare-trebuie-sa-stii-si-prevederile-legale-totul-despre-vanatoare/
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Pentru copii, ia un arc de jucărie cu săgeți cu ventuză. Pentru sport, mergi la un club de tir cu arcul: ai instructor și echipament verificat.'
