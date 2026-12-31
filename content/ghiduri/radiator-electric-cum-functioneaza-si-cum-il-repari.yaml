@@ -1,0 +1,27 @@
+rezumat: Curentul încălzește o rezistență, termostatul o oprește, iar siguranțele termice previn incendiul. Verifici doar ce e în afara carcasei.
+timp: 10 minute
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Nu deschide radiatorul și nu ocoli termostatul sau siguranța termică. Sunt tot ce stă între tine și incendiu.
+- Nu construi un radiator de 230 V.
+- Direct în priză, niciodată în prelungitor. La un metru de perdele, pat și haine.
+pasi:
+- titlu: Cum funcționează
+  text: Un model de 2.000 W trage aproape 9 amperi. De aceea se încălzesc prizele slabe și prelungitoarele.
+- titlu: Tipuri
+  text: Convectorul încălzește aerul, cel cu ulei ține cald după oprire, cel cu infraroșu încălzește doar ce are în față.
+- titlu: Nu pornește
+  text: Verifică priza cu o lampă, apoi siguranța, termostatul la maximum și comutatorul de răsturnare de dedesubt.
+- titlu: Pornește și se oprește
+  text: E posibil să fie plin de praf sau acoperit. Scoate-l din priză, lasă-l să se răcească și aspiră grilele din exterior.
+- titlu: Priza e caldă sau maronie
+  text: Oprește, nu o mai folosi și cheamă electricianul.
+- titlu: Când îl arunci
+  text: Cablu tăiat, miros de ars, scântei, scurgere de ulei. Se duce la colectarea aparatelor electrice.
+greseli:
+- Usuci haine pe el.
+- Îl lași pornit când dormi sau pleci.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Costă mult? Etanșează geamurile și încălzește o singură cameră.

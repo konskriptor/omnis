@@ -1,0 +1,40 @@
+rezumat: Întâi siguranța și apa, apoi căldura și mâncarea, în ordinea în care se strică.
+timp: 15 minute de citit
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu ține generator, grătar sau sobă de camping în casă. Monoxidul de carbon ucide fără să miroasă.
+- Lumânările se țin pe farfurie, departe de perdele, și se sting înainte de culcare.
+materiale:
+- Apă, lanterne, baterii, radio
+- Conserve, aragaz de camping folosit doar afară
+- Pături, saci menajeri, hârtie igienică
+pasi:
+- titlu: Prima oră
+  text: Află de la furnizor și la radio ce s-a întâmplat. Scoate din priză aparatele cu motor și ecran. Lasă o lampă aprinsă, ca să știi când revine curentul.
+- titlu: Strânge apă
+  text: Cât timp mai curge, umple oale, sticle și cada. Socotește cel puțin 3 litri de om pe zi pentru băut și gătit.
+- titlu: Mâncarea, în ordine
+  text: 'Întâi frigiderul: închis, ține rece cam 4 ore. Apoi congelatorul: plin, ține cam 48 de ore, pe jumătate plin, 24. La urmă conservele.'
+- titlu: Căldura
+  text: Stați toți într-o singură cameră mică. Puneți pături la geamuri și sub uși, dar lăsați aerisire dacă ardeți ceva.
+- titlu: Toaleta
+  text: Toarnă o găleată de apă folosită direct în vas. Dacă nu ai apă, pune un sac menajer gros în vas și rumeguș sau nisip deasupra.
+- titlu: Telefonul
+  text: Modul de economisire, mesaje în loc de apeluri. Încarcă-l din mașină, afară, nu în garaj.
+- titlu: Vecinii
+  text: Verificați-i zilnic pe cei bătrâni, bolnavi sau cu copii mici.
+greseli:
+- Deschizi des frigiderul.
+- Guști mâncarea ca să vezi dacă e bună. Dacă ai dubii, o arunci.
+surse:
+- nume: FoodSafety.gov, Three ways to keep food safe when you lose power
+  url: https://www.foodsafety.gov/blog/three-ways-keep-food-safe-when-you-lose-power
+  limba: en
+- nume: Planul de supraviețuire pentru primele 72 de ore
+  url: https://mediaflux.ro/wp-content/uploads/2026/03/Planul-de-supravietuire-pentru-primele-72-de-ore.pdf
+  limba: ro
+- nume: CDC, Carbon Monoxide Poisoning Basics
+  url: https://www.cdc.gov/carbon-monoxide/about/index.html
+  limba: en
+planb: Dacă e prea frig, cineva depinde de un aparat medical sau rămâneți fără apă, plecați la rude sau cereți ajutor la primărie. Pentru urgențe, 112.

@@ -1,0 +1,33 @@
+rezumat: Montezi bateria pe chiuvetă înainte să o așezi, apoi legi scurgerea și apa.
+timp: 2-3 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Oprește apa la robinetele de sub chiuvetă sau la contor.
+- Ochelari la tăiat blatul. Verifică să nu fie cabluri sau țevi dedesubt.
+materiale:
+- Chiuvetă, baterie, sifon cu ventil, racorduri
+- Silicon sanitar, șurubelniță, chei, fierăstrău pendular
+pasi:
+- titlu: Marchează decupajul
+  text: Folosește șablonul din cutie. Verifică distanța față de perete și de corpul de jos.
+- titlu: Taie blatul
+  text: Găurește în colțuri, taie cu pendularul și acoperă muchia tăiată cu silicon, ca să nu se umfle.
+- titlu: Montează bateria și ventilul
+  text: Pe chiuvetă, cât e încă pe masă. E mult mai ușor.
+- titlu: Așază chiuveta
+  text: Bandă sau cordon de silicon sub margine, apoi prinde clemele de dedesubt, pe rând.
+- titlu: Leagă scurgerea
+  text: Sifonul se strânge cu mâna, cu garniturile drepte. Țeava coboară ușor spre perete.
+- titlu: Leagă apa
+  text: Cald la stânga, rece la dreapta. Strânge cu mâna și încă un sfert de tură.
+- titlu: Probează
+  text: Umple chiuveta, dă-i drumul și verifică cu hârtie uscată toate îmbinările.
+greseli:
+- Tai blatul fără să verifici corpul de dedesubt.
+- Folosești chiuveta înainte să se întărească siliconul, 24 de ore.
+surse:
+- nume: B&Q, How to remove and fit a kitchen tap
+  url: https://www.diy.com/ideas-advice/how-to-remove-fit-a-kitchen-tap/CC_npcart_400186.art
+  limba: en
+planb: 'Chiuveta stă pe corp, nu în blat? Sari peste decupaj: o așezi pe rama corpului și o prinzi cu colțare.'

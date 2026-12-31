@@ -1,0 +1,28 @@
+rezumat: Norii înalți și subțiri anunță schimbarea cu o zi înainte. Norii în formă de turn anunță furtuna în ore.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Tunet înseamnă că fulgerul te poate atinge. Intră într-o clădire sau în mașină și stai 30 de minute după ultimul tunet.
+- La munte, coboară de pe creastă când norii cresc în înălțime, de obicei după prânz.
+pasi:
+- titlu: Cirrus, fire albe sus
+  text: Vreme bună acum. Dacă se îndesesc, vine ploaie în 24-36 de ore.
+- titlu: Halou în jurul Lunii sau al Soarelui
+  text: Nor subțire și înalt. Schimbare probabilă în o zi-două.
+- titlu: Cumulus, ghemotoace albe
+  text: 'Mici și rare: zi frumoasă. Dacă cresc ca o conopidă înainte de prânz, urmează furtună.'
+- titlu: Cumulonimbus, turn cu vârf plat
+  text: Furtună, grindină, vânt. Adăpostește-te.
+- titlu: Stratus, tavan gri
+  text: Burniță sau ploaie măruntă, ore întregi.
+- titlu: Lentile peste munte
+  text: Vânt foarte puternic la înălțime.
+- titlu: Alte semne
+  text: 'Presiunea scade repede, vântul își schimbă direcția, se răcește brusc: frontul e aproape.'
+greseli:
+- Te adăpostești sub un copac singur.
+- Te bazezi doar pe nori. Verifică și prognoza ANM.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Prins în furtună pe munte: departe de creastă, stânci singure și apă. Ghemuiește-te pe rucsac, cu picioarele lipite, la câțiva metri unii de alții.'

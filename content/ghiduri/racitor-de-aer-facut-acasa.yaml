@@ -1,0 +1,30 @@
+rezumat: Un ventilator care suflă peste sticle cu gheață răcește o persoană, nu o cameră.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Ține apa departe de ventilator, prelungitor și priză. Sticlele stau în tavă, în fața lui, nu pe el.
+- La caniculă, bătrânii, copiii și bolnavii au nevoie de un loc cu adevărat răcoros.
+materiale:
+- Ventilator de masă
+- 3-4 sticle de plastic cu apă și puțină sare, congelate
+- Tavă și prosop
+pasi:
+- titlu: Îngheață sticlele
+  text: Umple-le pe trei sferturi, altfel crapă. Lasă-le o noapte.
+- titlu: Pregătește tava
+  text: Prosop dedesubt, ca să prindă apa.
+- titlu: Așază
+  text: Tava la 30-40 cm în fața ventilatorului, pe o suprafață stabilă, mai jos decât el.
+- titlu: Stai în dreptul lui
+  text: La 1-2 metri. Efectul ține câteva ore.
+- titlu: Schimbă sticlele
+  text: Folosește două seturi, pe rând.
+- titlu: Răcește casa altfel
+  text: Jaluzele trase ziua, pe afară dacă se poate, și geamuri larg deschise noaptea.
+greseli:
+- Crezi că scade temperatura camerei. Congelatorul încălzește bucătăria la loc.
+- Lași apa să se scurgă pe jos.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Fără gheață: prosop umed pe ceafă și ventilator. Peste 35 de grade, doar ventilatorul nu ajută: du-te într-un loc cu aer condiționat.'

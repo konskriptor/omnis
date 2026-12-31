@@ -1,0 +1,39 @@
+rezumat: Ventuza rezolvă multe înfundări, iar curățarea sifonului pe cele mai multe dintre celelalte. Soluțiile chimice le lași la urmă.
+timp: 30 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu amesteca niciodată soluții de desfundat între ele, cu clor sau cu oțet. Pot scoate gaze toxice.
+- Dacă ai turnat deja o soluție chimică, nu folosi ventuza și nu desface sifonul. Te poate stropi.
+materiale:
+- Ventuză pentru chiuvetă; una separată pentru WC
+- Găleată, mănuși, cârpe
+- Sârmă sau spirală de desfundat
+pasi:
+- titlu: Scoate ce se vede
+  text: Ridică dopul sau sita și scoate părul și resturile cu mâna, cu mănuși.
+- titlu: Astupă preaplinul
+  text: Pune o cârpă udă în gaura de sus a lavoarului sau în cealaltă cuvă. Altfel ventuza împinge doar aer.
+- titlu: Folosește ventuza
+  text: Lasă apă cât să acopere cauciucul. Apasă și trage scurt, de 15-20 de ori, apoi ridică brusc. Repetă de câteva ori.
+- titlu: Curăță sifonul
+  text: Pune găleata sub țeava îndoită de sub chiuvetă. Desfă piulițele cu mâna, golește-l, spală-l în altă parte și montează-l la loc cu garniturile drepte.
+- titlu: Folosește spirala
+  text: Dacă sifonul era curat, bagă spirala în țeava din perete și rotește-o până trece de dop. Apoi lasă apă caldă câteva minute.
+- titlu: La WC
+  text: Folosește ventuza cu guler și mișcări lente. Dacă apa urcă, închide robinetul de lângă rezervor și așteaptă să scadă.
+greseli:
+- Tragi apa de mai multe ori la WC-ul înfundat.
+- Strângi sifonul de plastic cu cleștele și crăpi piulițele.
+- Torni ulei în chiuvetă. Se întărește în țevi.
+surse:
+- nume: Bob Vila, Unclogging a Sink
+  url: https://www.bobvila.com/articles/unclogging-a-sink/
+  limba: en
+- nume: ABC7 Chicago, How to clean the P-trap under your sink
+  url: https://abc7chicago.com/post/whats-slowing-drain-how-clean-trap-sink/19036765/
+  limba: en
+- nume: This Old House, How to Clear Any Clogged Drain
+  url: https://www.thisoldhouse.com/plumbing/how-to-clear-any-clogged-drain
+  limba: en
+planb: S-au înfundat deodată chiuveta, cada și WC-ul? Problema e pe coloană sau la canalizare. Oprește apa și sună administratorul sau un instalator.

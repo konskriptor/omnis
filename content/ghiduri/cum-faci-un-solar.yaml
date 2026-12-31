@@ -1,0 +1,31 @@
+rezumat: Arce ancorate bine, folie întinsă pe vreme caldă și aerisire la ambele capete.
+timp: 1-2 zile
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Vântul îl ia dacă nu e ancorat. Lucrați doi și nu montați folia pe vânt.
+materiale:
+- Țeavă metalică sau PVC gros pentru arce, țăruși de fier
+- Folie de solar cu protecție UV, 150-200 microni
+- Profile de prindere, scânduri, uși la capete
+pasi:
+- titlu: Alege locul
+  text: Soare toată ziua, plat, ferit de vânt. Lungimea pe direcția est-vest prinde mai multă lumină primăvara.
+- titlu: Bate țărușii
+  text: La 1-1,5 metri unul de altul, 50 cm în pământ, pe două linii paralele la 3 metri.
+- titlu: Pune arcele
+  text: Peste țăruși. Leagă-le sus cu o țeavă lungă și pune diagonale la capete.
+- titlu: Fă ușile
+  text: La ambele capete, largi, pentru aer.
+- titlu: Întinde folia
+  text: Pe vreme caldă și fără vânt. Trage egal, prinde în profile, îngroapă marginile 20-30 cm.
+- titlu: Protejează folia
+  text: Bandă pe metal unde o atinge. Se rupe întâi acolo.
+- titlu: Primăvara
+  text: Deschide când trec 25 de grade înăuntru.
+greseli:
+- Folosești folie obișnuită, fără UV. Se fărâmă într-un sezon.
+- Uiți aerisirea și fierbi plantele.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Spațiu mic? Fă un tunel jos, din arce de un metru și folie prinsă cu saci de nisip.

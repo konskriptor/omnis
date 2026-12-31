@@ -1,0 +1,43 @@
+rezumat: Roșu la roșu, negru la mașina bună, iar ultimul clește negru pe metal, nu pe bateria descărcată.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Bateria poate scoate gaz care explodează. Fără țigară, foc sau scântei lângă ea.
+- Nu încerca dacă bateria e crăpată, umflată, curge sau e înghețată.
+- Mașinile nu se ating între ele, iar cleștii nu se ating unul de altul. Pentru hibride și electrice, urmează doar manualul.
+materiale:
+- Cabluri de pornire groase, nedeteriorate
+- O mașină cu baterie de aceeași tensiune, 12 V
+pasi:
+- titlu: Oprește ambele mașini
+  text: Contactul luat, luminile și radioul stinse, frâna trasă. Găsește + și − la ambele baterii.
+- titlu: Primul clește roșu
+  text: Îl prinzi pe borna + a bateriei descărcate.
+- titlu: Al doilea clește roșu
+  text: Îl prinzi pe borna + a bateriei bune.
+- titlu: Primul clește negru
+  text: Îl prinzi pe borna − a bateriei bune.
+- titlu: Ultimul clește negru
+  text: Îl prinzi pe o piesă de metal nevopsită de pe motorul mașinii descărcate, departe de baterie.
+- titlu: Pornește
+  text: Pornește mașina bună și așteaptă 3-5 minute. Apoi încearcă mașina descărcată, cel mult câteva secunde o dată.
+- titlu: Scoate cablurile invers
+  text: Începe cu negrul de pe metal, apoi negrul de la mașina bună, roșul de la mașina bună și ultimul roșu.
+- titlu: Mergi puțin
+  text: Condu cel puțin 30 de minute, apoi verifică bateria la service. Dacă se descarcă din nou, e bateria sau alternatorul.
+greseli:
+- Pui ultimul negru pe borna bateriei descărcate, unde o scânteie e periculoasă.
+- Inversezi + cu −. Poți arde electronica.
+surse:
+- nume: The AA, Using jump leads
+  url: https://theaa.com/breakdown-cover/advice/using-jump-leads
+  limba: en
+- nume: AAA, How to Jump a Battery
+  url: https://www.aaa.com/autorepair/articles/how-to-jump-a-battery-and-get-yourself-back-on-the-road
+  limba: en
+imagine:
+  fisier: auto/cabluri.svg
+  alt: Ordinea celor patru clești între cele două baterii
+  text: 'Le legi în ordinea 1, 2, 3, 4 și le scoți invers: 4, 3, 2, 1.'
+planb: Un pornitor portabil face același lucru fără a doua mașină. Tractarea sau împinsul merg doar la cutie manuală și pot strica catalizatorul.

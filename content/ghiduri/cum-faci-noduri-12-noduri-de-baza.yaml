@@ -1,0 +1,40 @@
+rezumat: 'Începe cu patru noduri: ochi fix, legat de stâlp, unit două sfori și legat un pachet. Celelalte vin ușor după ele.'
+timp: 45 de minute de exersat
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu folosi ce ai învățat aici pentru cățărat, ridicat oameni sau greutăți deasupra capului. Acolo ai nevoie de instruire.
+materiale:
+- Doi metri de sfoară groasă, ușor de ținut
+- Un băț sau un picior de masă pentru exersat
+pasi:
+- titlu: Nodul opt
+  text: Fă o buclă, treci capătul pe după sfoară și înapoi prin buclă, ca un 8. Oprește sfoara să iasă dintr-un inel sau dintr-o gaură.
+- titlu: Nodul bulină
+  text: Face un ochi care nu se strânge. Fă o buclă mică pe sfoară. Capătul iese prin ea de jos în sus, trece pe după sfoara lungă și intră înapoi prin buclă. Strânge trăgând de ambele părți.
+- titlu: Nodul de par
+  text: Leagă sfoara de un stâlp. Dă o tură pe după stâlp, încă o tură peste prima, în cruce, și bagă capătul pe sub a doua tură. Ține cât timp sfoara e întinsă.
+- titlu: Nodul de țesător
+  text: Unește două sfori, chiar de grosimi diferite. Îndoaie sfoara groasă ca un U. Cea subțire intră prin U, îl ocolește pe la spate și se bagă sub ea însăși.
+- titlu: Nodul lat
+  text: Leagă pachete și bandaje. Dreapta peste stânga, apoi stânga peste dreapta. Iese plat și simetric.
+- titlu: Exersează fără să te uiți
+  text: Repetă fiecare nod de zece ori, apoi cu ochii închiși. Un nod îți e de folos când îl faci pe întuneric, cu mâinile reci.
+greseli:
+- Unești cu nodul lat două sfori care țin o greutate. Se poate desface; folosește nodul de țesător.
+- Lași capătul prea scurt. Trebuie să rămână cel puțin de zece ori grosimea sforii.
+- Nu strângi nodul înainte să-l folosești.
+intrebari:
+- i: Unde le văd mișcate?
+  r: Scanează codul de mai jos. Site-ul le arată pas cu pas, în mișcare.
+surse:
+- nume: Animated Knots, Basic Knots
+  url: https://www.animatedknots.com/basic-knots
+  limba: en
+- nume: NSW Government, Knots
+  url: https://www.nsw.gov.au/employment/dogging-and-rigging/guide/part-1-general-rigging-principles/lifting-equipment/fibre-rope-and-slings/knots
+  limba: en
+planb: Dacă nu ții minte niciun nod, dă câteva ture în jurul stâlpului și fă două noduri simple peste sfoara întinsă. E urât, dar ține bine pentru treburi ușoare.
+video:
+  url: https://www.animatedknots.com/basic-knots
+  text: Animații pas cu pas, în engleză.

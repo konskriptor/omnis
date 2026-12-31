@@ -1,0 +1,43 @@
+rezumat: Slăbești prezoanele cu roata pe pământ, ridici mașina, schimbi roata, apoi strângi în cruce.
+timp: 30 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Oprește departe de trafic, pe loc drept și tare. Avarii, vestă, triunghi. Pe autostradă ieși după parapet și sună după ajutor, nu schimba roata lângă trafic.
+- Nu băga nicio parte a corpului sub mașină cât e în cric. Pasagerii coboară.
+materiale:
+- Roată de rezervă, cric, cheie de roți
+- Piuliță antifurt, dacă mașina are
+- Mănuși și lanternă
+pasi:
+- titlu: Asigură mașina
+  text: Trage frâna de mână, pune într-o viteză sau pe P și blochează cu o piatră roata din diagonală.
+- titlu: Slăbește prezoanele
+  text: Cu roata pe pământ, rotește-le spre stânga cam un sfert de tură. Nu le scoate încă.
+- titlu: Ridică mașina
+  text: Pune cricul la punctul marcat pe prag, cel mai apropiat de roată. Ridică până roata nu mai atinge solul.
+- titlu: Schimbă roata
+  text: Scoate prezoanele și roata. Bagă roata scoasă sub prag, ca siguranță. Pune roata de rezervă și strânge prezoanele cu mâna.
+- titlu: Coboară puțin și strânge
+  text: Ia roata de sub prag și lasă mașina până roata abia atinge solul. Strânge în stea, apoi coboar-o de tot și mai strânge o dată, tare.
+- titlu: Verifică după drum
+  text: Controlează presiunea la prima benzinărie. Strânge din nou după vreo 50 de kilometri. Roata îngustă de rezervă are limită de viteză, scrisă pe ea.
+greseli:
+- Slăbești prezoanele cu mașina ridicată. Poate cădea de pe cric.
+- Pui cricul sub prag, dar nu la punctul marcat.
+- Ungi prezoanele cu ulei sau vaselină.
+surse:
+- nume: The AA, How to change a tyre
+  url: https://www.theaa.com/breakdown-cover/advice/change-a-flat-tyre
+  limba: en
+- nume: RAC, How to change a tyre
+  url: https://www.rac.co.uk/drive/advice/car-maintenance/how-to-change-a-tyre/
+  limba: en
+- nume: Haynes, How to change a tyre
+  url: https://haynes.com/en-gb/tips-tutorials/how-change-tyre-your-car
+  limba: en
+imagine:
+  fisier: auto/roata.svg
+  alt: Ordinea în stea pentru cinci prezoane
+  text: Strânge în stea, nu în cerc, ca roata să se așeze drept.
+planb: Mașina are doar kit de pană? Merge pentru înțepături în mijlocul cauciucului, nu pentru tăieturi laterale. Mergi apoi încet, direct la vulcanizare.

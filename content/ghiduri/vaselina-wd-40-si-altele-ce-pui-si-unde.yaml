@@ -1,0 +1,28 @@
+rezumat: Sprayul degripant curăță și desface. Nu ține loc de unsoare. Pentru uns, alegi după piesă.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Spray-urile sunt inflamabile. Fără flacără și cu geamul deschis.
+- Nu pune ulei sau vaselină pe frâne și nici pe echipamente de oxigen.
+pasi:
+- titlu: Spray degripant, tip WD-40
+  text: Șuruburi ruginite, umezeală, urme de adeziv. Se evaporă repede, deci nu e lubrifiant de durată.
+- titlu: Vaselină cu litiu
+  text: Balamale de poartă, rulmenți, șine metalice. Rămâne pe loc, dar adună praf.
+- titlu: Spray siliconic
+  text: Garnituri de cauciuc, chedere, plastic, sertare. Nu atacă cauciucul.
+- titlu: Grafit sau PTFE uscat
+  text: Yale și încuietori. Uleiul strânge praf și le blochează.
+- titlu: Ulei subțire de mașină
+  text: Mașini de cusut, foarfeci, unelte. O picătură, apoi ștergi.
+- titlu: Unsoare de cupru
+  text: Șuruburi care stau la căldură și trebuie desfăcute peste ani.
+- titlu: Lanț de bicicletă
+  text: Doar ulei special de lanț. Degripantul îl spală de unsoare.
+greseli:
+- Pui lubrifiant nou peste mizerie veche. Curăță întâi.
+- Pui prea mult.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Scârțâie o balama din casă și n-ai nimic? Scoate bolțul și freacă-l cu puțină ceară de lumânare.

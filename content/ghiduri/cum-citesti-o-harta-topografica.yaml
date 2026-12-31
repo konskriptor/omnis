@@ -1,0 +1,28 @@
+rezumat: 'Liniile de altitudine îți arată relieful: dese înseamnă abrupt, rare înseamnă domol.'
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Harta nu arată zăpada, avalanșele sau podurile rupte. Întreabă la Salvamont înainte.
+materiale:
+- Hartă a zonei, 1:25.000 sau 1:50.000
+- Busolă, creion, riglă
+pasi:
+- titlu: Citește scara
+  text: La 1:50.000, un centimetru pe hartă înseamnă 500 de metri pe teren. La 1:25.000, 250 de metri.
+- titlu: Învață legenda
+  text: Albastru e apa, verde pădurea, maro relieful, negru drumurile și casele.
+- titlu: Citește liniile de nivel
+  text: Fiecare linie unește puncte la aceeași înălțime. Diferența dintre două linii e scrisă în legendă, de obicei 10 sau 20 de metri.
+- titlu: Recunoaște formele
+  text: 'Cercuri închise: vârf. Linii în V cu vârful spre altitudine mare: vale. V spre altitudine mică: creastă.'
+- titlu: Orientează harta
+  text: Pune busola pe ea și rotește-le până când nordul hărții se potrivește cu acul.
+- titlu: Socotește timpul
+  text: Cam o oră la 4 km de drum plan, plus o oră la fiecare 400-500 de metri de urcuș.
+greseli:
+- Numeri doar kilometrii și uiți urcușul.
+- Te uiți pe hartă abia când te-ai rătăcit.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Ai pierdut locul pe hartă? Întoarce-te la ultimul punct sigur: o intersecție, un pod, un marcaj.'

@@ -1,0 +1,39 @@
+rezumat: Resturi verzi, resturi uscate, apă și aer. Pune de două-trei ori mai mult uscat decât verde și nu va mirosi.
+timp: 20 de minute pe săptămână
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu pune carne, lactate, ulei sau excremente de câine și pisică. Atrag șobolani și pot aduce boli.
+materiale:
+- Ladă de lemn, plasă sau un colț de grădină, cam un metru pe un metru
+- Furcă
+- Frunze uscate, paie sau carton rupt
+pasi:
+- titlu: Alege locul
+  text: Direct pe pământ, la semiumbră, aproape de grădină.
+- titlu: Pune un strat de crengi
+  text: 10 cm de crengi subțiri la bază, ca să intre aer.
+- titlu: Adaugă verde
+  text: Coji de fructe și legume, iarbă tăiată, zaț de cafea, resturi de plante sănătoase.
+- titlu: Acoperă cu uscat
+  text: Frunze, paie, carton fără folie, rumeguș de lemn netratat. De două-trei ori volumul verdelui.
+- titlu: Verifică umezeala
+  text: Trebuie să fie ca un burete stors. Udă dacă e uscat, adaugă frunze dacă e ud.
+- titlu: Întoarce grămada
+  text: O dată la două-patru săptămâni, cu furca. Cu cât intră mai mult aer, cu atât e gata mai repede.
+- titlu: Folosește-l
+  text: E gata când e închis la culoare, sfărâmicios și miroase a pământ, de regulă după 3 luni până la un an.
+greseli:
+- Pui multă iarbă proaspătă odată. Se face o pastă care miroase.
+- Pui plante bolnave sau buruieni cu semințe.
+surse:
+- nume: EPA, Composting At Home
+  url: https://www.epa.gov/recycle/composting-home
+  limba: en
+- nume: Minnesota Pollution Control Agency, Start composting
+  url: https://www.pca.state.mn.us/start-composting-your-backyard
+  limba: en
+- nume: Brooklyn Botanic Garden, Composting Basics
+  url: https://www.bbg.org/article/composting_basics
+  limba: en
+planb: Stai la bloc? Folosește o ladă cu râme sau întreabă primăria despre colectarea resturilor biologice.

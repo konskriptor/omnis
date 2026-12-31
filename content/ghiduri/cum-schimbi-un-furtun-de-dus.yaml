@@ -1,0 +1,25 @@
+rezumat: Desfaci două piulițe cu mâna, verifici garniturile și pui furtunul nou.
+timp: 5 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Furtun nou cu garnituri, cârpă, bandă de teflon
+pasi:
+- titlu: Oprește apa la baterie
+  text: Nu trebuie oprită din casă.
+- titlu: Desfă furtunul vechi
+  text: Întâi de la pară, apoi de la baterie, spre stânga. Dacă nu merge, folosește o cârpă și un clește.
+- titlu: Curăță filetul
+  text: Calcarul iese cu oțet și o periuță.
+- titlu: Pune garniturile
+  text: Câte una la fiecare capăt. Fără ele curge.
+- titlu: Strânge cu mâna
+  text: Capătul conic la pară, cel cu piuliță la baterie.
+- titlu: Probează
+  text: Apă caldă și rece. Dacă picură, mai strânge puțin.
+greseli:
+- Strângi cu cleștele direct pe crom și îl zgârii.
+- Uiți garnitura veche lipită în baterie.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Para picură sau împroașcă? Ține-o o noapte în oțet amestecat cu apă, jumătate-jumătate.

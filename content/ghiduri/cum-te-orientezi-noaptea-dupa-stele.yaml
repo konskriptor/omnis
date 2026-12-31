@@ -1,0 +1,35 @@
+rezumat: În emisfera nordică, Steaua Polară arată nordul toată noaptea, tot anul. O găsești pornind de la Carul Mare.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu umbla noaptea pe munte doar după stele. Dacă ești rătăcit, oprește-te, protejează-te de frig și sună la 112.
+materiale:
+- Cer senin și puțină lumină în jur
+- Zece minute, ca ochii să se obișnuiască cu întunericul
+pasi:
+- titlu: Găsește Carul Mare
+  text: Caută șapte stele luminoase în formă de cratiță cu coadă. Seara, primăvara e sus pe cer, iar toamna e jos, aproape de orizont.
+- titlu: Alege cele două stele din față
+  text: Sunt cele de pe marginea cratiței, din partea opusă cozii.
+- titlu: Prelungește linia de cinci ori
+  text: Trage o linie de la steaua de jos prin cea de sus și mergi mai departe de cinci ori distanța dintre ele. Acolo e Steaua Polară. Nu e cea mai strălucitoare, dar e destul de singură.
+- titlu: Coboară la orizont
+  text: De la Steaua Polară coboară drept în jos până la orizont. Acela e nordul. Cu fața spre el, estul e la dreapta, vestul la stânga, iar sudul în spate.
+- titlu: Alege un reper
+  text: Ține minte un vârf, un copac sau o lumină din direcția aceea, ca să nu te uiți mereu în sus.
+greseli:
+- Crezi că Steaua Polară e cea mai luminoasă de pe cer.
+- Confunzi o planetă sau un avion cu o stea.
+surse:
+- nume: NASA, What is the North Star and How Do You Find It?
+  url: https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/
+  limba: en
+- nume: NASA Goddard, Finding the Pole Star
+  url: https://pwg.gsfc.nasa.gov/stargaze/Spolaris.htm
+  limba: en
+imagine:
+  fisier: stele/polara.svg
+  alt: Carul Mare, linia prin două stele și Steaua Polară, cu Casiopeea de partea cealaltă
+  text: Prelungește linia de cinci ori și ajungi la Steaua Polară.
+planb: Dacă nu vezi Carul Mare, caută Casiopeea, cinci stele în formă de W sau M, de partea cealaltă a Stelei Polare. Stelele din mijlocul ei arată aproximativ spre Polară.

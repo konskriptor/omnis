@@ -1,0 +1,30 @@
+rezumat: 'O etajeră din plăci tăiate la magazin e cel mai bun prim proiect: drepte, puține și ușor de montat.'
+timp: o zi
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Prinde de perete orice mobilă mai înaltă de un metru. Căzută peste un copil, îl poate ucide.
+materiale:
+- Plăci de pal melaminat sau lemn, tăiate la dimensiune
+- Șuruburi pentru PAL de 4 x 50, burghiu de 3 mm
+- Colțare și dibluri pentru perete
+- Echer, nivelă, bandă de cant
+pasi:
+- titlu: Desenează cu cote
+  text: Lățime 80 cm, adâncime 30 cm, rafturi la 30-35 cm. Rafturile de PAL mai lungi de 80 cm se îndoaie.
+- titlu: Fă lista de tăiat
+  text: Rafturile sunt mai scurte decât lățimea cu două grosimi de placă. Verifică de două ori.
+- titlu: Marchează rafturile
+  text: Pune cele două laterale lipite și trage liniile pe amândouă odată.
+- titlu: Găurește și montează
+  text: Începe cu raftul de jos și cel de sus, apoi restul. Verifică echerul.
+- titlu: Pune spatele
+  text: O placă subțire de PFL bătută în spate ține etajera dreaptă.
+- titlu: Prinde de perete
+  text: Colțar sus, diblu potrivit peretelui.
+greseli:
+- Sari peste spate și mobila se clatină.
+- Strângi prea tare în PAL și șurubul se învârte în gol.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Fără unelte: etajeră din lăzi de lemn prinse între ele și de perete.'

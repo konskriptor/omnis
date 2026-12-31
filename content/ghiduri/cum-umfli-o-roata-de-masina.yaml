@@ -1,0 +1,29 @@
+rezumat: La cauciucuri reci, la presiunea de pe eticheta din ușă, nu la cea scrisă pe cauciuc.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- 'Nu depăși presiunea maximă scrisă pe cauciuc. Unul cu umflătură în lateral poate exploda: nu-l umfla.'
+materiale:
+- Compresor cu manometru, la benzinărie sau de 12 V
+pasi:
+- titlu: Găsește presiunea
+  text: Etichetă pe stâlpul ușii șoferului sau pe capacul rezervorului. Diferă față, spate și încărcat.
+- titlu: Verifică la rece
+  text: După cel mult 2-3 km. La cald arată mai mult.
+- titlu: Pune furtunul
+  text: Scoate căpăcelul și apasă drept pe valvă, până nu mai fluieră.
+- titlu: Umflă pe rând
+  text: Câteva secunde, apoi citește. Dacă ai pus prea mult, apasă pinul valvei.
+- titlu: Căpăcelul la loc
+  text: Și roata de rezervă, care se verifică și ea.
+- titlu: Resetează martorul
+  text: Din meniul mașinii, dacă are senzor de presiune.
+greseli:
+- Umfli după ochi.
+- Reduci presiunea la cauciucuri calde, pe autostradă.
+surse:
+- nume: RAC, How to change a tyre
+  url: https://www.rac.co.uk/drive/advice/car-maintenance/how-to-change-a-tyre/
+  limba: en
+planb: O roată pierde aer în câteva zile? Are un cui sau valva defectă. Dă cu apă și săpun, caută bulele și mergi la vulcanizare.

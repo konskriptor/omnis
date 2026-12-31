@@ -1,0 +1,40 @@
+rezumat: Nu răspunde? Sună la 112 pe difuzor. Nu respiră normal? Apasă tare și repede în mijlocul pieptului și nu te opri.
+timp: 10 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Dacă e o urgență acum, sună la 112. Operatorul te îndrumă pas cu pas.
+- 'Verifică întâi să nu fie pericol: curent, gaz, trafic, foc.'
+- Gâfâitul rar și zgomotos nu e respirație normală. Începe resuscitarea.
+pasi:
+- titlu: Verifică
+  text: Scutură-l ușor de umeri și strigă-l.
+- titlu: Sună la 112
+  text: Imediat ce vezi că nu răspunde. Pune telefonul pe difuzor. Trimite pe cineva după defibrilator.
+- titlu: Uită-te la respirație
+  text: Dă-i ușor capul pe spate și ridică-i bărbia. Privește pieptul, cel mult 10 secunde. Dacă nu ești sigur, consideră că nu respiră normal.
+- titlu: Apasă pieptul
+  text: Podul palmei pe jumătatea de jos a sternului, cealaltă mână deasupra, brațele drepte. Apasă 5-6 cm, de 100-120 de ori pe minut. Lasă pieptul să revină.
+- titlu: Respirații, dacă ai fost instruit
+  text: 30 de apăsări, apoi 2 respirații, doar cât să se ridice pieptul. Dacă nu ai fost instruit, apasă fără oprire.
+- titlu: Defibrilatorul
+  text: Pornește-l și ascultă. Lipește electrozii pe pielea goală, ca în desenul de pe ei. Nimeni nu atinge omul la analiză și la șoc. Apoi apasă din nou, imediat.
+- titlu: La copii și sugari
+  text: Începe cu 5 respirații, apoi 30 de apăsări și 2 respirații. Apasă o treime din adâncimea pieptului. La sugar, folosește ambele degete mari, cu mâinile în jurul pieptului.
+greseli:
+- Aștepți să vezi dacă își revine singur.
+- Te oprești des să verifici.
+intrebari:
+- i: Pot să-i fac rău?
+  r: O coastă ruptă se vindecă. Fără apăsări, un om fără puls moare în câteva minute.
+surse:
+- nume: Resuscitation Council UK, Adult basic life support 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines
+  limba: en
+- nume: Resuscitation Council UK, How to do CPR
+  url: https://www.resus.org.uk/node/435
+  limba: en
+- nume: Resuscitation Council UK, algoritmul 2025 pentru copii
+  url: https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20out-of-hospital%20BLS%20algorithm%202025.pdf
+  limba: en
+planb: Ai obosit? Schimbați-vă la fiecare 2 minute, fără pauză. Continuă până respiră normal sau preia echipajul.

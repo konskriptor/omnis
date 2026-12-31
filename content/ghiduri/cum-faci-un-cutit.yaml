@@ -1,0 +1,32 @@
+rezumat: Dintr-o bandă de oțel deja călit scoți forma prin tăiere și pilire, fără forjă.
+timp: o zi
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Ochelari, mască de praf și mănuși. Nu folosi mănuși largi la mașini cu disc.
+- Verifică legea înainte să porți la tine un cuțit cu lamă fixă. În public poate fi interzis.
+materiale:
+- Lamă veche de fierăstrău sau bandă de oțel de scule, 3-4 mm
+- Polizor unghiular sau bomfaier, pile, glaspapir
+- Lemn tare pentru mâner, nituri, adeziv epoxidic
+pasi:
+- titlu: Desenează
+  text: Fă modelul pe carton, ține-l în mână, apoi copiază-l pe oțel. O lamă de 8-10 cm e ușor de folosit.
+- titlu: Taie forma
+  text: Rămâi la un milimetru în afara liniei. Răcește oțelul des în apă, ca să-și păstreze duritatea.
+- titlu: Pilește conturul
+  text: Până la linie, fără colțuri ascuțite la mâner.
+- titlu: Fă teșitura
+  text: Pilește ambele fețe spre tăiș, egal. Lasă tăișul gros de un milimetru.
+- titlu: Găurește pentru nituri
+  text: Două sau trei găuri în mâner. Oțelul călit cere burghiu de carbură, încet, cu ulei.
+- titlu: Pune mânerul
+  text: Lipește plăcile de lemn, bate niturile, strânge cu cleme 24 de ore, apoi rotunjește și dă cu ulei de in.
+- titlu: Ascute la urmă
+  text: Urmează ghidul despre ascuțit.
+greseli:
+- Supraîncălzești oțelul. Dacă se face albastru, acolo s-a înmuiat.
+- Ascuți înainte să pui mânerul și te tai.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Mai simplu: cumpără o lamă gata făcută și fă doar mânerul.'

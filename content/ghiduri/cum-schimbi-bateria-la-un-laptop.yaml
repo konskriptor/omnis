@@ -1,0 +1,35 @@
+rezumat: Cumperi bateria după codul de pe cea veche, deconectezi, schimbi, calibrezi.
+timp: 30-60 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- 'Baterie umflată: oprește laptopul, nu-l mai încărca și lucrează foarte atent sau du-l la service.'
+- Nu înțepa și nu îndoi bateria. Nu folosi șurubelnița ca levier.
+materiale:
+- Baterie nouă cu același cod
+- Șurubelnițe mici, pană de plastic
+pasi:
+- titlu: Verifică starea
+  text: În Windows, deschide PowerShell și scrie powercfg /batteryreport. Compară capacitatea de fabrică cu cea de acum.
+- titlu: Găsește codul
+  text: E scris pe bateria veche. Numele laptopului nu ajunge.
+- titlu: Oprește de tot
+  text: Închide, scoate încărcătorul și ține apăsat butonul de pornire 10 secunde.
+- titlu: Deschide capacul
+  text: Scoate toate șuruburile, inclusiv cele de sub picioarele de cauciuc. Desprinde marginile cu pana.
+- titlu: Deconectează întâi mufa bateriei
+  text: Trage de mufă, nu de fire.
+- titlu: Schimbă și închide
+  text: Aceleași șuruburi, aceleași locuri.
+- titlu: Calibrează
+  text: Încarcă la 100%, folosește-l până se închide, apoi încarcă din nou complet.
+greseli:
+- Cumperi cea mai ieftină baterie fără marcă.
+- Arunci bateria veche la gunoi. Se duce la colectare.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Laptopul merge direct din priză cu bateria scoasă? La multe modele da. E o soluție provizorie bună.
+maimult:
+- nume: iFixit, ghiduri de reparații cu poze
+  url: https://www.ifixit.com/Guide
+  limba: en

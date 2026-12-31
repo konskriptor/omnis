@@ -1,0 +1,29 @@
+rezumat: 'Chirpici: lut, nisip, paie și apă, turnate în formă și uscate la umbră.'
+timp: o zi, plus 4 săptămâni de uscat
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Pentru casă ai nevoie de proiect și autorizație. Aici e vorba de cuptor de grădină, bancă sau zid mic.
+materiale:
+- Pământ de sub stratul de grădină, nisip, paie tocate
+- Ramă de lemn, de exemplu 30 x 15 x 10 cm
+- Prelată și apă
+pasi:
+- titlu: Testează pământul
+  text: Pune-l într-un borcan cu apă, scutură și lasă o zi. Vrei cam o treime lut și restul mai mult nisip.
+- titlu: Amestecă
+  text: Pământ, apă puțină și paie, călcat cu picioarele pe prelată, până devine ca o pastă tare.
+- titlu: Fă o probă
+  text: 'O cărămidă uscată care crapă are prea mult lut: pune nisip. Una care se fărâmă are prea mult nisip.'
+- titlu: Toarnă
+  text: Udă rama, umple-o, apasă la colțuri, netezește și ridic-o imediat.
+- titlu: Usucă
+  text: Trei zile culcate, la umbră, apoi pe cant, cu loc între ele. Acoperă-le de ploaie. Durează 3-4 săptămâni.
+- titlu: Zidește
+  text: Cu mortar din același pământ, fără paie lungi, pe o bază de piatră, ca să nu tragă apă.
+greseli:
+- Le usuci la soare puternic și crapă.
+- Folosești pământ negru, de grădină. Are resturi vegetale și putrezește.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Plouă des? Fă un șopron simplu întâi. Chirpiciul moare de apă, nu de vârstă.

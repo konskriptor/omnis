@@ -1,0 +1,30 @@
+rezumat: Un magnet care se învârte lângă o bobină face curent. Un model mic aprinde un LED.
+timp: 2-3 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Magneții puternici strivesc pielea și nu se lasă la copii mici.
+- Tensiunea crește cu viteza. Rămâi la modelul mic, învârtit cu mâna.
+materiale:
+- 4 magneți de neodim mici, ax subțire (cui lung)
+- 60-100 de metri de sârmă emailată de 0,2 mm
+- Cutie de carton tare, LED roșu, glaspapir
+pasi:
+- titlu: Fă cadrul
+  text: O cutie de carton de 8 x 8 x 3 cm, cu axul trecut prin mijloc.
+- titlu: Pune magneții
+  text: Doi de o parte și doi de alta a axului, prinși strâns. Trebuie să se învârtă liber înăuntru.
+- titlu: Înfășoară bobina
+  text: Toată sârma în jurul cutiei, în același sens, de o parte și de alta a axului.
+- titlu: Curăță capetele
+  text: Răzuiește emailul de pe ultimii 2 cm.
+- titlu: Leagă LED-ul
+  text: Câte un picior la fiecare capăt.
+- titlu: Învârte repede
+  text: Cu mâna sau cu o mașină de găurit lentă. LED-ul pâlpâie, pentru că face curent alternativ.
+greseli:
+- Magneții ating cutia și se freacă.
+- Nu cureți emailul și nu face contact.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Mai ușor: ia un motoraș de jucărie, învârte-i axul și leagă un LED. Orice motoraș cu magneți e și dinam.'

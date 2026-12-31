@@ -1,0 +1,35 @@
+rezumat: Întâi oprești apa, apoi curentul din zona udă, abia apoi strângi apa.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu călca în apă dacă ajunge la prize, prelungitoare sau aparate. Oprește întâi curentul, dacă ajungi la tablou pe uscat.
+- Dacă apa curge prin tavan și acesta se umflă, ieși de sub el. Poate cădea.
+materiale:
+- Cheie reglabilă, găleți, cârpe
+- Colier de reparație sau bandă siliconică
+- Lanternă
+pasi:
+- titlu: Oprește apa
+  text: Închide robinetul general, de obicei lângă contor, în baie, pe hol sau în cămin. La bloc, dacă nu merge, sună administratorul să închidă coloana.
+- titlu: Oprește curentul din zonă
+  text: Dacă apa a ajuns lângă prize sau corpuri de iluminat, oprește siguranțele. Dacă tabloul e ud sau stai în apă, nu-l atinge și sună la 112.
+- titlu: Golește țevile
+  text: Deschide robinetul cel mai de jos din casă, ca să scurgi apa rămasă. Oprește centrala sau boilerul, după instrucțiuni.
+- titlu: Oprește scurgerea
+  text: Usucă țeava și strânge pe ea un colier de reparație cu garnitură. Banda siliconică, întinsă tare și înfășurată în mai multe straturi, ține provizoriu.
+- titlu: Anunță și fotografiază
+  text: Spune vecinilor de dedesubt. Fă poze înainte să cureți, pentru asigurare.
+- titlu: Usucă repede
+  text: Strânge apa, deschide geamurile și ridică mobila și covoarele. Mucegaiul poate apărea în una-două zile.
+greseli:
+- Cauți întâi găleata și abia apoi robinetul.
+- Consideri banda reparație definitivă.
+intrebari:
+- i: Cum mă pregătesc?
+  r: Găsește azi robinetul general, închide-l și deschide-l o dată. Arată-l tuturor din casă.
+surse:
+- nume: Family Handyman, How to Replace a Kitchen Faucet
+  url: https://www.familyhandyman.com/project/how-to-replace-a-kitchen-faucet/
+  limba: en
+planb: Robinetul general e blocat? Nu-l forța până se rupe. Sună administratorul sau furnizorul de apă și cere închiderea de la stradă.

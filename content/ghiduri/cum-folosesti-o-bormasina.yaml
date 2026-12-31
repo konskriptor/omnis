@@ -1,0 +1,41 @@
+rezumat: Burghiul potrivit, viteza potrivită și percuția doar la zidărie. Restul e răbdare.
+timp: 20 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Verifică peretele cu un detector. Nu găuri deasupra, dedesubtul sau în dreptul prizelor și întrerupătoarelor, nici lângă țevi.
+- Poartă ochelari de protecție. Fără mănuși largi, mâneci lungi sau păr desfăcut lângă burghiu.
+- Scoate din priză sau scoate acumulatorul când schimbi burghiul.
+materiale:
+- Bormașină și ochelari
+- 'Burghiu pentru material: lemn, metal sau zidărie'
+- Creion, ruletă, bandă de hârtie
+- Dibluri și șuruburi
+pasi:
+- titlu: Alege burghiul
+  text: Cel de lemn are un vârf ascuțit la mijloc. Cel de metal e lucios sau închis la culoare. Cel de zidărie are vârful lățit, din alt metal.
+- titlu: Marchează locul și adâncimea
+  text: Pune un X cu creionul. Lipește o bucată de bandă pe burghiu, la lungimea diblului plus câțiva milimetri.
+- titlu: Setează bormașina
+  text: La lemn și metal, fără percuție. La beton și cărămidă plină, cu percuție. La cărămidă cu goluri și faianță, fără. Verifică să se învârtă spre dreapta.
+- titlu: Pornește încet
+  text: Pune vârful pe X, ține bormașina dreaptă cu ambele mâini și începe la turație mică. Crește viteza după ce burghiul a prins.
+- titlu: Lasă burghiul să lucreze
+  text: Apasă constant, fără să împingi cu greutatea corpului. Scoate-l din când în când, ca să iasă praful.
+- titlu: Scoate-l rotindu-se
+  text: Trage burghiul afară cât încă se învârte. Curăță praful din gaură, bagă diblul până e la nivelul peretelui și înșurubează.
+greseli:
+- Găurești metalul la viteză mare. Merge încet, cu o picătură de ulei.
+- Folosești percuția pe faianță și o crapi.
+- Faci gaura mai scurtă decât diblul.
+intrebari:
+- i: Ce fac dacă dau de ceva tare?
+  r: Oprește-te. Poate fi armătură, țeavă sau cablu. Mută gaura câțiva centimetri.
+surse:
+- nume: The Home Depot, Screws Buying Guide
+  url: https://homedepot.com/c/ab/screws-buying-guide/9ba683603be9fa5395fab90ba20b87f
+  limba: en
+- nume: RS, Screws Buying Guide
+  url: https://uk.rs-online.com/web/content/discovery/ideas-and-advice/screws-guide
+  limba: en
+planb: Gaura a ieșit prea mare? Pune un diblu mai gros. Pentru ceva ușor, umple cu glet sau ancoră chimică și găurește din nou după uscare.

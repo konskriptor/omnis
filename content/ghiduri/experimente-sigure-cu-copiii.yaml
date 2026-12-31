@@ -1,0 +1,28 @@
+rezumat: Șase experimente cu lucruri din bucătărie, fiecare cu explicația lui.
+timp: 20 de minute fiecare
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Un adult rămâne lângă ei. Ochelari și mese acoperite. Nimic nu se gustă.
+- Nu închide oțetul cu bicarbonat în sticlă. Explodează.
+pasi:
+- titlu: Vulcanul
+  text: Bicarbonat într-un pahar, apoi oțet cu colorant. Face dioxid de carbon, gazul din apa minerală.
+- titlu: Curcubeul din pahar
+  text: Miere, detergent de vase, apă colorată, ulei, turnate încet pe rând. Stau în straturi pentru că au densități diferite.
+- titlu: Piperul care fuge
+  text: 'Apă cu piper în farfurie. Atinge cu degetul dat cu săpun: săpunul strică pelicula de la suprafață.'
+- titlu: Oul care plutește
+  text: Ou în apă, apoi adaugă sare. Apa sărată e mai densă și îl ridică.
+- titlu: Busola
+  text: Freacă un ac de un magnet de 30 de ori, în același sens, și pune-l pe o frunză în apă. Arată nord-sud.
+- titlu: Varza roșie
+  text: Fierbe varză și lasă zeama să se răcească. Cu lămâie se face roz, cu bicarbonat albastră. Arată aciditatea.
+- titlu: Scrieți ce vedeți
+  text: Ce credeai că se întâmplă? Ce s-a întâmplat? Așa lucrează un om de știință.
+greseli:
+- Le spui răspunsul înainte să încerce.
+- Folosești substanțe de curățenie.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Afară plouă? Construiți cel mai înalt turn din spaghete crude și bezele.

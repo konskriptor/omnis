@@ -1,0 +1,36 @@
+rezumat: Cauți ghidul exact al modelului, descarci bateria, încălzești marginile și lucrezi fără forță.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- 'Bateria îndoită sau înțepată ia foc. Dacă e umflată, nu o apăsa și nu o încărca: du-o la service.'
+- Descarcă telefonul sub 25% înainte să-l deschizi. Ține lângă tine un vas cu nisip.
+materiale:
+- 'Trusă de telefoane: șurubelnițe mici, ventuză, penane de plastic'
+- Piesă pentru modelul exact, adeziv nou
+- Uscător de păr
+pasi:
+- titlu: Încearcă întâi simplu
+  text: Curăță mufa cu o scobitoare de lemn, cu telefonul oprit. Praful presat e cauza cea mai frecventă.
+- titlu: Salvează datele
+  text: Copie de siguranță completă.
+- titlu: Găsește ghidul
+  text: Caută modelul pe iFixit. Vezi toți pașii înainte să începi.
+- titlu: Deschide
+  text: Încălzește marginile un minut, ridică cu ventuza și plimbă pana de plastic, nu adânc.
+- titlu: Deconectează bateria
+  text: Primul lucru după deschidere, înainte de orice altă mufă.
+- titlu: Schimbă piesa
+  text: Șuruburile au lungimi diferite. Desenează pe hârtie unde stă fiecare.
+- titlu: Probează înainte să lipești
+  text: Conectează, pornește, verifică ecranul, sunetul și încărcarea. Apoi pune adezivul.
+greseli:
+- Pui un șurub lung în locul unuia scurt și găurești placa.
+- Crezi că mai rezistă la apă după reparație.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Telefon udat? Oprește-l, nu-l încărca, scoate cartela și lasă-l la aer. Orezul nu ajută. Du-l repede la service.
+maimult:
+- nume: iFixit, ghiduri de reparații cu poze
+  url: https://www.ifixit.com/Guide
+  limba: en

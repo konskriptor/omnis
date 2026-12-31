@@ -21,7 +21,7 @@ const SCENA = [
 export default async function Acasa() {
   const { categorii, ghiduri } = await catalog();
   const nume = Object.fromEntries(categorii.map((c) => [c.slug, c.nume]));
-  const lansare = ghiduri.filter((g) => g.gata || g.lansare).sort((a, b) => b.gata - a.gata);
+  const lansare = ghiduri.filter((g, i, t) => g.gata && t.findIndex((x) => x.gata && x.categorie === g.categorie) === i).slice(0, 12);
   return (
     <>
       <section className="erou">
@@ -45,18 +45,19 @@ export default async function Acasa() {
         </nav>
       </section>
       <section className="banda">
-        <h2>Primele ghiduri</h2>
+        <h2>Începe cu unul dintre ele</h2>
         <Lista ghiduri={lansare} nume={nume} />
+        <p className="nota"><Link className="btn" href="/cauta">Toate cele {ghiduri.filter((g) => g.gata).length} de ghiduri</Link></p>
       </section>
       <section className="banda" id="categorii">
         <h2>Toate domeniile</h2>
         <div className="carduri">
-          {categorii.map((c) => (
+          {[...categorii].sort((a, b) => (b.gata > 0) - (a.gata > 0)).map((c) => (
             <Link key={c.slug} href={'/categorii/' + c.slug} className="card">
               <i><Icon name={c.icon} size={28} /></i>
               <strong>{c.nume}</strong>
               <span>{c.descriere}</span>
-              <small>{c.total === 1 ? '1 subiect' : c.total + ' subiecte'}{c.gata ? ' · ' + c.gata + ' gata' : ''}</small>
+              <small>{c.gata ? (c.gata === 1 ? '1 ghid gata' : c.gata + ' ghiduri gata') + ' din ' + c.total : 'În lucru'}</small>
             </Link>
           ))}
         </div>

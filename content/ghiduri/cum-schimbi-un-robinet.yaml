@@ -1,0 +1,42 @@
+rezumat: 'Schimbi bateria de la chiuvetă sau lavoar: oprești apa, desfaci furtunurile și piulița de dedesubt, apoi montezi la fel bateria nouă.'
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Oprește apa înainte să desfaci ceva. Dacă robineții de sub chiuvetă nu închid complet, oprește apa la contor.
+- Mută prizele și prelungitoarele de sub chiuvetă și ține-le uscate.
+materiale:
+- Baterie nouă și racorduri flexibile noi
+- Chei fixe sau cheie reglabilă; cheie tubulară pentru locuri strâmte
+- Găleată, cârpe, lanternă
+pasi:
+- titlu: Oprește apa
+  text: Închide cei doi robineți de sub chiuvetă, spre dreapta. Deschide bateria și așteaptă până nu mai curge nimic.
+- titlu: Desfă racordurile
+  text: Pune găleata dedesubt. Desfă piulițele furtunurilor de la robineții din perete. Va mai curge puțină apă.
+- titlu: Scoate bateria veche
+  text: Sub chiuvetă găsești una sau două piulițe care o țin. Desfă-le și trage bateria în sus. Curăță calcarul de pe chiuvetă.
+- titlu: Pregătește bateria nouă
+  text: Înșurubează racordurile în ea cu mâna, apoi strânge ușor cu cheia. Verifică să aibă garniturile la locul lor.
+- titlu: Fixează bateria
+  text: Pune garnitura de bază, treci furtunurile prin gaură și strânge piulița de dedesubt. Cere cuiva să țină bateria dreaptă.
+- titlu: Leagă apa și verifică
+  text: 'Racordul cald la stânga, cel rece la dreapta. Strânge cu mâna și încă un sfert de tură. Deschide apa încet și șterge îmbinările cu hârtie uscată: orice picătură se vede.'
+greseli:
+- Strângi prea tare și tai garnitura.
+- Răsucești racordurile flexibile.
+- Pui înapoi racordurile vechi. Schimbă-le, costă puțin.
+intrebari:
+- i: Cum aflu ce racord îmi trebuie?
+  r: Măsoară lungimea și ia capătul vechi ca model. Lasă-l puțin mai lung, fără să stea întins.
+surse:
+- nume: This Old House, How to Replace an Old Faucet
+  url: https://www.thisoldhouse.com/plumbing/how-to-replace-an-old-faucet
+  limba: en
+- nume: B&Q, How to remove and fit a kitchen tap
+  url: https://www.diy.com/ideas-advice/how-to-remove-fit-a-kitchen-tap/CC_npcart_400186.art
+  limba: en
+- nume: Family Handyman, How to Replace a Kitchen Faucet
+  url: https://www.familyhandyman.com/project/how-to-replace-a-kitchen-faucet/
+  limba: en
+planb: Robinetul doar picură? De multe ori ajunge să schimbi garnitura sau cartușul ceramic. Ia piesa veche cu tine la magazin.

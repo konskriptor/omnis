@@ -1,0 +1,28 @@
+rezumat: Boabele tari și uscate se păstrează. Cele umede mucegăiesc și devin toxice.
+timp: o zi
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Mucegaiul din cereale face toxine care nu dispar la gătit. Nu le da nici la animale.
+- Nu intra într-un siloz sau buncăr cu boabe. Te înghite ca nisipul mișcător.
+pasi:
+- titlu: Grâul e copt
+  text: Paiul e galben, bobul nu se mai zgârie cu unghia și trosnește între dinți.
+- titlu: Taie-l
+  text: Cu secera sau coasa, pe vreme uscată. Leagă snopi și lasă-i în picioare câteva zile.
+- titlu: Treieră
+  text: Pe o prelată, bate spicele cu un băț sau freacă-le. Vântură boabele între două vase, în vânt.
+- titlu: Porumbul e copt
+  text: Pănușa e uscată, iar la baza bobului apare un punct negru.
+- titlu: Culege-l
+  text: Rupe știuletele în jos și răsucește. Curăță-l de pănuși.
+- titlu: Usucă
+  text: Știuleții în pătul aerisit. Boabele se păstrează sub 14% umiditate.
+- titlu: Depozitează
+  text: Loc răcoros, uscat, în vase închise sau saci pe paleți, ferit de șoareci. Verifică lunar.
+greseli:
+- Pui boabe umede în saci de plastic.
+- Lași grâul copt în ploaie. Încolțește în spic.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Test simplu de umezeală: pune boabe și sare uscată într-un borcan închis, câteva ore. Dacă sarea se lipește de sticlă, sunt prea umede.'

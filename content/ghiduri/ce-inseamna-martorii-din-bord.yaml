@@ -1,0 +1,36 @@
+rezumat: Roșu înseamnă oprește. Galben înseamnă verifică în curând. Verde sau albastru înseamnă că ceva e pornit.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- La ulei sau temperatură roșu, oprește imediat ce poți în siguranță și stinge motorul. Câteva minute pot distruge motorul.
+- Nu deschide vasul de antigel cât motorul e fierbinte. Lichidul țâșnește și arde.
+pasi:
+- titlu: 'Canistra roșie: presiunea uleiului'
+  text: Oprește și stinge motorul. Verifică nivelul cu joja după câteva minute. Dacă nivelul e bun și martorul rămâne, cheamă platforma.
+- titlu: 'Termometrul roșu: motor supraîncălzit'
+  text: Oprește și lasă motorul să se răcească cel puțin 30 de minute. Abia apoi verifici antigelul.
+- titlu: 'Bateria roșie: nu mai încarcă'
+  text: Mașina merge doar cât ține bateria. Stinge ce nu e necesar și mergi direct la service. Dacă direcția devine grea sau crește temperatura, oprește.
+- titlu: 'Cercul roșu cu semnul mirării: frâna'
+  text: Verifică întâi frâna de mână. Dacă e eliberată, oprește și nu mai merge până nu e verificată mașina.
+- titlu: Motorul galben
+  text: 'Dacă e aprins constant, mergi curând la diagnoză. Dacă clipește, redu viteza, nu accelera tare și oprește cât mai repede: poți distruge catalizatorul.'
+- titlu: 'Potcoava galbenă cu semnul mirării: pneuri'
+  text: O roată are presiune mică. Verifică-le pe toate la prima benzinărie.
+- titlu: Cercul galben ABS
+  text: Frâna obișnuită merge de regulă, dar roțile se pot bloca. Mergi mai încet și programează un control.
+greseli:
+- Continui drumul „doar până acasă” cu un martor roșu.
+- Pui bandă peste martor.
+surse:
+- nume: RAC, Dashboard warning lights
+  url: https://www.rac.co.uk/drive/advice/know-how/dashboard-warning-lights
+  limba: en
+- nume: The AA, Dashboard warning lights
+  url: https://www.theaa.com/breakdown-cover/advice/dashboard-warning-lights
+  limba: en
+- nume: AAA, A Warning-Light Road Map
+  url: https://cluballiance.aaa.com/the-extra-mile/series/the-extra-mile-magazine/a-warning-light-road-map
+  limba: en
+planb: Nu recunoști simbolul? Fă o poză și caută-l în manualul mașinii, la capitolul despre bord. Culoarea îți spune cât de grabnic e.

@@ -1,0 +1,41 @@
+rezumat: Alegi șurubul după material, iar bitul după forma capului. Bitul greșit e motivul principal pentru care se tocesc șuruburile.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pasi:
+- titlu: Recunoaște capul
+  text: PH e crucea simplă. PZ e crucea cu patru linii subțiri în plus. TX e steaua cu șase colțuri. Imbusul are șase laturi. Cel drept are o singură crestătură.
+- titlu: Alege mărimea bitului
+  text: Bitul trebuie să intre până la fund și să nu joace. La mobilă și lemn, cel mai des întâlnești PZ2. La Torx, TX20 și TX25.
+- titlu: Șurub pentru lemn
+  text: 'Are filet rar și vârf ascuțit. Lungimea bună: două treimi din șurub intră în piesa de dedesubt.'
+- titlu: Șurub pentru tablă
+  text: Are filet până sub cap și își taie singur drumul. Cel autoforant are vârf ca un burghiu.
+- titlu: Șurub pentru gips-carton
+  text: Negru, subțire, cu cap ca o trompetă. Îl oprești când capul e puțin sub hârtie, fără s-o rupă.
+- titlu: Șurub cu piuliță
+  text: Notația M8 înseamnă 8 mm diametru. Pune șaibă, ca să nu muște din material.
+- titlu: Alege diblul după perete
+  text: În beton și cărămidă plină, diblu de plastic obișnuit. În cărămidă cu goluri, diblu lung, care se expandează. În gips-carton, diblu special, tip melc sau fluture.
+greseli:
+- Folosești PH în loc de PZ. Intră, dar alunecă și strică șurubul.
+- Agăți ceva greu în gips-carton cu diblu obișnuit.
+- Pui șurub de gips-carton la rafturi grele. E casant și se poate rupe.
+intrebari:
+- i: Cum aleg burghiul pentru diblu?
+  r: Diametrul scrie pe diblu. Diblu de 8, burghiu de 8.
+surse:
+- nume: RS, Screws Buying Guide
+  url: https://uk.rs-online.com/web/content/discovery/ideas-and-advice/screws-guide
+  limba: en
+- nume: Bob Vila, Types of Screwdrivers
+  url: https://www.bobvila.com/articles/types-of-screwdrivers/
+  limba: en
+- nume: Raspberry Pi Magazine, diferența dintre Phillips și Pozidriv
+  url: https://magazine.raspberrypi.com/articles/wera-tool-check-plus-review
+  limba: en
+imagine:
+  fisier: scule/capete.svg
+  alt: 'Șase capete de șurub: drept, Phillips, Pozidriv, Torx, imbus și pătrat'
+  text: Pozidriv are patru linii subțiri între brațele crucii. Phillips nu le are.
+planb: Capul e tocit? Pune o bucată de elastic lat între bit și șurub, apasă tare și rotește încet. Dacă iese puțin capul, prinde-l cu un clește.

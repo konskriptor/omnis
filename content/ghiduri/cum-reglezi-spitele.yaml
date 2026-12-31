@@ -1,0 +1,28 @@
+rezumat: Janta se mută spre spița pe care o strângi. Lucrezi cu sferturi de tură.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- O roată cu spițe rupte sau jantă crăpată nu se reglează. Nu merge cu ea.
+materiale:
+- Cheie de spițe potrivită
+- Bicicleta întoarsă, două bride de plastic
+pasi:
+- titlu: Pregătește
+  text: Pune câte o bridă pe furcă, de fiecare parte, cu capătul la un milimetru de jantă.
+- titlu: Găsește abaterea
+  text: Învârte roata și vezi unde atinge brida.
+- titlu: Corectează
+  text: Dacă janta fuge la stânga, strânge spița din dreapta din acel loc și slăbește vecina din stânga, câte un sfert de tură.
+- titlu: Ține minte sensul
+  text: Privită dinspre cauciuc, nipla se strânge spre dreapta, ca un șurub.
+- titlu: Repetă
+  text: Învârte după fiecare corecție. Lucrează întâi la abaterea cea mai mare.
+- titlu: Verifică întinderea
+  text: Ciupește perechi de spițe. Pe aceeași parte trebuie să sune asemănător.
+greseli:
+- Dai ture întregi și strici roata de tot.
+- Doar strângi, fără să slăbești. Janta se face ovală.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pe drum, slăbește frâna ca să nu atingă janta și mergi încet până la un atelier.

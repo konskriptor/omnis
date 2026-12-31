@@ -1,0 +1,36 @@
+rezumat: Apasă tare, direct pe rană, și nu ridica mâna să verifici.
+timp: 5 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Sângele țâșnește, curge continuu sau îmbibă pansamentul? Sună la 112 imediat.
+- Nu scoate obiecte înfipte. Apasă pe lângă ele.
+materiale:
+- Mănuși, comprese sau o cârpă curată
+- Bandaj lat; garou din trusă, dacă ai
+pasi:
+- titlu: Apasă
+  text: Pune o compresă sau o cârpă curată și apasă ferm cu ambele mâini, fără pauză. Rănitul stă culcat.
+- titlu: Sună la 112
+  text: Pe difuzor, fără să iei mâinile.
+- titlu: Dacă se îmbibă
+  text: Pune altă compresă deasupra și apasă mai tare. Dacă rana e adâncă, îndeasă materialul în ea și apasă.
+- titlu: Bandajează strâns
+  text: Când s-a oprit, înfășoară un bandaj peste compresă. Degetele trebuie să rămână calde și colorate.
+- titlu: Garoul, doar la braț sau picior
+  text: Dacă apăsarea nu oprește o hemoragie care pune viața în pericol. Pune-l la 5-7 cm deasupra rănii, nu pe articulație. Strânge până se oprește.
+- titlu: Notează ora
+  text: Scrie ora garoului și nu-l mai desface. Îl scoate doar medicul.
+- titlu: Ține-l cald
+  text: Acoperă-l și vorbește cu el până vine echipajul.
+greseli:
+- Tot ridici compresa să te uiți.
+- Folosești sârmă sau sfoară subțire pe post de garou.
+intrebari:
+- i: Rană mică?
+  r: Spală cu apă curată, usucă în jur, pune plasture. Întreabă medicul de antitetanos.
+surse:
+- nume: Resuscitation Council UK, First aid guidelines 2025
+  url: https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+  limba: en
+planb: Nu ai trusă? Tricou curat, prosop, apăsare cu mâna. Apăsarea contează mai mult decât materialul.

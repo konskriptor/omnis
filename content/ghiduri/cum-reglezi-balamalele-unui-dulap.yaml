@@ -1,0 +1,23 @@
+rezumat: Ușa care atârnă sau se freacă se îndreaptă din două-trei șuruburi, fără să o scoți.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Șurubelniță în cruce, de obicei PZ2
+pasi:
+- titlu: Verifică întâi prinderea
+  text: Strânge șuruburile care țin balamaua de dulap și de ușă. Uneori problema dispare aici.
+- titlu: Mută ușa la stânga sau la dreapta
+  text: Rotește șurubul din față al balamalei, cel dinspre ușă. Dacă ușa e strâmbă, reglează doar balamaua de sus sau doar pe cea de jos.
+- titlu: Apropie sau depărtează ușa
+  text: Șurubul din spate mută ușa spre dulap sau în afară. La unele modele îl slăbești, muți ușa cu mâna și îl strângi. La altele doar îl rotești.
+- titlu: Ridică sau coboară ușa
+  text: Slăbește puțin șuruburile plăcii prinse de dulap, mută ușa sus sau jos și strânge-le la loc. Cere cuiva să țină ușa.
+- titlu: Lucrează puțin câte puțin
+  text: Dă jumătate de tură, închide ușa, uită-te la spații și repetă.
+greseli:
+- Rotești mai multe șuruburi deodată și nu mai știi ce ai schimbat.
+- Slăbești toate șuruburile și cade ușa.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Gaura din PAL s-a mărit și șurubul nu mai ține? Bagă în ea scobitori cu aracet, lasă la uscat, taie-le la nivel și pune șurubul la loc.

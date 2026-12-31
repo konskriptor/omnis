@@ -1,0 +1,31 @@
+rezumat: O prelată, o sfoară între doi copaci și patru țăruși fac un adăpost bun de ploaie.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu te așeza sub copaci singuratici sau crengi uscate pe furtună.
+- Nu găti și nu face foc sub prelată.
+materiale:
+- Prelată de cel puțin 3 x 3 metri
+- 10 metri de sfoară și 4-6 țăruși
+pasi:
+- titlu: Întinde sfoara
+  text: Leag-o între doi copaci, la înălțimea pieptului, bine întinsă.
+- titlu: Pune prelata peste ea
+  text: Jumătate într-o parte, jumătate în cealaltă, ca un acoperiș cu două ape.
+- titlu: Fixează colțurile
+  text: Întinde-le în afară și prinde-le cu țăruși bătuți oblic, cu vârful spre prelată.
+- titlu: Ridică sau coboară
+  text: Pe vânt și frig, coboară sfoara. Pe căldură, ridic-o și lasă marginile sus.
+- titlu: Izolează-te de pământ
+  text: Pune sub tine saltea, folie și haine, sau un strat gros de frunze.
+greseli:
+- Lași prelata moale în mijloc și se strânge apa.
+- O pui cu deschiderea spre vânt.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Prelata nu are găuri de prindere? Pune o pietricică rotundă în colț, răsucește materialul în jurul ei și leagă acolo sfoara.
+maimult:
+- nume: Animated Knots, Basic Knots
+  url: https://www.animatedknots.com/basic-knots
+  limba: en

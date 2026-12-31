@@ -1,0 +1,30 @@
+rezumat: O lansetă ușoară, un plutitor și un vierme ajung ca să prinzi primul pește.
+timp: o jumătate de zi
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Ai nevoie de permis de pescuit și uneori de autorizația apei. Verifică perioada de prohibiție și mărimile minime.
+- Nu pescui sub linii electrice. Lansetele din carbon conduc curentul.
+materiale:
+- Lansetă de 3-4 metri cu mulinetă și fir de 0,18-0,20
+- Plutitor, plumbi mici, cârlige numărul 10-14
+- Râme sau porumb, minciog, clește pentru cârlig
+pasi:
+- titlu: Alege locul
+  text: Apă liniștită, lângă stuf, copaci căzuți sau la umbră. Dimineața și seara sunt cele mai bune.
+- titlu: Montează linia
+  text: Plutitorul pe fir, plumbii sub el, cârligul la capăt.
+- titlu: Reglează adâncimea
+  text: Momeala trebuie să stea la o palmă deasupra fundului. Plutitorul stă drept, cu vârful afară.
+- titlu: Aruncă scurt
+  text: Uită-te în spate, apoi aruncă ușor. Pune puțină nadă în același loc.
+- titlu: Înțeapă
+  text: Când plutitorul se scufundă sau fuge, ridică vârful scurt, nu smuci.
+- titlu: Scoate peștele
+  text: Obosește-l, folosește minciogul și udă-ți mâinile. Dacă e mic sau protejat, eliberează-l repede.
+greseli:
+- Faci zgomot și umbră pe mal.
+- Folosești cârlig prea mare.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu trage nimic într-o oră? Schimbă adâncimea, apoi momeala, apoi locul.

@@ -1,0 +1,42 @@
+rezumat: Focul prinde când ai trei mărimi de lemn uscat și aer între ele. Pregătirea durează mai mult decât aprinderea.
+timp: 20 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- În pădure, focul e permis doar în locuri special amenajate. Nu aprinde pe vânt, pe vegetație uscată sau lângă corturi.
+- Nu folosi benzină, spirt sau alt lichid inflamabil. Flacăra se poate întoarce spre tine.
+- Ține o găleată cu apă lângă foc și nu-l lăsa nesupravegheat.
+materiale:
+- 'Iască: coajă de mesteacăn, iarbă uscată, vată sau hârtie'
+- Vreascuri uscate, cât un chibrit și cât un creion
+- Lemne groase cât încheietura mâinii
+- Chibrituri, brichetă sau amnar
+- Apă pentru stins
+pasi:
+- titlu: Alege și curăță locul
+  text: Folosește o vatră amenajată, la cel puțin 100 de metri de marginea pădurii. Curăță frunzele și iarba din jur, pe cel puțin un metru și jumătate, până la pământ gol.
+- titlu: Pregătește tot lemnul înainte
+  text: 'Fă trei grămezi: iască, vreascuri subțiri și lemne groase. Lemnul bun de foc se rupe cu un pocnet. Dacă se îndoaie, e ud sau verde.'
+- titlu: Clădește focul
+  text: Pune un pumn de iască la mijloc și sprijină vreascurile subțiri în jur, ca un cort. Lasă o deschidere spre vânt și loc de aer între ele.
+- titlu: Aprinde iasca de jos
+  text: Ține flacăra sub iască, în partea dinspre vânt. Cu amnarul, sprijină vârful în iască și trage răzuitorul lent și apăsat, ca scânteile să cadă pe ea.
+- titlu: Hrănește-l treptat
+  text: Când ard vreascurile subțiri, adaugă unele puțin mai groase. Lemnele mari le pui abia când ai flăcări stabile și jar.
+- titlu: Stinge-l complet
+  text: Toarnă apă, amestecă cenușa cu un băț și mai toarnă o dată. Pleci doar când totul e rece la atingere cu dosul palmei.
+greseli:
+- Pui lemne groase prea devreme și înăbuși focul.
+- Aduni prea puține vreascuri. Ia de trei ori mai multe decât crezi.
+- Îngrămădești lemnele și nu mai intră aer.
+intrebari:
+- i: De ce scoate mult fum?
+  r: Lemnul e ud sau nu are destul aer. Rărește lemnele și adaugă vreascuri uscate.
+surse:
+- nume: Primăria Caracal, reguli pentru foc și grătar
+  url: https://www.primariacaracal.ro/wp-content/uploads/2024/04/campanie-psi-ziua-muncii-2024.pdf
+  limba: ro
+- nume: Primăria Caransebeș, reguli pentru foc în aer liber
+  url: https://primaria-caransebes.ro/ftp/2025/svsu/reguli%20generale%20populatie/reguli%20psi%20privind%20prepararea%20gratarului%20in%20aer%20liber/Reguli%20p.s.i.%20preparare%20gratare%20aer%20liber.pdf
+  limba: ro
+planb: 'Pe vreme umedă, caută crengi moarte rămase în copac, nu pe jos. Despică un lemn mai gros: miezul e de obicei uscat. Clădește focul pe un strat de bețe, nu direct pe pământul ud. O minge de vată cu puțină vaselină arde câteva minute și prinde ușor.'

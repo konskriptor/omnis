@@ -1,0 +1,30 @@
+rezumat: Muți DNS-ul domeniului la Cloudflare, verifici înregistrările, mai ales cele de mail, apoi pornești HTTPS.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- O înregistrare MX uitată îți oprește mailul. Salvează toate înregistrările DNS înainte.
+materiale:
+- Acces la contul unde ai domeniul
+- Lista înregistrărilor DNS actuale
+pasi:
+- titlu: Adaugă domeniul
+  text: Cont gratuit, Add a domain, planul Free. Cloudflare citește singur o parte din înregistrări.
+- titlu: Compară
+  text: 'Verifică rând cu rând A, CNAME, MX și TXT cu lista ta. Adaugă ce lipsește: SPF, DKIM, DMARC.'
+- titlu: Alege norul
+  text: Portocaliu pentru site. Gri pentru mail, FTP și orice nu e web.
+- titlu: Schimbă nameserverele
+  text: La firma de domeniu, pune cele două date de Cloudflare. Dezactivează întâi DNSSEC, dacă e pornit.
+- titlu: Setează HTTPS
+  text: SSL/TLS pe Full (strict), cu certificat valid pe server. Pornește Always Use HTTPS.
+- titlu: Protejează contul
+  text: Autentificare în doi pași.
+- titlu: Probează
+  text: Site-ul, trimiterea și primirea unui mail.
+greseli:
+- Alegi Flexible la SSL și obții bucle de redirecționare.
+- Pui nor portocaliu pe adresa serverului de mail.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Vrei să publici un server de acasă fără porturi deschise? Folosește Cloudflare Tunnel: un program pe server care iese spre Cloudflare.'

@@ -1,0 +1,28 @@
+rezumat: Scoți șuruburile de transport, legi apa și scurgerea, echilibrezi, apoi probezi goală.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu porni mașina cu șuruburile de transport puse. O distrugi.
+- Priză cu împământare, fără prelungitor.
+materiale:
+- Furtun de alimentare cu garnituri, nivelă, chei, găleată
+pasi:
+- titlu: Scoate șuruburile de transport
+  text: Sunt în spate, 3-4 bucăți. Astupă găurile și păstrează-le pentru mutări.
+- titlu: Leagă apa
+  text: Furtunul la robinetul de apă rece. Garnitură la ambele capete, strâns cu mâna.
+- titlu: Leagă scurgerea
+  text: Furtunul urcă la 60-90 cm, apoi intră în sifon sau în țeavă, fără să fie etanș.
+- titlu: Așaz-o și echilibreaz-o
+  text: Podea tare. Reglează picioarele până nu se mai clatină, apoi strânge piulițele lor.
+- titlu: Verifică
+  text: Deschide robinetul și uită-te cinci minute după picături.
+- titlu: Prima spălare
+  text: Fără rufe, la 60 de grade, cu puțin detergent.
+greseli:
+- Bagi furtunul de scurgere prea adânc și apa se trage înapoi.
+- O lași pe o podea moale și „merge” prin baie.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Vibrează tare la stoarcere? Verifică întâi șuruburile de transport, apoi picioarele, apoi cât de mult ai încărcat-o.

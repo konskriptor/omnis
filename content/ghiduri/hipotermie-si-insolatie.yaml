@@ -1,0 +1,30 @@
+rezumat: 'La frig: scoate hainele ude, izolează, încălzește încet. La căldură: umbră și răcire imediată, tare, cu apă rece.'
+timp: 5 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Confuzie, vorbire încurcată sau leșin, la frig ori la căldură, înseamnă 112.
+- Nu da alcool, nu freca pielea înghețată și nu da de băut unui om confuz.
+pasi:
+- titlu: 'Frig: recunoaște'
+  text: Tremurat puternic, vorbire greoaie, neîndemânare. Când tremuratul se oprește și omul e somnoros, e foarte grav.
+- titlu: 'Frig: adăpostește'
+  text: Scoate-l din vânt și ploaie. Izolează-l de pământ. Mișcă-l cu grijă.
+- titlu: 'Frig: usucă și acoperă'
+  text: Scoate hainele ude, pune haine uscate, pături, căciulă și folie de supraviețuire peste ele.
+- titlu: 'Frig: dă-i ceva cald'
+  text: 'Doar dacă e treaz și poate înghiți: băutură dulce și caldă, fără alcool.'
+- titlu: 'Căldură: recunoaște'
+  text: Piele fierbinte, confuzie, mers nesigur, convulsii sau leșin. Atunci e șoc termic.
+- titlu: 'Căldură: răcește întâi'
+  text: Sună la 112, du-l la umbră, scoate hainele în plus. Bagă-l în apă rece până la gât, dacă e treaz și îl ții în siguranță. Altfel, udă-l continuu și fă-i vânt.
+- titlu: 'Căldură: cât timp'
+  text: Răcește cel puțin 15 minute sau până își revine. Răcirea nu așteaptă ambulanța.
+greseli:
+- Pui pe cineva hipotermic într-o baie fierbinte.
+- Lași un copil în mașină „două minute”.
+surse:
+- nume: Resuscitation Council UK, First aid guidelines 2025
+  url: https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+  limba: en
+planb: Amețeală și transpirație multă, dar omul e lucid? Umbră, picioarele sus, apă cu înghițituri mici. Dacă nu-și revine în 30 de minute, 112.

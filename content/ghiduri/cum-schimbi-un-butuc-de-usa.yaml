@@ -1,0 +1,26 @@
+rezumat: Un singur șurub ține butucul. Îl scoți, rotești cheia puțin și butucul iese.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Butuc nou, cu aceleași dimensiuni
+- Șurubelniță în cruce, riglă
+pasi:
+- titlu: Măsoară
+  text: De la mijlocul șurubului spre fiecare capăt, de exemplu 30/40 mm. Butucul nu trebuie să iasă în afară mai mult de 2-3 mm.
+- titlu: Scoate șurubul
+  text: E pe cantul ușii, sub zăvor, la înălțimea butucului.
+- titlu: Scoate butucul
+  text: Bagă cheia, rotește-o cam 15-20 de grade și trage. Limba din mijloc trebuie să intre în butuc.
+- titlu: Pune-l pe cel nou
+  text: Cu cheia ușor rotită, până se potrivește gaura șurubului.
+- titlu: Prinde șurubul
+  text: Fără să strângi tare. Încearcă întâi cheia.
+- titlu: Probează cu ușa deschisă
+  text: Din ambele părți, de câteva ori, apoi închide-o.
+greseli:
+- Probezi prima dată cu ușa închisă.
+- Iei un butuc prea lung, ușor de rupt din exterior.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Cheia ruptă în butuc? Încearcă un clește fin sau o lamă subțire de traforaj. Dacă nu iese, schimbă butucul.

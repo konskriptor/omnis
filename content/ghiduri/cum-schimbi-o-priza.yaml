@@ -1,0 +1,44 @@
+rezumat: Înlocuiești o priză veche cu una nouă, în același loc. Dacă ai orice îndoială, cheamă un electrician autorizat.
+timp: 30 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Pericol de moarte. Oprești siguranța circuitului și verifici cu testerul că nu mai există curent, înainte să atingi firele.
+- Încearcă testerul întâi pe o priză care merge. Un tester stricat arată la fel ca lipsa curentului.
+- Oprește-te și cheamă electricianul dacă vezi fire arse, izolație crăpată, fire de aluminiu, fire pe care nu le recunoști sau doar două fire la o priză cu împământare.
+materiale:
+- Priză nouă, de același tip și curent
+- Tester de tensiune cu două sonde
+- Șurubelniță izolată
+- Telefon, pentru o poză cu firele
+pasi:
+- titlu: Oprește curentul
+  text: 'Oprește siguranța camerei din tablou. Dacă nu știi care e, oprește siguranța generală. Lipește un bilet: „Se lucrează, nu porni”.'
+- titlu: Verifică de două ori
+  text: Încearcă testerul pe o priză cu curent, apoi pe cea la care lucrezi, între toate contactele. La final, încearcă-l din nou pe cea bună.
+- titlu: Scoate priza veche
+  text: Desfă șurubul din mijloc, scoate capacul, apoi șuruburile sau ghearele care țin mecanismul. Trage-l ușor afară și verifică din nou cu testerul, direct la fire.
+- titlu: Fă o poză și desfă firele
+  text: Galben-verde e împământarea. Albastru e nulul. Maro, negru sau gri e faza. În casele vechi culorile pot fi altele, deci nu te baza doar pe ele.
+- titlu: Leagă priza nouă
+  text: Galben-verde merge la contactul de împământare, albastru la N, faza la L. Dacă sunt câte două fire, le pui împreună, cum au fost. Strânge bine și trage ușor de fiecare fir.
+- titlu: Montează și probează
+  text: Împinge firele în doză fără să le strivești, fixează mecanismul drept și pune capacul. Abia apoi pornești siguranța și probezi.
+greseli:
+- Te bazezi pe faptul că nu mai merge lampa. Alt circuit poate avea curent.
+- Lași un fir slab strâns. Se încălzește și poate lua foc.
+- Lași împământarea nelegată pentru că „merge și așa”.
+intrebari:
+- i: Pot muta priza sau adăuga una nouă?
+  r: Asta e modificare de instalație și o face un electrician autorizat ANRE.
+surse:
+- nume: Endesa, How to safely replace a socket at home
+  url: https://www.endesa.com/en/discover-energy/blogs/how-to-change-plug
+  limba: en
+- nume: Wickes, How to Change a Socket
+  url: https://www.wickes.co.uk/how-to-guides/home-maintenance/change-a-socket
+  limba: en
+- nume: B&Q, How to fit and replace electric sockets
+  url: https://www.diy.com/ideas-advice/how-to-fit-replace-electric-sockets/CC_npcart_400208.art
+  limba: en
+planb: Dacă siguranța cade când pornești, las-o oprită și cheamă electricianul. Până atunci, lasă și priza nefolosită.

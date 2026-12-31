@@ -1,0 +1,29 @@
+rezumat: Outlook clasic exportă mailurile într-un fișier PST pe care îl poți păstra și deschide oricând.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Un PST deschis din două locuri sau ținut într-un folder sincronizat se poate strica. Copiază-l cu Outlook închis.
+- Conține tot, inclusiv parole primite pe mail. Protejează-l.
+materiale:
+- Outlook clasic pentru Windows
+- Spațiu pe disc extern sau NAS
+pasi:
+- titlu: Alege ce arhivezi
+  text: Fișier, Deschidere și export, Import/Export.
+- titlu: Exportă
+  text: Export într-un fișier, Fișier de date Outlook (.pst). Alege folderul și bifează subfolderele.
+- titlu: Alege locul
+  text: Un folder local, cu nume clar, de exemplu Arhiva-2026.pst. Parola e opțională, dar nu o pierde.
+- titlu: Verifică
+  text: Fișier, Deschidere, Deschidere fișier de date Outlook. Caută câteva mailuri vechi și deschide atașamente.
+- titlu: Copiază
+  text: Închide Outlook și copiază fișierul pe disc extern și încă undeva.
+- titlu: Abia apoi șterge
+  text: Dacă vrei să eliberezi contul, șterge după ce ai verificat copia.
+greseli:
+- Ștergi mailurile înainte să verifici arhiva.
+- Lași PST-ul să crească peste 20-30 GB. Fă unul pe an.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Fișier stricat? Închide Outlook, fă o copie și rulează SCANPST.EXE, din folderul de instalare Office. Noul Outlook are suport limitat pentru PST, deci folosește varianta clasică.

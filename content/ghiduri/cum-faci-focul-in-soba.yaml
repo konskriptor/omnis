@@ -1,0 +1,34 @@
+rezumat: Coș curat, lemn uscat, aer mult la început. Nu închizi clapeta cât mai există jar.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Monoxidul de carbon ucide în somn. Pune detector și nu închide clapeta cât mai sunt jar sau flăcări.
+- Fără benzină, spirt sau ulei. Fără plastic, lemn vopsit sau gunoi.
+- Coșul se curăță și se verifică cel puțin o dată pe an.
+materiale:
+- Lemn uscat de cel puțin un an, vreascuri, hârtie
+- Vas de metal cu capac pentru cenușă
+pasi:
+- titlu: Verifică tirajul
+  text: 'Deschide clapeta și ușița de aer. Ține o flacără de chibrit la ușă: trebuie să fie trasă spre coș.'
+- titlu: Curăță
+  text: Scoate cenușa rece și lasă un strat subțire.
+- titlu: Clădește
+  text: Două lemne subțiri jos, vreascuri în cruce deasupra, aprinzător sus. Aprins de sus, focul scoate mai puțin fum.
+- titlu: Aprinde
+  text: Lasă aerul deschis la maximum până se aprind lemnele.
+- titlu: Adaugă lemne
+  text: Câte două-trei, după ce s-a făcut jar. Nu umple soba până sus.
+- titlu: Reglează
+  text: Micșorează aerul când arde bine. Flacăra trebuie să fie vie, nu înecată.
+- titlu: Cenușa
+  text: În vas de metal cu capac, afară, departe de lemn. Poate ține jar și trei zile.
+greseli:
+- Usuci rufe pe sobă.
+- Arzi lemn ud. Face funingine, iar funinginea ia foc.
+surse:
+- nume: CDC, Carbon Monoxide Poisoning Basics
+  url: https://www.cdc.gov/carbon-monoxide/about/index.html
+  limba: en
+planb: Coșul vuiește ca un tren? Arde funinginea. Închide aerul, ieșiți din casă și sunați la 112.

@@ -1,0 +1,31 @@
+rezumat: Un mini PC sau un Raspberry Pi, imaginea oficială și un cont local. Apoi adaugi aparatele pe rând.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Montajul releelor și al comutatoarelor la 230 V îl face un electrician.
+- Nu deschide portul 8123 în internet. Folosește Tailscale, tunel sau serviciul oficial.
+materiale:
+- Mini PC, Raspberry Pi 4 sau 5, ori mașină virtuală
+- SSD, cablu de rețea
+pasi:
+- titlu: Alege varianta
+  text: 'Home Assistant OS e cea mai simplă: are actualizări, suplimente și copii de siguranță incluse.'
+- titlu: Scrie imaginea
+  text: Cu Raspberry Pi Imager sau Balena Etcher, pe SSD sau card.
+- titlu: Pornește
+  text: Leagă-l prin cablu și așteaptă până la 20 de minute. Deschide homeassistant.local:8123.
+- titlu: Fă contul
+  text: Utilizator, locație, unități. Contul e local.
+- titlu: Adaugă aparatele
+  text: Setări, Dispozitive și servicii. Multe se găsesc singure. Pentru senzori ieftini, un stick Zigbee.
+- titlu: Prima automatizare
+  text: 'Una utilă și fără risc: lumina de pe hol la apus.'
+- titlu: Copia de siguranță
+  text: Automată, trimisă pe NAS sau în altă parte.
+greseli:
+- Rulezi pe un card SD ieftin. Moare după luni de scriere.
+- Cumperi aparate care merg doar prin cloudul producătorului.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Vrei doar să încerci? Rulează-l într-o mașină virtuală și mută-l mai târziu printr-o copie de siguranță.

@@ -1,0 +1,28 @@
+rezumat: 'Încerci întâi metodele blânde: apăsare, ulei, căldură. Extractorul vine la urmă.'
+timp: 15-40 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Ochelari la găurit. Nu încălzi lângă combustibil, plastic sau baterii.
+materiale:
+- Biți noi, clește autoblocant, ulei degripant
+- Trusă de extractoare, burghie pentru metal
+pasi:
+- titlu: Înmoaie
+  text: Ulei degripant și 15-30 de minute de așteptat. Lovește capul scurt cu ciocanul.
+- titlu: Mai multă priză
+  text: Bit nou, eventual cu o mărime mai mare la cap tocit, bătut ușor în cap. Pune elastic lat între ele. Apasă tare și rotește încet.
+- titlu: Apucă-l
+  text: Dacă iese măcar 3 mm, prinde-l cu cleștele autoblocant.
+- titlu: Fă-i o crestătură nouă
+  text: Cu un mini polizor sau bomfaier, pentru șurubelniță dreaptă.
+- titlu: Folosește extractorul
+  text: Găurește exact în mijloc, cu burghiu mai mic decât șurubul. Bagă extractorul și rotește spre stânga.
+- titlu: Ultima soluție
+  text: Găurește capul complet, scoate piesa și apucă tija rămasă cu cleștele.
+greseli:
+- Continui cu bitul care alunecă și termini capul.
+- Rupi extractorul în gaură. E foarte dur și greu de scos.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: În lemn, găurește în jurul lui cu o carotă mică și pune la loc un dop de lemn lipit.

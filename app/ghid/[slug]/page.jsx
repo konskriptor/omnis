@@ -5,6 +5,7 @@ import { Clock, Gauge, TriangleAlert, ShieldCheck } from 'lucide-react';
 import { catalog, ghid, SITE_URL } from '@/lib/date';
 import Print from '@/components/Print';
 import Lista from '@/components/Lista';
+import { Limba, Traduce } from '@/components/Resurse';
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -19,6 +20,8 @@ const Qr = async ({ url, titlu, text }) => (
   </a>
 );
 
+const Surse = ({ l }) => <ul>{l.map((s) => <li key={s.nume}>{http(s.url) ? <><a href={s.url} rel="noreferrer">{s.nume}</a>{s.limba && <> <Limba l={s.limba} /> <Traduce url={s.url} limbi={[s.limba]} titlu={s.nume} /></>}</> : s.nume}</li>)}</ul>;
+
 export default async function Ghid({ params }) {
   const { slug } = await params;
   const { categorii, ghiduri } = await catalog();
@@ -26,12 +29,12 @@ export default async function Ghid({ params }) {
   if (!m) notFound();
   const cat = categorii.find((c) => c.slug === m.categorie);
   const d = await ghid(slug);
-  const alte = ghiduri.filter((g) => g.categorie === m.categorie && g.slug !== slug).sort((a, b) => b.gata - a.gata).slice(0, 4);
+  const alte = ghiduri.filter((g) => g.categorie === m.categorie && g.slug !== slug).sort((a, b) => b.gata - a.gata).filter((g, _, t) => g.gata || !t[0].gata).slice(0, 4);
   const fir = <p className="fir"><Link href="/">Acasă</Link> / <Link href={'/categorii/' + cat.slug}>{cat.nume}</Link></p>;
   if (!d) return (
     <section className="banda sus">
       {fir}<h1>{m.titlu}</h1>
-      <p className="intro">Ghidul este în pregătire. Îl publicăm după ce îl scriem și îl verificăm.</p>
+      <p className="intro">Ghidul este în pregătire. Îl publicăm după ce îl scriem.</p>
       <p className="nota">Dificultate: {m.dificultate.toLowerCase()} · Risc: {m.risc.toLowerCase()}</p>
       <h2>Din aceeași categorie</h2><Lista ghiduri={alte} />
     </section>
@@ -65,7 +68,7 @@ export default async function Ghid({ params }) {
         {d.video && http(d.video.url) && <Qr url={d.video.url} titlu="Vezi filmul" text={d.video.text} />}
         <Qr url={SITE_URL() + '/ghid/' + slug} titlu="Ghidul online" text="Scanează de pe foaia printată ca să ajungi la varianta la zi." />
       </section>
-      <section className="surse"><h2>Surse</h2><ul>{(d.surse || []).map((s) => <li key={s.nume}>{http(s.url) ? <a href={s.url}>{s.nume}</a> : s.nume}</li>)}</ul><p>Actualizat: {d.actualizat}</p></section>
+      <section className="surse"><h2>Surse</h2><Surse l={d.surse || []} />{d.maimult && <><h2>Mai multe detalii</h2><Surse l={d.maimult} /></>}<p>Actualizat: {d.actualizat}</p></section>
       <section className="noprint"><h2>Din aceeași categorie</h2><Lista ghiduri={alte} /></section>
     </article>
   );

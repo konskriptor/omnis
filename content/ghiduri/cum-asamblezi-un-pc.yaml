@@ -1,0 +1,37 @@
+rezumat: Verifici compatibilitatea, montezi procesorul și memoria pe masă, apoi pui totul în carcasă.
+timp: 2-3 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu deschide niciodată sursa de alimentare.
+- Atinge metalul carcasei înainte să pui mâna pe piese, ca să te descarci de electricitate statică.
+materiale:
+- Procesor, placă de bază, memorie, SSD, sursă, carcasă, răcire
+- Șurubelniță PH2, coliere, pastă termică
+pasi:
+- titlu: Verifică potrivirea
+  text: Socul procesorului, tipul memoriei DDR4 sau DDR5, lungimea plăcii video și puterea sursei.
+- titlu: Procesorul
+  text: Ridică maneta, potrivește triunghiul din colț, lasă-l să cadă singur la loc. Fără apăsare.
+- titlu: Memoria și SSD-ul
+  text: Modulele intră până fac clic, de obicei în sloturile 2 și 4. SSD-ul intră înclinat și se prinde cu șurub.
+- titlu: Răcirea
+  text: Cât un bob de mazăre de pastă termică. Strânge șuruburile în cruce. Scoate folia de pe talpă.
+- titlu: Placa în carcasă
+  text: Pune întâi distanțierele și tabla din spate.
+- titlu: Cablurile
+  text: Cel mare de 24 de pini, cel al procesorului, placa video, apoi firele mici ale carcasei, după manual.
+- titlu: Prima pornire
+  text: Monitorul se leagă la placa video, nu la placa de bază. Intră în BIOS și verifică memoria și temperatura.
+- titlu: Instalează sistemul
+  text: De pe un stick USB făcut de pe site-ul oficial.
+greseli:
+- Uiți cablul de alimentare al procesorului.
+- Pui memoria pe jumătate.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu pornește? Scoate tot în afară de procesor, răcire și un modul de memorie. Adaugă apoi piesele pe rând.
+maimult:
+- nume: iFixit, ghiduri de reparații cu poze
+  url: https://www.ifixit.com/Guide
+  limba: en

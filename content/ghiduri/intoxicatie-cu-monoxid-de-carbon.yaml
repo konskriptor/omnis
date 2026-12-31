@@ -1,0 +1,31 @@
+rezumat: 'Nu se vede și nu miroase. Dureri de cap și amețeli la mai mulți oameni din casă: ieșiți afară și sunați la 112.'
+timp: 5 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Întâi ieși la aer, apoi sună. Nu te întoarce în casă până nu spun pompierii.
+- Cine doarme poate muri fără să simtă nimic. Pune detector de monoxid de carbon.
+pasi:
+- titlu: Recunoaște
+  text: Durere de cap, amețeală, slăbiciune, greață, confuzie. Seamănă cu gripa, dar fără febră și trece când ieși afară.
+- titlu: Ieși
+  text: Scoate pe toată lumea la aer curat. Deschide geamuri și oprește focul doar dacă poți în câteva secunde, din drum.
+- titlu: Sună la 112
+  text: Spune că bănuiești monoxid de carbon și câte persoane sunt.
+- titlu: Verifică respirația
+  text: Dacă cineva nu răspunde și nu respiră normal, începe resuscitarea, afară.
+- titlu: Mergi la control
+  text: Toți cei expuși, mai ales gravidele, copiii și bolnavii de inimă.
+- titlu: Previne
+  text: Curăță coșul și verifică centrala în fiecare an. Nu astupa aerisirile. Nu folosi grătar, generator sau motor pornit în casă ori garaj.
+greseli:
+- Deschizi geamul și te culci la loc.
+- Închizi clapeta sobei cât mai e jar.
+surse:
+- nume: CDC, Carbon Monoxide Poisoning Basics
+  url: https://www.cdc.gov/carbon-monoxide/about/index.html
+  limba: en
+- nume: EPA, Carbon Monoxide Poisoning Factsheet
+  url: https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxide-poisoning-protect-your-family-and-yourself-factsheet
+  limba: en
+planb: Pune detectoare lângă dormitoare și în camera cu sobă sau centrală. Verifică bateria lunar.

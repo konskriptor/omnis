@@ -1,0 +1,39 @@
+rezumat: Un filtru făcut acasă limpezește apa, dar nu o face sigură. Bună de băut devine după fierbere sau dezinfectare.
+timp: 30 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Apa limpede poate conține microbi. Filtrează întâi, apoi fierbe sau dezinfectează.
+- Nu folosi apă cu miros de combustibil sau chimicale, ori de lângă industrie. Nici fierberea, nici filtrul nu o repară.
+- Dacă există apă îmbuteliată, pe aceea o bei prima.
+materiale:
+- Sticlă de plastic de 2 litri și un cuțit
+- Pânză curată, nisip, pietriș
+- Cărbune din lemn ars, rece și zdrobit, opțional
+- Oală și sursă de foc
+pasi:
+- titlu: Lasă apa să se liniștească
+  text: Ține apa într-un vas o oră sau mai mult, ca mâlul să cadă la fund. Apoi trage ușor apa limpede de deasupra.
+- titlu: Fă filtrul
+  text: Taie fundul sticlei și întoarce-o cu gâtul în jos. Pune pe rând pânză, cărbune, nisip și pietriș. Aruncă primele două treceri de apă.
+- titlu: Toarnă apa încet
+  text: Las-o să picure într-un vas curat. Repetă până se limpezește. În acest moment apa e doar limpede, nu și sigură.
+- titlu: Fierbe apa
+  text: Adu-o la clocote mari și ține-o așa un minut. La peste 2.000 de metri altitudine, fierbe trei minute. Las-o să se răcească singură.
+- titlu: Păstreaz-o curată
+  text: Pune apa în vase curate, cu capac. Nu băga mâna sau căni folosite în ele.
+greseli:
+- Bei apa imediat după filtrare.
+- Folosești nisip murdar, nespălat.
+- Pui apa fiartă înapoi în vasul în care ai adus-o.
+intrebari:
+- i: Fierberea scoate și chimicalele?
+  r: Nu. Omoară microbii, dar metalele, pesticidele și combustibilii rămân.
+surse:
+- nume: CDC, How to Make Water Safe in an Emergency
+  url: https://www.cdc.gov/water-emergency/about/index.html
+  limba: en
+- nume: CDC, Making Water Safe in an Emergency
+  url: https://www.cdc.gov/healthywater/emergency/making-water-safe.html
+  limba: en
+planb: 'Dacă nu poți fierbe, folosește tablete de dezinfectat apa, după prospect. Clorul de rufe merge doar dacă e simplu, fără parfum și fără detergent, cu 5-9% hipoclorit de sodiu: 2 picături la un litru de apă limpede, amestecă și așteaptă cel puțin 30 de minute. Pentru apă tulbure sau foarte rece, dublează doza.'

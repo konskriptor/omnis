@@ -1,0 +1,33 @@
+rezumat: 'Ecran negru, dar cu sunet: de multe ori s-a ars iluminarea din spate. Se schimbă benzile, cu ecranul scos foarte atent.'
+timp: 2-3 ore
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Scoate televizorul din priză și așteaptă cel puțin 30 de minute. Placa de alimentare rămâne încărcată și poate ucide.
+- Nu atinge placa de alimentare și nu măsura cu televizorul deschis în priză.
+- Ecranul se crapă la o apăsare. Lucrați doi.
+materiale:
+- Set de benzi LED cu codul exact al modelului
+- Șurubelnițe, ventuze pentru ecran, mănuși curate
+- Masă mare cu pătură
+pasi:
+- titlu: Confirmă defectul
+  text: Pornește televizorul în întuneric și luminează ecranul cu lanterna. Dacă vezi imagine slabă, iluminarea e defectă.
+- titlu: Comandă piesele
+  text: După modelul de pe spate și codul scris pe benzi. Schimbă-le pe toate odată.
+- titlu: Desfă spatele
+  text: Televizorul cu fața în jos pe pătură. Fă poze la fiecare pas și ține șuruburile pe grupe.
+- titlu: Scoate panoul
+  text: Desprinde cu grijă cablurile late. Ridicați panoul drept, doi oameni, și puneți-l pe loc moale.
+- titlu: Scoate foile
+  text: Foile albe din spate se pun la loc în aceeași ordine și pe aceeași față.
+- titlu: Schimbă benzile
+  text: Desprinde-le, curăță, lipește-le pe cele noi exact pe același loc. Verifică polaritatea.
+- titlu: Remontează și probează
+  text: Pune spatele înainte să bagi în priză.
+greseli:
+- Comanzi după diagonală, nu după cod.
+- Lași praf sau amprente între foi. Se văd pe ecran.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Costul la service e de multe ori apropiat de cel al pieselor plus riscul ecranului. Cere întâi un preț.

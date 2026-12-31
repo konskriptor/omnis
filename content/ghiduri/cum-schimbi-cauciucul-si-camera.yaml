@@ -1,0 +1,28 @@
+rezumat: Scoți roata, desprinzi cauciucul cu leviere de plastic, găsești cauza, pui camera nouă.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Cameră cu dimensiunea scrisă pe cauciuc
+- Două leviere de plastic, pompă, petice
+pasi:
+- titlu: Scoate roata
+  text: La cea din spate, pune întâi lanțul pe foaia cea mai mică.
+- titlu: Dezumflă de tot
+  text: Desfă piulița valvei.
+- titlu: Desprinde cauciucul
+  text: Bagă levierul sub margine, agață-l de spiță, al doilea la 10 cm, apoi plimbă-l. Scoate o singură parte.
+- titlu: Găsește cauza
+  text: Plimbă încet degetele prin interior. Un ciob rămas sparge și camera nouă.
+- titlu: Pune camera
+  text: Umfl-o puțin, bagă întâi valva, apoi restul.
+- titlu: Închide cauciucul
+  text: Cu degetele mari, spre valvă la final. Verifică să nu fie camera prinsă.
+- titlu: Umflă
+  text: Presiunea e scrisă pe lateral. Verifică să fie roata centrată, apoi mont-o.
+greseli:
+- Folosești șurubelnița ca levier și înțepi camera.
+- Montezi cauciucul invers. Săgeata arată sensul de mers.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Pe drum, fără cameră: găsește gaura, curăț-o, lipește peticul. Dacă nu ai nimic, leagă camera strâns în nod la gaură și mergi încet.'

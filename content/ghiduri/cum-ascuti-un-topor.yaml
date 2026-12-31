@@ -1,0 +1,28 @@
+rezumat: Pilă pentru formă, piatră pentru finisaj. Tăișul rămâne ușor rotunjit, nu subțire ca la cuțit.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Fixează toporul în menghină. Mănuși groase și pila mereu dinspre tine spre lamă, departe de degete.
+materiale:
+- Pilă lată, menghină, piatră de ascuțit
+- Marker, ochelari, mănuși
+pasi:
+- titlu: Fixează-l
+  text: Lama în sus, prinsă bine, cu lemn între fălci.
+- titlu: Colorează tăișul
+  text: Cu markerul. Unde dispare culoarea, acolo lucrezi.
+- titlu: Pilește
+  text: Împinge pila spre tăiș, la vreo 25 de grade, cu mișcări egale. Ridic-o la întoarcere.
+- titlu: Întoarce lama
+  text: Același număr de treceri pe cealaltă parte, până dispar ciobiturile.
+- titlu: Netezește
+  text: Treci cu piatra în cercuri mici, udă, întâi fața aspră, apoi cea fină.
+- titlu: Protejează
+  text: 'Șterge, dă cu puțin ulei și pune husa. Verifică și coada: capul nu trebuie să se miște.'
+greseli:
+- Folosești polizorul prea mult. Oțelul devine albastru și moale.
+- Faci tăișul prea subțire și se ciobește în noduri.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Fără menghină, prinde toporul cu două cleme de marginea mesei.

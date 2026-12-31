@@ -1,0 +1,31 @@
+rezumat: Schimbi o dulie veche cu una la fel. Pentru fire noi din tavan chemi electricianul.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Pericol de moarte. Oprește siguranța și verifică cu testerul, întâi pe un loc cu curent, apoi aici.
+- Oprește-te dacă firele sunt arse, fărâmicioase sau nu le recunoști.
+materiale:
+- Dulie nouă cu aceeași mărime
+- Tester cu două sonde, șurubelniță mică izolată, clemă de conexiuni
+pasi:
+- titlu: Oprește și verifică
+  text: Siguranța oprită, bilet pe tablou, tester pe fire.
+- titlu: Fă o poză
+  text: Să vezi unde merge fiecare fir.
+- titlu: Desfă dulia veche
+  text: Slăbește șuruburile contactelor și scoate firele.
+- titlu: Leagă firele
+  text: Faza merge la contactul din mijloc, de jos. Nulul, albastru, la filetul din jur. Galben-verde la partea metalică a lămpii.
+- titlu: Verifică
+  text: Niciun fir dezizolat vizibil, șuruburi strânse, cablul prins, să nu tragă de contacte.
+- titlu: Montează și probează
+  text: Închide dulia, pune becul, apoi pornește siguranța.
+greseli:
+- Pui faza la filet. Atingi becul și te curentezi.
+- Lași corpul metalic fără împământare.
+surse:
+- nume: Endesa, How to safely replace a socket at home
+  url: https://www.endesa.com/en/discover-energy/blogs/how-to-change-plug
+  limba: en
+planb: 'Cea mai simplă soluție: dulie cu cleme și instrucțiuni desenate, sau o lampă nouă montată de electrician.'

@@ -1,0 +1,26 @@
+rezumat: Motor oprit, combustibilul corect, fără țigară. Dacă ai greșit combustibilul, nu porni motorul.
+timp: 5 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Fără țigară, fără flacără și fără intrat în mașină în timpul alimentării. Electricitatea statică poate aprinde vaporii.
+- 'La GPL poartă mănuși: gazul care scapă degeră pielea. Dacă miroase puternic, îndepărtează-te și anunță personalul.'
+pasi:
+- titlu: Verifică ce îi trebuie
+  text: Scrie pe capac. E5 și E10 sunt benzine, B7 e motorină, LPG e GPL.
+- titlu: Alimentează
+  text: Motor oprit, atinge caroseria înainte să iei pistolul. Când se oprește singur, nu mai forța.
+- titlu: Închide
+  text: Capacul până face clic. Ține minte numărul pompei.
+- titlu: GPL
+  text: Folosește adaptorul potrivit, înșurubează-l, prinde pistolul și ține apăsat butonul. Se oprește la circa 80%, așa e normal.
+- titlu: AdBlue
+  text: Are gură separată, albastră. Nu se pune în rezervorul de motorină.
+- titlu: Ai pus greșit
+  text: Nu porni și nu băga cheia în contact. Împinge mașina și cheamă asistența. Golirea e mult mai ieftină decât un motor.
+greseli:
+- Vorbești la telefon și pleci cu furtunul în mașină.
+- Pornești „doar să o muți” după ce ai greșit combustibilul.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Rămas fără motorină? La unele mașini trebuie scos aerul din instalație. Vezi manualul înainte să insiști la demaror.

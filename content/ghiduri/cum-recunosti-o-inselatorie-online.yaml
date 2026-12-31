@@ -1,0 +1,28 @@
+rezumat: Grabă, frică sau câștig ușor, plus un link sau un cod cerut. Închizi și suni tu la numărul oficial.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nicio bancă, poliție sau firmă nu cere parola, codul din SMS sau mutarea banilor într-un „cont sigur”.
+- Nu instala AnyDesk sau TeamViewer la cererea cuiva care te-a sunat.
+pasi:
+- titlu: Recunoaște graba
+  text: „În 24 de ore îți blocăm contul”, „ultimul colet”, „ai un dosar penal”. Graba e trucul.
+- titlu: Uită-te la adresă
+  text: Citește domeniul de la dreapta la stânga, înainte de primul slash. posta-romana.ceva.top nu e Poșta Română.
+- titlu: Verifică pe altă cale
+  text: Închide și sună la numărul de pe card sau de pe site-ul scris de tine.
+- titlu: Vânzări online
+  text: Ca să primești bani nu introduci niciodată datele complete ale cardului și codul CVV.
+- titlu: Investiții și vedete
+  text: Reclamele cu politicieni sau medici care promit câștig sigur sunt false, inclusiv filmele. Voci și fețe se imită ușor.
+- titlu: Rude în necaz
+  text: Mesaj de pe număr nou care cere bani? Sună-l pe numărul vechi. Stabiliți un cuvânt secret în familie.
+- titlu: Protejează-te
+  text: Autentificare în doi pași, parole diferite, limite mici la cardul online.
+greseli:
+- Apeși pe link „doar ca să vezi”.
+- Te rușinezi și nu spui nimănui.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Ai dat datele? Sună imediat banca pentru blocarea cardului, schimbă parola, păstrează dovezile și fă plângere la poliție. Pentru incidente cibernetice există numărul 1911, al DNSC.

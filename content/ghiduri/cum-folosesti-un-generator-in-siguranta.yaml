@@ -1,0 +1,35 @@
+rezumat: Afară, la cel puțin 6 metri de uși și geamuri, cu aparatele legate direct în el.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Niciodată în casă, garaj, pivniță sau balcon, nici cu geamul deschis. Monoxidul de carbon ucide în minute.
+- Nu-l băga în priza casei. Curentul iese în rețea și poate ucide un electrician.
+- Alimentează doar cu motorul oprit și rece.
+materiale:
+- Generator, prelungitor gros de exterior
+- Detector de monoxid de carbon cu baterie, în casă
+- Stingător, combustibil în canistră omologată
+pasi:
+- titlu: Așază-l
+  text: Afară, plan, uscat, cu eșapamentul departe de casă, la minimum 6 metri. Sub o copertină deschisă, ferit de ploaie.
+- titlu: Verifică
+  text: Ulei, combustibil, cabluri nedeteriorate.
+- titlu: Pornește-l fără consumatori
+  text: Lasă-l câteva minute să se stabilizeze.
+- titlu: Leagă aparatele pe rând
+  text: Începe cu cel mai mare. Frigiderul cere la pornire de câteva ori puterea scrisă.
+- titlu: Rămâi sub limită
+  text: Adună wații și oprește-te la 70-80% din puterea generatorului.
+- titlu: Oprește corect
+  text: Deconectează aparatele, lasă-l un minut în gol, apoi oprește.
+- titlu: Întreține-l
+  text: Pornește-l o dată pe lună, 15 minute. Schimbă uleiul și golește combustibilul vechi.
+greseli:
+- Derulezi pe jumătate un prelungitor pe tambur. Se topește.
+- Ții canistra lângă motorul cald.
+surse:
+- nume: CDC, Carbon Monoxide Poisoning Basics
+  url: https://www.cdc.gov/carbon-monoxide/about/index.html
+  limba: en
+planb: Vrei să alimentezi casa? Electricianul montează un comutator de sursă, care separă casa de rețea.

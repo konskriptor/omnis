@@ -1,0 +1,29 @@
+rezumat: Loc aerisit, orizontal, câteva ore de repaus și abia apoi priza.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- E greu. Mutați-l doi. Nu-l lega la prelungitor.
+materiale:
+- Nivelă, cheie pentru picioare
+pasi:
+- titlu: Alege locul
+  text: Departe de aragaz, sobă și soare. Lasă în jur spațiul din manual, de obicei câțiva centimetri în spate și deasupra.
+- titlu: Transportă-l în picioare
+  text: Dacă a stat culcat, lasă-l în picioare cel puțin 4 ore înainte de pornire, sau cât scrie în manual.
+- titlu: Scoate protecțiile
+  text: Benzi, polistiren, suporturi. Spală interiorul cu apă și bicarbonat.
+- titlu: Echilibrează-l
+  text: Rotește picioarele din față. Puțin mai înalt în față, ca ușa să se închidă singură.
+- titlu: Pornește
+  text: Priză cu împământare. Așteaptă câteva ore înainte să pui mâncare.
+- titlu: Reglează
+  text: Frigider la 4 grade, congelator la -18. Verifică cu un termometru.
+greseli:
+- Îl umpli imediat cu mâncare caldă.
+- Îl lipești de perete și se supraîncălzește.
+surse:
+- nume: USDA FSIS, Keep Food Safe! Food Safety Basics
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe
+  limba: en
+planb: Ușa se deschide în partea greșită? La multe modele balamalele se mută. Vezi manualul.

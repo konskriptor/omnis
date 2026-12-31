@@ -1,0 +1,41 @@
+rezumat: Fructele și murăturile în oțet merg la fiert în apă. Legumele simple și carnea cer oală sub presiune specială.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Fasolea, mazărea, ciupercile, carnea și zacusca puse doar la fiert în apă pot face botulism. Toxina nu se vede și poate ucide.
+- 'Capac umflat, lichid care țâșnește sau miros ciudat: nu gusta. Aruncă totul, închis în pungă.'
+- 'Vedere dublă, vorbire greoaie sau slăbiciune după o conservă: 112 imediat.'
+materiale:
+- Borcane fără ciobituri, capace noi
+- Oală înaltă cu grătar pe fund
+- Rețetă verificată, pentru cantitatea ta
+pasi:
+- titlu: Verifică aciditatea
+  text: 'Acid, cu pH sub 4,6: fructe, gem, murături în oțet. Puțin acid: toate legumele simple, ciupercile, carnea, peștele.'
+- titlu: Roșiile
+  text: Sunt la limită. Adaugă 2 linguri de zeamă de lămâie sau o jumătate de linguriță de acid citric la litru.
+- titlu: Pregătește
+  text: Spală borcanele și ține-le fierbinți. Umple-le și lasă 1-2 cm liberi. Șterge gura.
+- titlu: Fierbe în apă, doar cele acide
+  text: Borcane acoperite cu 2-3 cm de apă, cât scrie rețeta, de când clocotește. La altitudine, mai mult.
+- titlu: Cele puțin acide
+  text: Doar în aparat de conservat sub presiune, la circa 116-121 de grade. Oala sub presiune de gătit nu e același lucru.
+- titlu: Verifică
+  text: A doua zi capacul e supt și nu face clic. Dacă nu, ține borcanul la frigider și mănâncă-l repede.
+- titlu: Păstrează
+  text: Întuneric, răcoare, etichetă, un an.
+greseli:
+- Te bazezi pe aspirină, „la dunst” sau rețete vechi.
+- Reduci oțetul din rețetă.
+surse:
+- nume: CDC, Home canning and botulism
+  url: https://www.cdc.gov/foodsafety/communication/home-canning-and-botulism.html
+  limba: en
+- nume: Oklahoma State University, Home Canning Safety
+  url: https://extension.okstate.edu/fact-sheets/home-canning-safety.html
+  limba: en
+- nume: Ohio State University, Canning Basics
+  url: https://ohioline.osu.edu/factsheet/HYG-5338
+  limba: en
+planb: Nu ai aparat sub presiune? Congelează fasolea, ciupercile și zacusca. E cea mai sigură variantă.

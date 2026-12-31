@@ -1,0 +1,31 @@
+rezumat: Nu-l atinge. Oprește întâi curentul, apoi sună la 112 și verifică dacă respiră.
+timp: 5 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Dacă îl atingi cât timp e sub tensiune, te electrocutezi și tu.
+- 'Cablu căzut sau linie de înaltă tensiune: stai la zeci de metri, sună la 112. Nu există variantă sigură de ajutor.'
+pasi:
+- titlu: Oprește curentul
+  text: Din tabloul electric sau scoate aparatul din priză, dacă poți fără să atingi omul.
+- titlu: Dacă nu poți opri, doar la curentul din casă
+  text: Stai pe ceva uscat, izolator, și împinge sursa cu un obiect uscat de lemn sau plastic. Niciodată metal sau ceva ud.
+- titlu: Sună la 112
+  text: Spune că e electrocutare.
+- titlu: Verifică
+  text: După ce curentul e oprit, vezi dacă răspunde și respiră. Dacă nu respiră normal, începe resuscitarea.
+- titlu: Arsurile
+  text: Caută două, la intrare și la ieșire. Răcește-le cu apă doar după ce curentul e sigur oprit.
+- titlu: Mergi la spital
+  text: Oricum, chiar dacă se simte bine. Curentul poate afecta inima și interiorul corpului fără urme pe piele.
+greseli:
+- Tragi omul de mână.
+- Pornești siguranța la loc înainte să afli cauza.
+surse:
+- nume: NHS 111 Wales, Burns and scalds
+  url: https://111.wales.nhs.uk/burnsandscalds/
+  limba: en
+- nume: Resuscitation Council UK, Adult basic life support 2025
+  url: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines
+  limba: en
+planb: Aflat în mașină lângă un cablu căzut? Rămâi înăuntru și sună la 112.

@@ -24,6 +24,7 @@ export default function Confidentialitate() {
       <p>OMNIS nu pune cookie-uri. Fonturile și imaginile se încarcă de pe serverul nostru. Cloudflare poate folosi un cookie strict necesar pentru securitate, iar biblioteca offline, disponibilă doar în rețeaua locală, ține minte limba aleasă.</p>
       <h2>Linkuri și coduri QR</h2>
       <p>Unele duc spre alte site-uri, de exemplu YouTube. Acolo se aplică regulile lor.</p>
+      <p>Linkurile „Tradu în română” și cele de limbă din subsol deschid Google Traducere. Google primește adresa paginii și datele tehnice ale vizitei tale abia după ce apeși pe ele.</p>
       <h2>Drepturile tale</h2>
       <p>Poți cere să vezi, să corectezi, să ștergi sau să primești datele tale, să limitezi folosirea lor ori să te opui. Îți poți retrage oricând acordul pentru email, fără să afecteze ce s-a făcut până atunci. {email ? 'Scrie-ne la adresa de mai sus' : 'Folosește adresa de contact de mai sus'} și îți răspundem în cel mult o lună.</p>
       <p>Poți depune și o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal: B-dul G-ral Gheorghe Magheru 28-30, Sector 1, 010336 București, <a href="https://www.dataprotection.ro">dataprotection.ro</a>, anspdcp@dataprotection.ro.</p>

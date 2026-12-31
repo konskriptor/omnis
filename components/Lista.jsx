@@ -1,16 +1,39 @@
+import { headers } from 'next/headers';
 import Link from 'next/link';
-export default function Lista({ ghiduri, nume }) {
+import { adresaLocala } from '@/lib/arhive';
+import { configurat } from '@/lib/asistent';
+
+const Randuri = ({ ghiduri, nume, catre }) => (
+  <ul className="lista">
+    {ghiduri.map((g) => (
+      <li key={g.slug}>
+        <Link href={catre(g)} className={g.gata ? 'gata' : ''}>
+          <strong>{g.titlu}</strong>
+          <span>{nume ? nume[g.categorie] + ' · ' : ''}{g.dificultate}{g.risc === 'Ridicat' ? ' · risc ridicat' : ''}</span>
+          <em>{g.gata ? 'Citește' : catre.asistent ? 'Întreabă' : 'În lucru'}</em>
+        </Link>
+      </li>
+    ))}
+  </ul>
+);
+
+// Intai ce se poate citi; subiectele fara ghid stau stranse. In reteaua locala ele duc la asistent.
+export default async function Lista({ ghiduri, nume }) {
+  const h = await headers();
+  const asistent = configurat() && !h.get('cf-connecting-ip') && Boolean(adresaLocala(h.get('host')));
+  const gata = ghiduri.filter((g) => g.gata), lucru = ghiduri.filter((g) => !g.gata);
+  const catre = (g) => (asistent && !g.gata ? '/asistent?q=' + encodeURIComponent(g.titlu.slice(0, 200)) : '/ghid/' + g.slug);
+  catre.asistent = asistent;
   return (
-    <ul className="lista">
-      {ghiduri.map((g) => (
-        <li key={g.slug}>
-          <Link href={'/ghid/' + g.slug} className={g.gata ? 'gata' : ''}>
-            <strong>{g.titlu}</strong>
-            <span>{nume ? nume[g.categorie] + ' · ' : ''}{g.dificultate}{g.risc === 'Ridicat' ? ' · risc ridicat' : ''}</span>
-            <em>{g.gata ? 'Citește' : 'În pregătire'}</em>
-          </Link>
-        </li>
-      ))}
-    </ul>
+    <>
+      {gata.length > 0 && <Randuri ghiduri={gata} nume={nume} catre={catre} />}
+      {lucru.length > 0 && (
+        <details className="inlucru" open={!gata.length}>
+          <summary>{gata.length ? 'Urmează' : 'Ghidurile de aici sunt în lucru'} ({lucru.length})</summary>
+          {asistent && <p className="nota">Până le scriem, asistentul caută răspunsul în biblioteca offline.</p>}
+          <Randuri ghiduri={lucru} nume={nume} catre={catre} />
+        </details>
+      )}
+    </>
   );
 }

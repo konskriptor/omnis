@@ -1,0 +1,33 @@
+rezumat: Părțile unei eoliene mici și cum lucrează împreună, ca să alegi un kit bun sau să începi un model.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- O elice care se rupe zboară zeci de metri. Montajul pe stâlp cere ancorare calculată.
+- Nu urca pe stâlp și nu lucra pe vânt. Ține-te departe de liniile electrice.
+- O baterie de 12 V dă curenți foarte mari în scurtcircuit. Pune siguranță lângă plus.
+pasi:
+- titlu: Verifică vântul
+  text: Sub 4 metri pe secundă în medie nu merită. În curte, casele și pomii taie vântul. Panoul solar câștigă aproape mereu.
+- titlu: Palele
+  text: Trei pale, din lemn sau fibră, echilibrate la gram. Orice diferență vibrează și rupe stâlpul.
+- titlu: Generatorul
+  text: Cu magneți permanenți, făcut pentru turații mici. Alternatorul de mașină cere turații mult prea mari.
+- titlu: Redresorul și regulatorul
+  text: Curentul alternativ devine continuu, iar regulatorul oprește încărcarea la timp. Surplusul merge într-o rezistență, altfel elicea scapă de sub control.
+- titlu: Frâna
+  text: Orice eoliană are nevoie de oprire și de o coadă care o întoarce din vânt la furtună.
+- titlu: Bateria și siguranța
+  text: Acumulator potrivit, siguranță aproape de borna plus, cabluri groase și scurte.
+- titlu: Începe mic
+  text: Un model de birou din motor de jucărie și pale din PET te învață tot principiul, fără risc.
+greseli:
+- Crezi puterea scrisă pe cutie. E la furtună.
+- Pui eoliana pe acoperiș. Vibrațiile intră în casă.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pentru lumină în șopron, un panou solar de 50-100 W cu regulator e mai ieftin și mai sigur.
+maimult:
+- nume: Low-tech Lab, tutoriale pas cu pas
+  url: https://wiki.lowtechlab.org/
+  limba: fr

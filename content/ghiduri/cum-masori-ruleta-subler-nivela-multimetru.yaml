@@ -1,0 +1,26 @@
+rezumat: Patru unelte de măsură și greșeala tipică la fiecare.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- La multimetru, nu măsura în priză dacă nu ești instruit. Începe cu baterii.
+- Fire în mufa greșită înseamnă scurtcircuit. Verifică mufele înainte de fiecare măsurare.
+pasi:
+- titlu: Ruleta
+  text: 'Cârligul se mișcă puțin, intenționat: compensează grosimea lui. Pentru precizie, măsoară de la 10 cm și scade.'
+- titlu: Șublerul
+  text: Fălcile mari măsoară exteriorul, cele mici interiorul, tija adâncimea. Închide-l și verifică să arate zero.
+- titlu: Citește șublerul clasic
+  text: Milimetrii întregi îi dă zeroul cursorului. Zecimile le dă linia de pe cursor care se potrivește perfect cu una de pe riglă.
+- titlu: Nivela
+  text: 'Bula la mijloc înseamnă drept. Întoarce nivela cu 180 de grade: dacă bula se mută, nivela e stricată.'
+- titlu: Multimetru, tensiune
+  text: Firul negru în COM, roșul în V. Alege V cu linie dreaptă pentru baterii. O baterie AA nouă arată în jur de 1,5 V.
+- titlu: Multimetru, continuitate
+  text: Pe simbolul de sunet, cu circuitul oprit. Dacă piuie, firul e întreg.
+greseli:
+- Măsori rezistența pe un circuit alimentat.
+- Lași firul roșu în mufa de amperi și apoi măsori tensiune.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu ai șubler? Înfășoară o hârtie în jurul țevii, marchează, măsoară și împarte la 3,14.

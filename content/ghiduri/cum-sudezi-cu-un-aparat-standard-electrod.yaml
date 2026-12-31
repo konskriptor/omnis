@@ -1,0 +1,33 @@
+rezumat: Ce trebuie să știi înainte de primul cordon. Prima dată sudează lângă cineva cu experiență.
+timp: o zi de exersat
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Arcul arde ochii și pielea în câteva secunde. Mască potrivită, mănuși, haine groase din bumbac, bocanci.
+- Risc de electrocutare și incendiu. Loc uscat, fără materiale inflamabile pe câțiva metri și stingător lângă tine.
+- 'Nu suda recipiente care au avut combustibil. Explodează. Nu suda tablă zincată fără aspirație: fumul e toxic.'
+materiale:
+- Invertor de sudură, electrozi rutilici de 2,5 mm
+- Mască, mănuși, ciocan de zgură, perie
+- Bucăți de oțel de 4-5 mm pentru exersat
+pasi:
+- titlu: Curăță metalul
+  text: Fără rugină, vopsea sau ulei. Prinde cleștele de masă pe metal curat, aproape de lucru.
+- titlu: Reglează curentul
+  text: Pentru electrod de 2,5 mm, cam 60-90 de amperi. Verifică pe cutia electrozilor.
+- titlu: Aprinde arcul
+  text: Masca jos, apoi freacă electrodul ca pe un chibrit și ridică-l puțin.
+- titlu: Ține arcul scurt
+  text: Distanța e cam cât grosimea electrodului. Înclină-l 15-20 de grade în direcția în care mergi.
+- titlu: Mergi constant
+  text: Trage încet, privind baia topită, nu lumina.
+- titlu: Curăță zgura
+  text: După răcire, cu ochelari. Un cordon bun are solzi egali.
+- titlu: Stai de pază
+  text: Verifică zona încă o jumătate de oră. Incendiile pornesc după ce ai plecat.
+greseli:
+- 'Electrodul se lipește: curent prea mic sau mână prea lentă.'
+- 'Găurești tabla: curent prea mare.'
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pentru rezistență, cum ar fi scări, cârlige de remorcare, cadre sau balcoane, lucrează un sudor autorizat.

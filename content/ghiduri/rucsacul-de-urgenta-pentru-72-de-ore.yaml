@@ -1,0 +1,37 @@
+rezumat: Un rucsac pregătit pentru fiecare membru al familiei, cu ce îți trebuie trei zile dacă pleci repede sau rămâi fără curent și apă.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- 'Apă: cel puțin 3 litri de persoană; pune mai mult dacă îl poți căra'
+- Mâncare care nu se strică și nu se gătește
+- Lanternă și radio cu baterii, plus baterii de rezervă
+- Trusă de prim ajutor și medicamentele de zi cu zi
+- Copii după acte, într-o pungă etanșă
+- Bani lichizi, în bancnote mici
+- Baterie externă și cablu pentru telefon
+- Haine de schimb, folie de supraviețuire, mănuși și mască de praf
+- Fluier, briceag, brichetă, săpun, hârtie igienică
+pasi:
+- titlu: Fă lista pe oameni
+  text: 'Scrie ce are nevoie fiecare: medicamente, ochelari, lapte praf, scutece, hrană pentru animale. Adaugă numerele de telefon importante, pe hârtie.'
+- titlu: Pune greutatea la spate
+  text: Apa și conservele stau lipite de spate, la mijloc. Hainele jos, iar lanterna, trusa și actele deasupra.
+- titlu: Încearcă-l
+  text: Pune rucsacul în spate și mergi zece minute. Dacă e prea greu, scoate din haine, nu din apă sau medicamente.
+- titlu: Stabiliți un loc de întâlnire
+  text: Alegeți un loc lângă casă și unul mai departe, dacă nu vă puteți întoarce. Copiii trebuie să le știe și să știe să sune la 112.
+- titlu: Verifică-l de două ori pe an
+  text: Schimbă apa, mâncarea, bateriile și medicamentele care expiră. Leagă verificarea de schimbarea orei, ca să n-o uiți.
+greseli:
+- Îl ții în pod sau la fundul debaralei. Locul lui e lângă ieșire.
+- Pui conserve, dar uiți desfăcătorul.
+- Pui actele originale în loc de copii.
+surse:
+- nume: Capital, recomandările DSU pentru trusa de urgență
+  url: https://www.capital.ro/trusa-de-supravietuire-pentru-3-zile-toti-romanii-trebuie-sa-o-aiba-raed-arafat-anunt-national.html
+  limba: ro
+- nume: Planul de supraviețuire pentru primele 72 de ore
+  url: https://mediaflux.ro/wp-content/uploads/2026/03/Planul-de-supravietuire-pentru-primele-72-de-ore.pdf
+  limba: ro
+planb: 'Dacă nu ai rucsac pregătit și trebuie să pleci acum, ia în ordinea asta: medicamente, acte, telefon și încărcător, apă, haine groase, lanternă.'

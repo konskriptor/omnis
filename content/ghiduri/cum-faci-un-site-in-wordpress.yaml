@@ -1,0 +1,31 @@
+rezumat: Domeniu, găzduire, WordPress, o temă simplă și actualizări. Mai puține pluginuri înseamnă mai puține probleme.
+timp: 2-3 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Majoritatea site-urilor sparte aveau pluginuri vechi. Pornește actualizările automate.
+- Nu folosi teme sau pluginuri piratate. Vin cu viruși.
+materiale:
+- Domeniu și găzduire cu certificat HTTPS
+- Textele și pozele tale
+pasi:
+- titlu: Alege domeniul
+  text: Scurt, ușor de spus la telefon. Cumpără-l pe numele tău, nu al celui care face site-ul.
+- titlu: Instalează
+  text: Din panoul de găzduire, instalare automată. Utilizatorul să nu fie „admin”, iar parola să fie lungă.
+- titlu: Setează de la început
+  text: Titlul, limba, fusul orar, iar la Legături permanente alege Nume articol.
+- titlu: Alege o temă
+  text: 'Una ușoară, bine notată și actualizată recent. Fă întâi patru pagini: Acasă, Despre, Servicii, Contact.'
+- titlu: Pluginuri minime
+  text: Copie de siguranță, securitate, formular, memorie cache.
+- titlu: Pune paginile legale
+  text: Politica de confidențialitate și datele firmei, dacă ai formular sau vinzi.
+- titlu: Copia de siguranță
+  text: Automată, săptămânal, păstrată în altă parte decât pe server. Încearcă o dată să o restaurezi.
+greseli:
+- Încarci poze de 8 MB. Micșorează-le întâi.
+- Lași site-ul neactualizat un an.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Îți trebuie doar o pagină cu date de contact? O pagină statică simplă e mai rapidă și nu se sparge.

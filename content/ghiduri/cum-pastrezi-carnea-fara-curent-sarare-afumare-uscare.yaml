@@ -1,0 +1,37 @@
+rezumat: Metode vechi, cu reguli stricte. Fără cântar și răceală, botulismul și trichineloza sunt riscuri reale.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Toxina botulinică nu miroase și poate ucide. Nu pune carne la borcan sau în untură fără rețetă verificată.
+- Carnea de porc și de vânat se testează întâi pentru Trichinella. Sărarea și afumarea nu omoară sigur parazitul.
+- Nitritul se cântărește la gram. Folosește doar amestec gata făcut, în doza de pe pachet.
+pasi:
+- titlu: Ce fac cele trei metode
+  text: Sarea scoate apa. Uscarea o termină. Fumul rece dă gust și protejează suprafața, dar nu gătește.
+- titlu: Temperatura
+  text: Sărarea și uscarea se fac la 2-5 grade. De aceea porcul se taie iarna.
+- titlu: Slănina
+  text: Cel mai simplu început. Bucăți acoperite complet cu sare grunjoasă, 2-3 săptămâni la rece, întoarse săptămânal.
+- titlu: Carnea
+  text: Urmează o rețetă cu grame la kilogram, dintr-o sursă de siguranță alimentară, nu după ochi.
+- titlu: Afumarea la cald
+  text: 'Gătește carnea: în mijloc trebuie să ajungă la peste 71 de grade. Apoi se ține la rece.'
+- titlu: Afumarea la rece
+  text: Sub 25 de grade, zile întregi, doar pentru carne deja sărată corect.
+- titlu: Semne de aruncat
+  text: Lipicios, miros acru sau dulceag, mucegai negru ori verde, conservă umflată.
+greseli:
+- Dai carne crud-uscată gravidelor, copiilor sau bolnavilor.
+- Afumi cu lemn de brad sau lemn vopsit.
+surse:
+- nume: CDC, Home canning and botulism
+  url: https://www.cdc.gov/foodsafety/communication/home-canning-and-botulism.html
+  limba: en
+- nume: Newsweek România, regulile pentru porcul tăiat în curte
+  url: https://newsweek.ro/economie/lege-ue-taiat-porc-curte-mituri-reguli-capcane-ignat
+  limba: ro
+- nume: Financiarul, testul de Trichinella și amenzile
+  url: https://financiarul.ro/utile/daca-tai-porcul-acasa-mananci-carnea-in-familie-doar-dupa-un-test-negativ-daca-vinzi-carne-neverificata-risti-o-amenda-intre-10-000-si-40-000-de-lei/
+  limba: ro
+planb: Fără curent o săptămână? Consumă întâi carnea, bine gătită, și împarte cu vecinii. Conservele cumpărate sunt mai sigure.

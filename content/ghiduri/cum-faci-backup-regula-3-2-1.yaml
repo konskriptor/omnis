@@ -1,0 +1,30 @@
+rezumat: 3 copii ale datelor, pe 2 feluri de suport, 1 în altă locație. O copie netestată nu e copie.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Sincronizarea nu e backup. Dacă ștergi sau se criptează un fișier, dispare peste tot.
+materiale:
+- Disc extern sau NAS
+- 'Al doilea loc: cloud criptat sau disc la rude'
+pasi:
+- titlu: Alege ce contează
+  text: Poze, acte, parole, contabilitate. Programele se reinstalează.
+- titlu: Prima copie
+  text: Originalul, pe calculator.
+- titlu: A doua copie
+  text: Automat, zilnic, pe disc extern sau NAS. În Windows, Istoric fișiere. Pe Mac, Time Machine.
+- titlu: A treia copie
+  text: 'În altă clădire: cloud criptat sau un disc schimbat lunar.'
+- titlu: Păstrează versiuni
+  text: Cel puțin 30 de zile înapoi, ca să te întorci înainte de virus.
+- titlu: Deconectează una
+  text: O copie care nu e legată permanent nu poate fi criptată de un virus.
+- titlu: Testează
+  text: La trei luni, restaurează câteva fișiere și deschide-le.
+greseli:
+- Ții discul de backup lângă calculator. Un furt sau un incendiu le ia pe amândouă.
+- Pierzi parola backupului criptat.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Începe azi cu pozele: copiază-le pe un disc extern și dă-l unui membru al familiei.'

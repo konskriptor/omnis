@@ -1,0 +1,30 @@
+rezumat: Un ventilator de cameră și un filtru prins de el curăță praful și fumul dintr-o încăpere.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu-l lăsa pornit nesupravegheat și nu acoperi motorul. Ventilator nou, nedeteriorat.
+- Nu oprește monoxidul de carbon și gazele.
+materiale:
+- Ventilator pătrat sau rotund, de podea
+- Filtru plat de ventilație, clasă fină (MERV 13 sau ePM1), cam cât ventilatorul
+- Bandă adezivă, carton
+pasi:
+- titlu: Găsește direcția
+  text: Pe rama filtrului e o săgeată. Arată încotro merge aerul.
+- titlu: Lipește filtrul
+  text: În spatele ventilatorului, unde trage aerul. Săgeata spre ventilator.
+- titlu: Etanșează
+  text: Bandă de jur împrejur. Pe unde scapă aer, scapă și praful.
+- titlu: Pune-l bine
+  text: Departe de perdele și pereți, cu geamurile închise.
+- titlu: Verifică motorul
+  text: După o oră, dacă e fierbinte, oprește și renunță.
+- titlu: Schimbă filtrul
+  text: Când e gri, de obicei la 2-3 luni.
+greseli:
+- Pui filtrul invers.
+- Folosești filtru gros pe un ventilator slab și abia mai trage.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pe fum de la incendii, stai într-o singură cameră, cu cârpe umede la uși, și pornește filtrul acolo.

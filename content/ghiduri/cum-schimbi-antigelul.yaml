@@ -1,0 +1,29 @@
+rezumat: La motor rece golești, clătești, umpli cu tipul din manual și scoți aerul.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu deschide vasul la motor cald. Lichidul țâșnește și opărește.
+- Antigelul e otrăvitor și dulce. Animalele și copiii îl beau. Spală orice picătură și predă-l la colectare.
+materiale:
+- Antigel cu specificația din manual, apă demineralizată
+- Tavă, clești pentru coliere, pâlnie, mănuși
+pasi:
+- titlu: Verifică manualul
+  text: Specificația contează, nu culoarea. Notează cantitatea.
+- titlu: Golește
+  text: Motor rece, tava dedesubt. Deschide capacul vasului, apoi bușonul radiatorului sau furtunul de jos.
+- titlu: Clătește
+  text: Închide, umple cu apă demineralizată, pornește motorul câteva minute, lasă să se răcească și golește.
+- titlu: Amestecă
+  text: De obicei jumătate concentrat, jumătate apă demineralizată. Ține până la circa -37 de grade. Cel gata amestecat se toarnă direct.
+- titlu: Umple și scoate aerul
+  text: Toarnă încet, căldura din habitaclu la maximum, motorul pornit cu capacul deschis până nu mai ies bule.
+- titlu: Verifică
+  text: După răcire, completează între MIN și MAX. Uită-te din nou a doua zi.
+greseli:
+- Amesteci tipuri diferite. Poate face gel și înfunda radiatorul.
+- Pui apă de la robinet. Lasă calcar.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Unele mașini cer scoaterea aerului cu un aparat special. Dacă manualul spune asta, mergi la service.

@@ -1,0 +1,33 @@
+rezumat: Apă de la robinet, rece sau călduță, 20 de minute. Fără gheață, fără unt, fără pastă de dinți.
+timp: 5 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Sună la 112 pentru arsuri mari, adânci, pe față, gât sau în gât, la copii mici și pentru arsuri electrice sau chimice.
+- Nu sparge bășicile și nu dezlipi hainele lipite de piele.
+pasi:
+- titlu: Oprește căldura
+  text: Îndepărtează omul de sursă. Hainele aprinse se sting cu apă, o pătură sau rostogolire.
+- titlu: Răcește 20 de minute
+  text: Apă curgătoare rece sau călduță, cât mai repede. Ajută și în primele 3 ore după accident.
+- titlu: Scoate ce strânge
+  text: Inele, ceas, haine de lângă arsură, înainte să se umfle. Ce e lipit rămâne.
+- titlu: Ține restul corpului cald
+  text: Mai ales la copii, acoperă zonele nearse.
+- titlu: Acoperă
+  text: Folie alimentară curată, așezată peste, nu înfășurată strâns. Sau un pansament curat, care nu lasă scame.
+- titlu: Mergi la medic
+  text: Dacă arsura e mai mare decât palma celui ars, e albă sau neagră, are bășici pe față, mâini sau articulații, ori dacă ai dubii.
+- titlu: La substanțe chimice
+  text: Scoate hainele udate, cu mănuși, și clătește mult timp cu apă. Sună la 112.
+greseli:
+- Pui gheață. Rănește pielea și mai tare.
+- Pui unt, ulei, albuș sau pastă de dinți.
+surse:
+- nume: NHS, Burns and scalds
+  url: https://www.nhs.uk/conditions/burns-and-scalds/treatment/
+  limba: en
+- nume: British Red Cross, First aid for burns
+  url: https://www.redcross.org.uk/first-aid/learn-first-aid/burns
+  limba: en
+planb: Nu ai apă curgătoare? Apă îmbuteliată rece sau un prosop ud, schimbat des.

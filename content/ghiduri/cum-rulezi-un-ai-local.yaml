@@ -1,0 +1,29 @@
+rezumat: Instalezi Ollama, descarci un model cât încape în memorie și vorbești cu el fără internet.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Modelele inventează. Verifică orice sfat despre sănătate, bani, curent sau legi.
+- Nu expune portul 11434 în internet. Nu are parolă.
+materiale:
+- PC cu 16 GB RAM; o placă video ajută mult
+- 5-20 GB liberi pe disc
+pasi:
+- titlu: Instalează
+  text: De pe ollama.com, pentru Windows, Mac sau Linux.
+- titlu: Alege mărimea
+  text: Fișierul modelului trebuie să încapă în memoria plăcii video, sau în RAM, cu câțiva GB liberi.
+- titlu: Descarcă și pornește
+  text: Scrie ollama run și numele modelului din biblioteca lor.
+- titlu: Verifică viteza
+  text: ollama ps arată dacă rulează pe placa video sau pe procesor.
+- titlu: Pune o interfață
+  text: Open WebUI dă o pagină ca de chat, cu utilizatori și documente.
+- titlu: Pune-i surse
+  text: Răspunde mai corect când îi dai textul din care să răspundă, decât din „memorie”.
+greseli:
+- Alegi un model mai mare decât memoria și scrie un cuvânt pe secundă.
+- Ai încredere într-un răspuns pentru că sună sigur.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Calculator slab? Un model de 1-4 miliarde de parametri merge și pe procesor, pentru rezumate și căutare.

@@ -1,0 +1,30 @@
+rezumat: O pompă simplă din țeavă PVC și două supape scoate apă de la câțiva metri. Bună la grădină și butoaie.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Apa scoasă nu e potabilă până nu o tratezi.
+- Nu lucra singur lângă o fântână deschisă.
+materiale:
+- Țeavă PVC de 50 mm și una de 32 mm care intră în ea
+- Două supape de sens, garnitură de cauciuc, mâner
+- Adeziv PVC, coliere
+pasi:
+- titlu: Înțelege principiul
+  text: O supapă jos lasă apa să intre, una pe piston o lasă să treacă. Când tragi, apa urcă și nu se mai întoarce.
+- titlu: Fă corpul
+  text: Țeava groasă, cu supapa de sens la capătul de jos, sub nivelul apei.
+- titlu: Fă pistonul
+  text: Țeava subțire cu a doua supapă jos și o garnitură care se freacă de pereții celei groase.
+- titlu: Pune ieșirea și mânerul
+  text: Apa urcă prin țeava subțire și iese pe un cot, sus.
+- titlu: Amorsează
+  text: Toarnă puțină apă pe sus, ca să etanșezi garnitura.
+- titlu: Pompează
+  text: Mișcări scurte și ritmice.
+greseli:
+- Montezi supapele invers. Săgeata arată încotro merge apa.
+- Aștepți să tragă de la 10 metri. Orice pompă prin aspirație se oprește în practică la 7-8 metri.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pentru butoi, un furtun plin cu apă, cu un capăt mai jos decât nivelul din butoi, curge singur.

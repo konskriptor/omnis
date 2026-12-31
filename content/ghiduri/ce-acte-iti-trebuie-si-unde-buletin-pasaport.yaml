@@ -1,0 +1,36 @@
+rezumat: Programare pe hub.mai.gov.ro, acte în original, verificate cu o zi înainte pe site-ul oficial.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Taxele și regulile se schimbă. Verifică pe hub.mai.gov.ro înainte să pleci de acasă.
+- Programarea e gratuită. Ferește-te de site-uri care cer bani pentru ea.
+pasi:
+- titlu: Cartea electronică de identitate
+  text: Programare online pe hub.mai.gov.ro/cei. Te prezinți personal. De la 1 august 2026, modelul vechi se mai dă doar în cazuri speciale.
+- titlu: Ce iei cu tine
+  text: Cartea de identitate veche, certificatul de naștere, certificatul de căsătorie sau hotărârea de divorț, dacă e cazul, și dovada locuinței.
+- titlu: Pașaport
+  text: Programare pe același portal, la serviciul de pașapoarte. Iei cartea de identitate valabilă, pașaportul vechi și dovada plății.
+- titlu: Pentru copii
+  text: Certificatul de naștere, actele părinților și, la pașaport electronic, copilul prezent. Verifică cerința de acord a ambilor părinți.
+- titlu: Pașaport temporar
+  text: Mai rapid, dar cu valabilitate scurtă. Unele țări nu îl acceptă.
+- titlu: Ai pierdut actele
+  text: Declară pierderea la serviciul de evidență. Pentru furt, întâi la poliție. În străinătate, la consulat.
+- titlu: Fă copii
+  text: Scanează actele și ține-le criptat, plus copii pe hârtie în rucsacul de urgență.
+greseli:
+- Aștepți ultima săptămână înainte de vacanță.
+- Trimiți poza buletinului pe chat la necunoscuți.
+surse:
+- nume: Alba24, regulile pentru buletine din 1 august 2026
+  url: https://alba24.ro/reguli-noi-pentru-eliberarea-buletinelor-din-1-august-2026-cum-se-pot-emite-carti-de-identitate-clasice-1151676.html
+  limba: ro
+- nume: Adevărul, schimbarea pașaportului în 2026
+  url: https://adevarul.ro/stiri-interne/societate/schimbarea-pasaportulului-in-2026-actele-2528563.html
+  limba: ro
+- nume: HUB MAI, programări
+  url: https://hub.mai.gov.ro/cei/programari/
+  limba: ro
+planb: Persoană netransportabilă? Sună la evidența persoanelor. Există stații mobile care vin acasă.

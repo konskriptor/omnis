@@ -1,0 +1,29 @@
+rezumat: Panou, regulator, baterie, siguranțe. Un sistem de 12 V pentru lumină și telefon îl poți înțelege și alege singur.
+timp: 15 minute
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Invertorul scoate 230 V, la fel de periculos ca priza. Nu-l lega niciodată la instalația casei.
+- Bateriile scurtcircuitate iau foc. Siguranță pe plus, lângă baterie, și unelte izolate.
+- Panoul la soare are mereu tensiune. Acoperă-l când lucrezi.
+pasi:
+- titlu: Socotește consumul
+  text: 'Wați ori ore. Un bec de 10 W aprins 5 ore: 50 Wh. Telefon: 15 Wh. Router: 10 W ori 24 de ore: 240 Wh.'
+- titlu: Alege bateria
+  text: Cel puțin dublul consumului zilnic. LiFePO4 suportă multe descărcări. Cele cu plumb nu se golesc sub jumătate.
+- titlu: Alege panoul
+  text: Vara, 100 W dau cam 400 Wh pe zi. Iarna, uneori sub 100.
+- titlu: Regulatorul
+  text: MPPT, potrivit cu panoul și cu bateria. Citește tensiunea maximă admisă.
+- titlu: Ordinea de legare
+  text: Întâi bateria la regulator, apoi panoul. La demontare, invers.
+- titlu: Invertorul
+  text: Undă sinusoidală pură, puțin mai mare decât consumul. Aparatele merg direct în el.
+- titlu: Aerisire
+  text: Bateria stă uscată, la temperatura camerei, departe de dormitor.
+greseli:
+- Pui cabluri subțiri. Se încălzesc.
+- Aștepți iarna aceeași energie ca vara.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Cel mai simplu și mai sigur: o stație portabilă gata făcută, cu panou pliabil. Pentru casă, lucrează firmă atestată ANRE.'

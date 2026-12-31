@@ -1,0 +1,30 @@
+rezumat: Acasă faci realist coada și montajul. Capul se forjează la fierar sau se cumpără.
+timp: o zi
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Un cap prost fixat zboară. Verifică-l înainte de fiecare folosire.
+- Forjarea cere atelier, echipament și instruire. Nu o improviza.
+materiale:
+- Cap de topor vechi sau nou
+- Lemn de frasin sau carpen, uscat, cu fibra dreaptă
+- Cuțitoaie sau rindea, pană de lemn și una de metal
+pasi:
+- titlu: Curăță capul
+  text: Perie de sârmă și oțet pentru rugină. Aruncă-l dacă are crăpături.
+- titlu: Alege lemnul
+  text: Fibra merge de-a lungul cozii, fără noduri. Dacă fibra iese în lateral, coada se rupe.
+- titlu: Cioplește coada
+  text: Ovală, puțin mai groasă la capăt, ca să nu alunece. Pentru toporișcă 40 cm, pentru topor 70-80 cm.
+- titlu: Potrivește ochiul
+  text: Subțiază capătul până intră strâns, cu capul bătut de jos, lovind coada în celălalt capăt.
+- titlu: Pune pana
+  text: Fă o tăietură în capăt, bate pana de lemn cu adeziv, apoi pe cea de metal, oblic.
+- titlu: Finisează
+  text: 'Taie ce iese, glaspapir, ulei de in. Nu lăcui: alunecă.'
+greseli:
+- Folosești lemn ud. Se strânge și capul se mișcă.
+- Pui capul în apă ca să se umfle lemnul. Ține doar o zi.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Cozi gata făcute se găsesc la orice magazin de fierărie. Ia capul cu tine la măsurat.

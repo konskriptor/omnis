@@ -1,0 +1,28 @@
+rezumat: Suni la 112 și ceri Salvamont. Fără semnal, trimiți șase semnale pe minut, cu un minut pauză.
+timp: 5 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Rămâi pe loc după ce ai sunat, dacă locul e sigur. Dacă te muți, salvatorii te caută degeaba.
+materiale:
+- Telefon încărcat, fluier, lanternă
+- Ceva colorat și folia de supraviețuire
+pasi:
+- titlu: Sună la 112
+  text: Merge și prin rețeaua altui operator. Spune traseul, marcajul, ultimul loc cunoscut, câți sunteți, cine e rănit și cum e vremea.
+- titlu: Dă coordonatele
+  text: Citește-le din aplicația de hărți sau din „Apel 112”.
+- titlu: Fără semnal
+  text: Urcă puțin spre creastă, dacă e sigur. Altfel, fluieră sau luminează de șase ori într-un minut, apoi așteaptă un minut.
+- titlu: Răspunsul salvatorilor
+  text: Trei semnale pe minut înseamnă că te-au auzit. Continuă, ca să te găsească.
+- titlu: Pentru elicopter
+  text: Ambele brațe ridicate în V înseamnă DA, am nevoie de ajutor. Un braț sus și unul jos înseamnă NU. Strânge lucrurile ușoare din jur.
+- titlu: Cât aștepți
+  text: Izolează-te de pământ, pune toate hainele, stați lipiți și mâncați puțin.
+greseli:
+- Pleci toți după ajutor și lași rănitul singur.
+- Consumi bateria cu alte apeluri.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Dacă sunteți cel puțin trei și nu e semnal, unul rămâne cu rănitul, iar altul pleacă cu un bilet: locul, ora și starea lui.'

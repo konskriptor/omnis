@@ -1,0 +1,31 @@
+rezumat: Nu fugi, nu te apropia, nu-i da de mâncare. Vorbește calm și retrage-te încet, cu fața spre el.
+timp: 5 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Dacă ursul e în localitate sau e un pericol, sună la 112 de la distanță.
+- Un pui de urs înseamnă că mama e aproape. Pleacă imediat pe unde ai venit.
+pasi:
+- titlu: Previne întâlnirea
+  text: Mergi în grup, pe traseu marcat, ziua. Vorbește tare sau fă zgomot, mai ales lângă apă și desișuri. Ține câinele în lesă.
+- titlu: Dacă e departe și nu te-a văzut
+  text: Retrage-te în liniște și ocolește larg sau întoarce-te.
+- titlu: Dacă te-a văzut
+  text: Oprește-te. Vorbește calm, mișcă încet brațele, ca să înțeleagă că ești om. Fă pași mici înapoi. Nu-i întoarce spatele.
+- titlu: Nu fugi și nu te cățăra
+  text: Ursul e mai rapid și se cațără. Fuga îi pornește instinctul de urmărire.
+- titlu: Dacă atacă
+  text: Folosește sprayul de urs, dacă ai, la câțiva metri. Dacă te trântește, stai pe burtă, cu mâinile împletite pe ceafă și rucsacul în spate, nemișcat până pleacă.
+- titlu: Din mașină
+  text: Nu opri și nu deschide geamul. Hrănirea urșilor e interzisă și îi face periculoși.
+greseli:
+- Te apropii pentru o poză.
+- Lași mâncare în cort. O ții departe de locul unde dormi.
+surse:
+- nume: G4Media, zece sfaturi de la Salvamont Brașov
+  url: https://www.g4media.ro/salvamont-brasov-zece-sfaturi-pentru-turistii-care-se-intalnesc-cu-un-animal-salbatic.html
+  limba: ro
+- nume: Jurnalul, recomandările Salvamont România
+  url: https://jurnalul.ro/stiri/observator/salvamont-munte-ursi-1011150.html
+  limba: ro
+planb: După orice întâlnire, anunță 112 sau Salvamont, ca să fie avertizați și ceilalți.

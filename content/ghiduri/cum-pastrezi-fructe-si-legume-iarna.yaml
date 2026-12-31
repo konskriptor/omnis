@@ -1,0 +1,27 @@
+rezumat: 'Patru grupe: rece și umed, rece și uscat, la temperatura camerei și la congelator. Nu le amesteca.'
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pasi:
+- titlu: Rece și umed, 0-4 grade
+  text: Morcovi, sfeclă, țelină, pătrunjel. În lăzi cu nisip umed, fără să se atingă.
+- titlu: Rece și uscat, 0-4 grade
+  text: Ceapă și usturoi, agățate sau în plasă, cu aer.
+- titlu: Cartofi, 6-10 grade
+  text: La întuneric. În lumină înverzesc și devin toxici. La frigider se îndulcesc.
+- titlu: Mere, 0-4 grade
+  text: Separat. Gazul lor coace și strică restul. Învelite în hârtie țin până în primăvară.
+- titlu: Dovleac, 10-15 grade
+  text: Cu codiță, uscat. Ține 3-6 luni.
+- titlu: Congelare
+  text: Legumele se opăresc 2-3 minute, se răcesc în apă cu gheață, se usucă și se pun la congelator. Fructele direct, întâi pe tavă.
+- titlu: Uscare
+  text: Mere și prune felii, la 55-60 de grade, până se îndoaie fără să lase zeamă.
+- titlu: Verifică săptămânal
+  text: Unul stricat le strică pe toate.
+greseli:
+- Speli legumele înainte de depozitare.
+- Pui cartofii lângă ceapă.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Fără pivniță: o ladă izolată cu polistiren, pe balcon. Verifică să nu înghețe.'

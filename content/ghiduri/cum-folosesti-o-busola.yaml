@@ -3,54 +3,57 @@ timp: 15 minute
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
-  - Busola îți arată direcția, nu pericolele. Ocolește prăpastiile, apele și zonele cu risc de avalanșă, apoi revino pe direcție.
-  - La munte ia harta, telefonul încărcat și spune cuiva traseul. În caz de urgență sună la 112.
+- Busola îți arată direcția, nu pericolele. Ocolește prăpastiile, apele și zonele cu risc de avalanșă, apoi revino pe direcție.
+- La munte ia harta, telefonul încărcat și spune cuiva traseul. În caz de urgență sună la 112.
 materiale:
-  - Busolă cu placă transparentă și cadran rotativ
-  - Hartă topografică sau turistică a zonei
-  - Creion
+- Busolă cu placă transparentă și cadran rotativ
+- Hartă topografică sau turistică a zonei
+- Creion
 imagine:
   fisier: busola/parti.svg
   alt: Busolă cu placă transparentă, cu părțile numite
   text: Părțile busolei. Capătul roșu al acului arată nordul magnetic.
 pasi:
-  - titlu: Pune busola pe hartă
-    text: Așază marginea lungă a plăcii pe linia dintre locul unde ești (A) și locul unde vrei să ajungi (B). Săgeata de mers trebuie să arate spre B. Acum nu te uita la ac.
-    imagine: busola/pas1.svg
-    alt: Busola așezată pe hartă, cu marginea pe linia de la A la B
-  - titlu: Rotește cadranul spre nordul hărții
-    text: Ține placa pe loc și învârte doar cadranul, până când liniile din el sunt paralele cu liniile nord-sud ale hărții, iar litera N e spre partea de sus. La baza săgeții de mers citești azimutul, adică direcția în grade.
-    imagine: busola/pas2.svg
-    alt: Cadranul rotit cu litera N spre partea de sus a hărții
-  - titlu: Corectează cu declinația
-    text: În România, acul arată cu aproximativ 6-7 grade la est de nordul adevărat (calcul pentru ianuarie 2027). Scade 6 sau 7 din azimutul citit, deci 60 devine cam 54, și pune cadranul pe noua valoare. Dacă nu corectezi, te abați cu vreo 110 metri la fiecare kilometru. Dacă harta ta dă o altă corecție, folosește-o pe a ei.
-  - titlu: Întoarce-te cu tot corpul
-    text: Ia busola de pe hartă și ține-o orizontal, în fața ta, cu săgeata de mers înainte. Rotește-te tu, nu cadranul, până când capătul roșu al acului intră în săgeata de nord desenată în cadran.
-    imagine: busola/pas3.svg
-    alt: Acul roșu suprapus peste săgeata de nord din cadran
-  - titlu: Alege un reper și mergi la el
-    text: Privește în lungul săgeții de mers și alege ceva fix, cum ar fi un copac, o stâncă sau un stâlp. Mergi până acolo, apoi repetă. E mai sigur decât să mergi cu ochii la ac.
-    imagine: busola/pas4.svg
-    alt: Direcția de mers spre un copac ales ca reper
+- titlu: Pune busola pe hartă
+  text: Așază marginea lungă a plăcii pe linia dintre locul unde ești (A) și locul unde vrei să ajungi (B). Săgeata de mers trebuie să arate spre B. Acum nu te uita la ac.
+  imagine: busola/pas1.svg
+  alt: Busola așezată pe hartă, cu marginea pe linia de la A la B
+- titlu: Rotește cadranul spre nordul hărții
+  text: Ține placa pe loc și învârte doar cadranul, până când liniile din el sunt paralele cu liniile nord-sud ale hărții, iar litera N e spre partea de sus. La baza săgeții de mers citești azimutul, adică direcția în grade.
+  imagine: busola/pas2.svg
+  alt: Cadranul rotit cu litera N spre partea de sus a hărții
+- titlu: Corectează cu declinația
+  text: În România, acul arată cu aproximativ 6-7 grade la est de nordul adevărat (calcul pentru ianuarie 2027). Scade 6 sau 7 din azimutul citit, deci 60 devine cam 54, și pune cadranul pe noua valoare. Dacă nu corectezi, te abați cu vreo 110 metri la fiecare kilometru. Dacă harta ta dă o altă corecție, folosește-o pe a ei.
+- titlu: Întoarce-te cu tot corpul
+  text: Ia busola de pe hartă și ține-o orizontal, în fața ta, cu săgeata de mers înainte. Rotește-te tu, nu cadranul, până când capătul roșu al acului intră în săgeata de nord desenată în cadran.
+  imagine: busola/pas3.svg
+  alt: Acul roșu suprapus peste săgeata de nord din cadran
+- titlu: Alege un reper și mergi la el
+  text: Privește în lungul săgeții de mers și alege ceva fix, cum ar fi un copac, o stâncă sau un stâlp. Mergi până acolo, apoi repetă. E mai sigur decât să mergi cu ochii la ac.
+  imagine: busola/pas4.svg
+  alt: Direcția de mers spre un copac ales ca reper
 greseli:
-  - Ții busola lângă telefon, cuțit, chei, husă cu magnet sau mașină, iar acul deviază.
-  - Pui coada acului în săgeată în locul capătului roșu și pleci exact invers.
-  - Miști cadranul după ce ai fixat direcția.
-  - Ții busola înclinată și acul se blochează.
+- Ții busola lângă telefon, cuțit, chei, husă cu magnet sau mașină, iar acul deviază.
+- Pui coada acului în săgeată în locul capătului roșu și pleci exact invers.
+- Miști cadranul după ce ai fixat direcția.
+- Ții busola înclinată și acul se blochează.
 planb: Fără busolă, în emisfera nordică, Soarele e aproximativ spre sud la mijlocul zilei, când umbra e cea mai scurtă și arată spre nord. În România asta se întâmplă pe la 12:00-13:00 iarna și 13:00-14:00 vara, nu fix la prânz. Noaptea, Steaua Polară arată nordul.
 intrebari:
-  - i: Pot folosi busola din telefon?
-    r: Da, ca rezervă. Calibreaz-o înainte și ține minte că depinde de baterie, iar husele cu magnet o pot deregla.
-  - i: Cum mă întorc pe același drum?
-    r: Lasă cadranul neschimbat și rotește-te până când coada acului, nu capătul roșu, intră în săgeata de nord. Săgeata de mers arată acum înapoi.
-  - i: Cum verific dacă busola e bună?
-    r: Compar-o cu alta, departe de metal. Dacă arată invers sau acul se mișcă greu, nu te baza pe ea.
+- i: Pot folosi busola din telefon?
+  r: Da, ca rezervă. Calibreaz-o înainte și ține minte că depinde de baterie, iar husele cu magnet o pot deregla.
+- i: Cum mă întorc pe același drum?
+  r: Lasă cadranul neschimbat și rotește-te până când coada acului, nu capătul roșu, intră în săgeata de nord. Săgeata de mers arată acum înapoi.
+- i: Cum verific dacă busola e bună?
+  r: Compar-o cu alta, departe de metal. Dacă arată invers sau acul se mișcă greu, nu te baza pe ea.
 video:
   url: https://osmaps.com/discover/guides/beginners-guide-to-using-a-compass/
+  limba: en
   text: Demonstrație Ordnance Survey, în engleză. Filmul este în pagina lor.
 surse:
-  - nume: Ordnance Survey, A beginner's guide to using a compass
-    url: https://osmaps.com/discover/guides/beginners-guide-to-using-a-compass/
-  - nume: USGS, corecția declinației la azimutul de pe hartă
-    url: https://www.usgs.gov/science-support/osqi/yes/resources-teachers/method-1
-  - nume: Declinația, calculată cu modelul magnetic mondial WMM2025 pentru București, Cluj, Timișoara, Iași, Constanța și Brașov
+- nume: Ordnance Survey, A beginner's guide to using a compass
+  url: https://osmaps.com/discover/guides/beginners-guide-to-using-a-compass/
+  limba: en
+- nume: USGS, corecția declinației la azimutul de pe hartă
+  url: https://www.usgs.gov/science-support/osqi/yes/resources-teachers/method-1
+  limba: en
+- nume: Declinația, calculată cu modelul magnetic mondial WMM2025 pentru București, Cluj, Timișoara, Iași, Constanța și Brașov

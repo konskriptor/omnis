@@ -1,0 +1,33 @@
+rezumat: Compară DAE și suma totală de plată, nu rata sau dobânda din reclamă.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Informație generală, nu sfat financiar. Decizia depinde de situația ta.
+- Nu semna în aceeași zi. Cere oferta standard în scris și citește-o acasă.
+pasi:
+- titlu: Dobânda
+  text: 'Prețul banilor. Fixă: rămâne la fel pe perioada scrisă. Variabilă: IRCC plus marja băncii.'
+- titlu: IRCC
+  text: Indicele calculat din tranzacțiile reale dintre bănci. Se schimbă trimestrial și se aplică decalat, deci afli din timp ce urmează.
+- titlu: Marja
+  text: Partea fixă a băncii. Rămâne în contract cât durează creditul, deci pe ea o negociezi.
+- titlu: DAE
+  text: Dobânda anuală efectivă. Adună dobânda, comisioanele și costurile obligatorii. Compară DAE doar la aceeași sumă și aceeași perioadă.
+- titlu: Suma totală de plată
+  text: Cât dai înapoi în total. Uită-te mereu la ea.
+- titlu: Întreabă
+  text: Ce se întâmplă după perioada fixă? Cât costă rambursarea anticipată? Ce asigurări sunt obligatorii?
+- titlu: Fă testul
+  text: Cum arată rata dacă dobânda crește cu 2 puncte procentuale? Mai poți plăti?
+greseli:
+- Alegi perioada cea mai lungă doar pentru rata mică. Plătești mult mai multă dobândă.
+- Compari o dobândă fixă promoțională cu una variabilă, fără să vezi ce urmează.
+surse:
+- nume: Economica.net, IRCC și creditul ipotecar (articol publicitar)
+  url: https://www.economica.net/ircc-si-creditul-ipotecar-cum-iti-influenteaza-rata_995856.html
+  limba: ro
+- nume: Adevărul, Ce înseamnă IRCC
+  url: https://adevarul.ro/economie/ce-inseamna-ircc-si-ce-impact-are-asupra-2371547.html
+  limba: ro
+planb: Ai deja credit? Cere băncii refacerea ofertei și compară cu refinanțarea la altă bancă, cu toate costurile incluse.

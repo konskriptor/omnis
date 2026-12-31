@@ -1,0 +1,36 @@
+rezumat: 'Ce cer regulile pentru porcul din gospodărie: medic veterinar, asomare, test de trichinella, consum doar în familie.'
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu descriem tehnica sacrificării. O face o persoană pregătită, cu asomare, ca animalul să nu sufere.
+- Nu gusta și nu împărți carnea până nu ai rezultatul la Trichinella.
+pasi:
+- titlu: Înainte
+  text: Cheamă medicul veterinar. Verifică animalul și te îndrumă pentru asomare și probe.
+- titlu: Asomarea
+  text: Animalul trebuie să fie inconștient înainte. E regulă de bunăstare și e valabilă și în gospodărie.
+- titlu: Proba
+  text: Medicul îți spune din ce mușchi se ia și unde o duci. Analiza e obligatorie și pentru un animal care părea sănătos.
+- titlu: Cât aștepți
+  text: Ține carnea la rece, separat. Dacă rezultatul e pozitiv, nu se mănâncă nimic, iar medicul spune ce faci cu ea.
+- titlu: Nu se vinde
+  text: Carnea și preparatele din gospodărie sunt doar pentru familie. Pentru vânzarea lor se dau amenzi mari.
+- titlu: Igiena
+  text: Apă curată, cuțite spălate, carne răcită repede sub 4 grade, organe separate.
+- titlu: Resturile
+  text: Nu le arunca în pădure sau pe câmp. Întreabă primăria sau DSV.
+greseli:
+- Crezi că afumarea sau gerul rezolvă trichineloza.
+- Duci carne în alt județ fără să întrebi. Există restricții din cauza pestei porcine.
+surse:
+- nume: Newsweek România, regulile pentru porcul tăiat în curte
+  url: https://newsweek.ro/economie/lege-ue-taiat-porc-curte-mituri-reguli-capcane-ignat
+  limba: ro
+- nume: Financiarul, testul de Trichinella și amenzile
+  url: https://financiarul.ro/utile/daca-tai-porcul-acasa-mananci-carnea-in-familie-doar-dupa-un-test-negativ-daca-vinzi-carne-neverificata-risti-o-amenda-intre-10-000-si-40-000-de-lei/
+  limba: ro
+- nume: Alba24, recomandările ANSVSA
+  url: https://alba24.ro/taierea-porcului-de-craciun-carnea-din-gospodarie-nu-poate-fi-vanduta-amenzi-de-pana-la-40-000-de-lei-si-controale-ansvsa-1171164.html
+  limba: ro
+planb: 'Mai simplu: abator autorizat sau carne cu ștampilă sanitar-veterinară.'

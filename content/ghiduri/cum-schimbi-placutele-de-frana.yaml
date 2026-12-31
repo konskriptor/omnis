@@ -1,0 +1,34 @@
+rezumat: Se face pe rând, roată cu roată, ambele de pe aceeași punte. Prima dată doar lângă cineva cu experiență.
+timp: 2 ore
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- O greșeală te lasă fără frâne. Dacă ai orice îndoială, mergi la service.
+- 'Mașina stă pe capre, nu în cric. Nu sufla praful de frână: e toxic.'
+- La frână de mână electrică, pistonul se retrage doar cu testerul. Forțat, se strică.
+materiale:
+- Plăcuțe pentru modelul exact, spray de curățat frâne
+- Presă pentru piston, chei, cheie dinamometrică, capre
+pasi:
+- titlu: Verifică
+  text: Sub 3 mm de material sau scârțâit metalic înseamnă schimbat. Verifică și grosimea discului, scrisă pe el.
+- titlu: Ridică și asigură
+  text: Slăbește prezoanele, ridică, pune capra, scoate roata.
+- titlu: Desfă etrierul
+  text: De obicei un șurub jos, altul sus. Agață-l cu o sârmă. Nu-l lăsa să atârne de furtun.
+- titlu: Schimbă plăcuțele
+  text: Fă poză întâi. Curăță locașurile. Nimic gras pe plăcuțe sau pe disc.
+- titlu: Împinge pistonul
+  text: Încet, cu presa. Uită-te la vasul de lichid, să nu dea pe afară.
+- titlu: Montează
+  text: Șuruburile la cuplul din manual. Roata în stea.
+- titlu: Pompează pedala
+  text: Înainte să pornești, de multe ori, până e tare. Altfel, la prima frânare nu ai frâne.
+- titlu: Rodează
+  text: Primii 200 km frânează lin.
+greseli:
+- Uiți să pompezi pedala.
+- Schimbi doar o parte a punții.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Poți economisi cumpărând tu piesele și plătind doar manopera.

@@ -1,0 +1,34 @@
+rezumat: Ulei, apă și sodă caustică cântărite la gram. Soda dispare în reacție, dacă rețeta e corectă.
+timp: 2 ore, plus 4-6 săptămâni
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Soda caustică orbește și arde pielea. Ochelari etanși, mănuși lungi, mâneci lungi, geam deschis, fără copii și animale.
+- Torni soda în apă, niciodată apa peste sodă. Fierbe și țâșnește.
+- 'Fără vase de aluminiu: scoate hidrogen, care explodează.'
+- 'Sodă pe piele sau în ochi: clătește continuu cu apă și sună la 112. Nu pune oțet.'
+materiale:
+- 1.000 g ulei de măsline
+- 128 g hidroxid de sodiu pur, 300 g apă distilată rece
+- Cântar precis, vase de inox sau plastic gros, blender vertical, formă de silicon
+pasi:
+- titlu: Verifică rețeta
+  text: Introdu cantitățile într-un calculator de săpun online. Fiecare ulei cere altă cantitate de sodă.
+- titlu: Fă leșia
+  text: Toarnă soda încet în apa rece, amestecând, sub hotă sau afară. Se încinge la 80 de grade. Las-o să ajungă la 35-40.
+- titlu: Încălzește uleiul
+  text: Tot la 35-40 de grade.
+- titlu: Amestecă
+  text: Toarnă leșia în ulei. Blender în reprize scurte, până lasă urmă, ca o budincă.
+- titlu: Toarnă în formă
+  text: Acoperă și lasă 24-48 de ore.
+- titlu: Taie și maturează
+  text: Cu mănuși. Ține bucățile la aer 4-6 săptămâni.
+- titlu: Verifică
+  text: 'Cu hârtie de pH, pe săpun ud: 8-10 e bine. Peste 11, sau cu pete de lichid ori cristale, nu-l folosi.'
+greseli:
+- Măsori cu lingura în loc de cântar.
+- Folosești soluție de desfundat țevi cu aditivi.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Fără sodă: cumpără bază de săpun gata făcută, topește-o și adaugă ce vrei. O pot face și copiii, cu un adult.'

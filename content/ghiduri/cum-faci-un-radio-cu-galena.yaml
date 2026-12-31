@@ -1,0 +1,29 @@
+rezumat: Un radio fără baterie, care prinde posturi AM puternice folosind doar energia undei. Azi folosim o diodă în loc de cristal de galenă.
+timp: 3-4 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu întinde antena lângă linii electrice și deconecteaz-o pe furtună.
+materiale:
+- Sârmă de cupru emailată de 0,3-0,5 mm, cam 25 de metri
+- Tub de carton de 7-8 cm diametru
+- Diodă cu germaniu 1N34A sau similară
+- Cască de cristal, cu impedanță mare
+- 10-20 de metri de fir pentru antenă și un fir de împământare
+pasi:
+- titlu: Fă bobina
+  text: Înfășoară 80-100 de spire strânse, una lângă alta, pe tub. Fixează capetele.
+- titlu: Curăță o fâșie
+  text: Răzuiește emailul de-a lungul bobinei, pe o linie, ca să poți face contact mobil.
+- titlu: Leagă antena și pământul
+  text: Un capăt al bobinei merge la antenă. Celălalt la o țeavă metalică de apă sau la un țăruș în pământ. Niciodată la priză.
+- titlu: Leagă dioda și casca
+  text: De la capătul cu antena, prin diodă, la cască. Celălalt fir al căștii merge la pământ.
+- titlu: Caută postul
+  text: Leagă un fir de la pământ la un contact care alunecă pe fâșia curățată. Mișcă-l încet, seara, în liniște.
+greseli:
+- Folosești căști obișnuite de telefon. Nu se aude nimic.
+- Folosești diodă cu siliciu, prea puțin sensibilă.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu prinzi nimic? Lungește antena și îmbunătățește împământarea. Verifică și dacă în zona ta mai emite un post AM.

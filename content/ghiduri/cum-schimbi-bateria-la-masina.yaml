@@ -1,0 +1,31 @@
+rezumat: Scoți întâi minus, apoi plus. Pui întâi plus, apoi minus.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu atinge cu cheia plusul și caroseria în același timp. Fără țigară lângă baterie.
+- Bateria are 15-25 kg și acid. Ține-o drept, cu mănuși.
+materiale:
+- 'Baterie cu aceleași dimensiuni, capacitate și tip: normală, EFB sau AGM'
+- Chei de 10 și 13, perie pentru borne
+pasi:
+- titlu: Notează
+  text: Codul radioului și ora. Unele mașini le uită.
+- titlu: Oprește tot
+  text: Contact luat, cheia departe, uși închise. Așteaptă 10 minute.
+- titlu: Scoate minusul
+  text: Primul, și dă-l la o parte. Apoi plusul.
+- titlu: Scoate prinderea
+  text: Șurubul de la bază. Ridică bateria drept.
+- titlu: Curăță
+  text: Bornele și suportul.
+- titlu: Montează
+  text: Prinde bateria, pune plusul, apoi minusul. Strânge, fără să rupi.
+- titlu: Verifică
+  text: Pornește, uită-te la martori, setează ora și geamurile.
+greseli:
+- Pui baterie obișnuită la o mașină cu Start-Stop.
+- Inversezi bornele. Arzi electronica.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Mașină nouă, cu management de baterie? Bateria trebuie înregistrată cu testerul. Multe magazine montează gratuit.

@@ -1,0 +1,31 @@
+rezumat: Adăpost sigur noaptea, apă curată, hrană completă și loc de scurmat.
+timp: o zi de pregătire, apoi zilnic
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- 'Spală-te pe mâini după ele. Copiii mici nu le pupă: transmit salmonela.'
+- Verifică regulile primăriei și ale DSV. În focarele de gripă aviară păsările se țin închise.
+materiale:
+- 'Coteț: cam 4 găini pe metru pătrat, plus curte de minimum 4 metri pătrați fiecare'
+- Cuibare, stinghii, adăpătoare, hrănitoare
+pasi:
+- titlu: Fă cotețul
+  text: Uscat, aerisit sus, fără curent. Plasă cu ochiuri mici, îngropată 30 cm, contra vulpii și dihorului.
+- titlu: Înăuntru
+  text: Stinghii groase de 20 cm de găină și un cuibar la 4-5 găini. Paie sau rumeguș.
+- titlu: Alege păsările
+  text: 4-6 puicuțe vaccinate, de 16-20 de săptămâni. Pentru ouă nu ai nevoie de cocoș.
+- titlu: Hrana
+  text: Circa 120 g de nutreț de ouătoare pe zi, verdeață și scoică pisată pentru coajă. Apă mereu.
+- titlu: Zilnic
+  text: Apă, mâncare, ouă strânse, ușa închisă seara.
+- titlu: Săptămânal
+  text: Curăță așternutul și verifică dacă au păduchi sau acarieni roșii sub stinghii, noaptea.
+- titlu: Iarna
+  text: Apă care nu îngheață și lumină până la 14 ore pe zi, dacă vrei ouă.
+greseli:
+- Le dai doar porumb. Slăbesc și ouă puțin.
+- Folosești încălzitor cu bec lângă paie. Ia foc.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu mai ouă? Verifică vârsta, năpârlitul, lumina, apa și acarienii, în ordinea asta.

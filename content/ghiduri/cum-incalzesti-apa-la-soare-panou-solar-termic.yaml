@@ -1,0 +1,36 @@
+rezumat: Un rezervor negru sau un furtun negru la soare dă apă caldă vara. Varianta de casă o montează un instalator.
+timp: 2-3 ore pentru varianta simplă
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Apa poate depăși 60 de grade și opărește. Amestecă și verifică înainte de duș.
+- Apa călduță stătută face bacterii. Golește rezervorul zilnic la dușul de vară.
+- Nu închide un circuit cu apă la soare fără supapă de siguranță. Explodează.
+materiale:
+- Furtun negru de 25-50 m sau butoi negru de 100 de litri
+- Suport solid, robinet, sită de duș
+pasi:
+- titlu: Alege locul
+  text: 'Soare între 10 și 16, spre sud. Butoiul plin are peste 100 kg: suportul trebuie să ducă dublu.'
+- titlu: Varianta furtun
+  text: Încolăcește-l pe un panou negru, orizontal. Un furtun de jumătate de țol ține cam 0,13 litri pe metru, deci 50 de metri abia ajung pentru spălat pe mâini. Pentru duș alege butoiul.
+- titlu: Varianta butoi
+  text: Vopsit negru mat, sus, cu robinet jos și capac cu o gaură de aer.
+- titlu: Ține căldura
+  text: O cutie cu geam deasupra și izolație dedesubt ridică temperatura cu mai multe grade.
+- titlu: Folosește
+  text: Dimineața umpli, după-amiaza ai apă caldă. Verifică temperatura cu cotul.
+- titlu: Iarna
+  text: Golește tot. Apa înghețată sparge țevile.
+- titlu: Pentru casă
+  text: Panouri cu tuburi vidate, boiler, vas de expansiune, supapă și antigel. Le montează un instalator.
+greseli:
+- Pui rezervorul pe un acoperiș care nu a fost verificat.
+- Bei apa din furtun.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Un sac negru de duș pentru camping, de 20 de litri, face același lucru pentru câțiva zeci de lei.
+maimult:
+- nume: Low-tech Lab, tutoriale pas cu pas
+  url: https://wiki.lowtechlab.org/
+  limba: fr

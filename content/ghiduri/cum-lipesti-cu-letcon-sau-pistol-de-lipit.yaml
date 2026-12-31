@@ -1,0 +1,31 @@
+rezumat: Încălzești piesa, nu aliajul. Aliajul se topește pe piesa caldă și curge singur.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Vârful are peste 300 de grade. Ține-l în suport și scoate-l din priză când pleci.
+- Aerisește. Spală-te pe mâini, mai ales dacă aliajul conține plumb.
+- Nu lipi la aparate aflate în priză.
+materiale:
+- Letcon de 30-60 W sau pistol de lipit, suport, burete umed
+- Aliaj de lipit de 0,7-1 mm, cu flux
+- Clește mic, tresă pentru dezlipit
+pasi:
+- titlu: Curăță și cositorește vârful
+  text: Când e cald, șterge-l pe burete și topește puțin aliaj pe el. Trebuie să lucească.
+- titlu: Pregătește firele
+  text: Dezizolează un centimetru, răsucește-le și acoperă-le cu puțin aliaj.
+- titlu: Fixează piesele
+  text: Trebuie să stea nemișcate până se răcește lipitura.
+- titlu: Încălzește ambele piese
+  text: Ține vârful pe locul de îmbinare 2-3 secunde.
+- titlu: Adaugă aliaj pe piesă
+  text: Pe partea opusă vârfului. Când curge, oprește-te. Ia întâi aliajul, apoi vârful.
+- titlu: Verifică
+  text: O lipitură bună e lucioasă, ca un con mic. Una mată sau ca o bilă se reface.
+greseli:
+- Topești aliajul pe vârf și îl pui pe piesa rece.
+- Ții prea mult și desprinzi pista de pe placă.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pistolul de lipit e bun la fire groase. Pentru plăci electronice folosește letcon cu vârf subțire și temperatură reglabilă.

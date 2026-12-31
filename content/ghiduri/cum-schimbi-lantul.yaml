@@ -1,0 +1,26 @@
+rezumat: Măsori uzura, scoți lanțul vechi, îl scurtezi pe cel nou la fel și îl închizi cu zaua rapidă.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Lanț pentru numărul tău de viteze, zală rapidă
+- Presă de lanț, riglă sau calibru
+pasi:
+- titlu: Măsoară uzura
+  text: 12 zale întregi trebuie să aibă 304,8 mm. La 306-307 mm, schimbă-l.
+- titlu: Desfă-l
+  text: Cu presa sau desfăcând zaua rapidă. Fă o poză traseului prin schimbător.
+- titlu: Taie-l pe cel nou
+  text: 'Pune-le alături și numără zalele, nu compara lungimea: cel vechi e întins.'
+- titlu: Trece-l prin schimbător
+  text: Ca în poză. Vezi dacă are sens de montaj.
+- titlu: Închide zaua rapidă
+  text: Pune cele două jumătăți, întinde, apoi apasă tare pedala cu frâna trasă, până face clic.
+- titlu: Probează
+  text: Treci prin toate vitezele. Unge și șterge surplusul.
+greseli:
+- Schimbi lanțul prea târziu și sare pe pinioanele uzate. Atunci schimbi și caseta.
+- Refolosești un bolț vechi la lanțuri moderne.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Lanț rupt pe drum? Scoate zaua stricată cu presa și închide-l mai scurt. Evită combinația foaie mare cu pinion mare.

@@ -1,0 +1,28 @@
+rezumat: O legi la rețea, lași sistemul s-o găsească și iei driverul doar de pe site-ul producătorului.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Imprimantă, hârtie, cartuș sau toner
+- Numele și parola rețelei Wi-Fi
+pasi:
+- titlu: Pregătește-o
+  text: Scoate toate benzile de protecție, pune cartușul și hârtia, pornește-o.
+- titlu: Leag-o la rețea
+  text: Din ecranul ei, la Wi-Fi, sau cu butonul WPS. Cablul de rețea e cel mai stabil.
+- titlu: Adaug-o în Windows
+  text: Setări, Bluetooth și dispozitive, Imprimante, Adaugă dispozitiv.
+- titlu: Nu apare
+  text: Verifică să fie în aceeași rețea, nu în cea de oaspeți. Adaug-o manual după adresa IP.
+- titlu: Driverul
+  text: De pe site-ul producătorului, după modelul exact.
+- titlu: Dă-i adresă fixă
+  text: Rezervă-i IP-ul în router. Altfel „dispare” după o vreme.
+- titlu: Probează
+  text: Pagină de test, apoi scanarea.
+greseli:
+- Descarci drivere de pe site-uri necunoscute.
+- O lași luni întregi fără să printezi și se usucă duzele.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Documentul stă blocat în coadă? Oprește serviciul „Print Spooler”, golește coada și pornește-l din nou.

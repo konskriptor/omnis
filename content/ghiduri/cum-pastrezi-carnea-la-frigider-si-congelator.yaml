@@ -1,0 +1,33 @@
+rezumat: 'Tocată și pui: 1-2 zile la frigider. Bucăți de porc sau vită: 3-5 zile. Mai mult înseamnă congelator.'
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Carnea nu stă la temperatura camerei mai mult de 2 ore, o oră pe caniculă.
+- Mirosul nu arată bacteriile periculoase. Dacă ai dubii, o arunci.
+pasi:
+- titlu: Pune-o jos
+  text: Raftul de jos, în vas închis, ca zeama să nu curgă pe alte alimente. Frigiderul la 4 grade sau mai puțin.
+- titlu: Știe termenele
+  text: 'Tocată, pui, pește, ficat: 1-2 zile. Friptură, cotlete, bucăți: 3-5 zile. Mâncare gătită: 3-4 zile.'
+- titlu: Congelează corect
+  text: Porții mici, plate, fără aer, cu dată. La -18 grade sau mai rece.
+- titlu: Cât ține congelată
+  text: 'Pentru gust: tocată 3-4 luni, bucăți 4-12 luni.'
+- titlu: Decongelează la frigider
+  text: Peste noapte. Sau în apă rece, în pungă, schimbată la 30 de minute. Nu pe blat.
+- titlu: Gătește complet
+  text: Tocată 71 de grade în mijloc, pui 74. Un termometru costă puțin.
+- titlu: Pană de curent
+  text: Frigiderul închis ține 4 ore. Congelatorul plin 48 de ore, pe jumătate 24.
+greseli:
+- Speli puiul la chiuvetă. Împroști bacterii.
+- Pui carnea gătită pe tocătorul de la carnea crudă.
+surse:
+- nume: USDA FSIS, Keep Food Safe! Food Safety Basics
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe
+  limba: en
+- nume: FoodSafety.gov, Three ways to keep food safe when you lose power
+  url: https://www.foodsafety.gov/blog/three-ways-keep-food-safe-when-you-lose-power
+  limba: en
+planb: Carnea s-a dezghețat, dar mai are cristale de gheață? O poți recongela, cu pierdere de gust.

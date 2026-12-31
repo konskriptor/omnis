@@ -1,0 +1,30 @@
+rezumat: Litere din semnale scurte și lungi, trimise cu fluierul, lanterna sau bătăi. SOS e trei scurte, trei lungi, trei scurte.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu trimite SOS în joacă. Poate porni o căutare reală.
+materiale:
+- Lanternă sau fluier
+- Tabelul de mai jos, printat
+pasi:
+- titlu: Învață ritmul
+  text: Linia ține cât trei puncte. Între semnele unei litere faci pauză cât un punct, între litere cât trei, între cuvinte cât șapte.
+- titlu: Începe cu puține litere
+  text: E, T, A, N, S, O. Cu ele poți scrie deja SOS și cuvinte scurte.
+- titlu: Învață după sunet
+  text: 'Spune „di” și „da”: A e „di-da”, N e „da-di”. Nu număra punctele.'
+- titlu: Trimite cu lumina
+  text: Acoperă și descoperă lanterna cu mâna. E mai rapid decât butonul.
+- titlu: Trimite SOS
+  text: Trei scurte, trei lungi, trei scurte, fără pauză între litere. Așteaptă un minut și repetă.
+greseli:
+- Faci liniile și punctele aproape la fel de lungi.
+- Nu lași pauză între litere.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+imagine:
+  fisier: comunicatii/morse.svg
+  alt: Alfabetul Morse, litere și cifre cu puncte și linii
+  text: Punctul e semnalul scurt, linia e semnalul lung.
+planb: Nu ții minte codul? La munte, șase semnale pe minut, cu un minut pauză, cer ajutor oriunde.

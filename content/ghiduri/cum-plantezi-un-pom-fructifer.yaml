@@ -1,0 +1,41 @@
+rezumat: Groapă largă, nu adâncă, și locul altoirii deasupra pământului. Pomii cu rădăcina liberă se plantează toamna târziu sau spre primăvară.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Verifică să nu treacă țevi sau cabluri pe unde sapi.
+materiale:
+- Pom sănătos, potrivit zonei tale
+- Cazma, găleată cu apă, stropitoare
+- Țăruș și legătură lată, elastică
+- Paie sau scoarță pentru acoperit
+pasi:
+- titlu: Alege locul
+  text: Soare cel puțin șase ore, pământ care nu băltește. Lasă 3-4 metri până la alți pomi și clădiri, mai mult la soiurile mari.
+- titlu: Udă rădăcina
+  text: Ține rădăcina în apă o oră. Taie doar capetele rupte.
+- titlu: Sapă larg
+  text: Groapa e la fel de adâncă precum rădăcina, dar de trei ori mai lată. Afânează marginile cu furca.
+- titlu: Bate țărușul
+  text: Bate-l înainte să pui pomul, ca să nu rupi rădăcini, pe partea din care bate vântul.
+- titlu: Așază pomul
+  text: Urma de pământ de pe tulpină vine la nivelul solului. Umflătura de la altoire rămâne deasupra, la cel puțin 5-10 cm.
+- titlu: Acoperă și udă
+  text: Pune pământul înapoi, scutură ușor pomul ca să intre între rădăcini și calcă ușor. Udă cu 1-2 găleți, chiar dacă plouă.
+- titlu: Leagă și acoperă solul
+  text: Leagă pomul larg de țăruș. Pune un strat de 5-8 cm de paie sau scoarță, fără să atingă tulpina.
+greseli:
+- Îngropi locul altoirii.
+- Pui gunoi proaspăt lângă rădăcini. Le arde.
+- Uzi doar în ziua plantării. În primii doi ani, udă bine pe secetă.
+intrebari:
+- i: Când scot țărușul?
+  r: După doi-trei ani. Până atunci, slăbește legătura în fiecare an.
+surse:
+- nume: RHS, How to plant a tree
+  url: https://www.rhs.org.uk/advice/how-to-plant-a-tree
+  limba: en
+- nume: Gardeners' World, How to plant a bare-root fruit tree
+  url: https://gardenersworld.com/how-to/grow-plants/how-to-plant-a-bare-root-fruit-tree
+  limba: en
+planb: A venit gerul și nu poți planta? Îngroapă rădăcinile provizoriu, culcat, într-un șanț acoperit cu pământ reavăn, până se dezgheață.

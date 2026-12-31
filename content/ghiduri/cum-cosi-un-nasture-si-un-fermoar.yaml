@@ -1,0 +1,26 @@
+rezumat: Nasturele are nevoie de un picioruș din ață. Fermoarul se coase cu piciorușul special, după ce îl prinzi cu ace.
+timp: 10 minute nasturele, 45 fermoarul
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+materiale:
+- Ac, ață potrivită, nasture
+- Fermoar de lungimea celui vechi, desfăcător de cusături
+pasi:
+- titlu: Nasture, începe
+  text: Ață dublă, nod, două împunsături pe loc. Pune un chibrit între nasture și material.
+- titlu: Nasture, coase
+  text: De 4-6 ori prin găuri. Scoate chibritul, înfășoară ața de 4-5 ori dedesubt și fă nod.
+- titlu: Fermoar, desfă
+  text: Scoate-l pe cel vechi cu desfăcătorul și fă o poză la cum era prins.
+- titlu: Fermoar, prinde
+  text: Cu ace, apoi cu o însăilare de mână. Dinții drepți și marginile la aceeași înălțime.
+- titlu: Fermoar, coase
+  text: Piciorușul de fermoar, de jos în sus pe ambele părți. La cursor, oprește cu acul în material, ridică piciorușul și mută cursorul.
+- titlu: Verifică
+  text: Deschide și închide înainte să scoți însăilarea.
+greseli:
+- Coși nasturele lipit și nu mai intră în butonieră.
+- Fermoarul face valuri. L-ai întins când l-ai prins.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Fermoarul se desface după cursor? Strânge ușor cu cleștele ambele laturi ale cursorului. Se blochează? Freacă-l cu ceară de lumânare.

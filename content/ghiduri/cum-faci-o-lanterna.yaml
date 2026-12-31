@@ -1,0 +1,30 @@
+rezumat: 'Trei piese: baterie, LED și întrerupător. O fac și copiii, cu un adult alături.'
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu folosi baterii litiu scoase din aparate. Scurtcircuitate, iau foc.
+- Bateriile rotunde mici se țin departe de copii. Înghițite, pot ucide.
+materiale:
+- Suport cu două baterii AA, 3 V
+- LED alb de 5 mm și rezistență de 22-47 ohmi
+- Comutator mic, fire, tub de carton, folie de aluminiu
+pasi:
+- titlu: Recunoaște LED-ul
+  text: Piciorul lung e plus.
+- titlu: Leagă
+  text: Plusul bateriei la comutator, comutatorul la rezistență, rezistența la piciorul lung. Piciorul scurt la minus.
+- titlu: Probează
+  text: Dacă nu luminează, întoarce LED-ul.
+- titlu: Fă reflectorul
+  text: Un con de carton căptușit cu folie, cu LED-ul în vârf.
+- titlu: Izolează
+  text: Bandă pe fiecare legătură. Folia nu trebuie să atingă firele.
+- titlu: Asamblează
+  text: Totul în tub, comutatorul în lateral.
+greseli:
+- Pui LED-ul invers.
+- Sari peste rezistență la baterii mai puternice și îl arzi.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Varianta de un minut: LED-ul prins direct pe o baterie rotundă de 3 V, cu bandă. Doar sub supravegherea unui adult.'

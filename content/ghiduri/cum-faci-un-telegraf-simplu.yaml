@@ -1,0 +1,30 @@
+rezumat: O baterie, un întrerupător făcut din tablă și un becuț sau buzzer. Apeși și trimiți Morse prin fir.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Folosește doar baterii. Nu lega nimic la priză.
+materiale:
+- Baterie de 4,5 V sau trei baterii AA cu suport
+- Buzzer sau becuț potrivit cu bateria
+- Fâșie de tablă subțire, două pioneze, o placă de lemn
+- Fir izolat subțire, până la 20 de metri
+pasi:
+- titlu: Fă tasta
+  text: Prinde un capăt al fâșiei cu o pioneză. Celălalt capăt stă ridicat peste a doua pioneză, fără s-o atingă.
+- titlu: Leagă bateria
+  text: Un fir merge de la plus la prima pioneză.
+- titlu: Leagă buzzerul
+  text: A doua pioneză merge la plusul buzzerului, iar minusul lui se întoarce la minusul bateriei.
+- titlu: Probează
+  text: Apasă tabla. Circuitul se închide și buzzerul sună cât ții apăsat.
+- titlu: Pune-l în două camere
+  text: Lungește cele două fire spre buzzer. Tasta rămâne la tine.
+- titlu: Fă-l în ambele sensuri
+  text: Construiește al doilea set identic, pentru răspuns.
+greseli:
+- Pui buzzerul invers. Are plus și minus.
+- Lași tasta apăsată și golești bateria.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu sună? Verifică pe rând bateria, contactele curățate de izolație și pionezele vopsite, care nu conduc.

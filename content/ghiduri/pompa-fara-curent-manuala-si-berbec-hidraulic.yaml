@@ -1,0 +1,32 @@
+rezumat: Pompa manuală scoate apa cu brațul. Berbecul hidraulic urcă o parte din apă folosind căderea unui pârâu.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Apa de pârâu nu e potabilă fără tratare.
+- Pentru lucrări pe un curs de apă ai nevoie de acordul Apelor Române.
+pasi:
+- titlu: Pompa manuală de suprafață
+  text: Aspiră până la 7-8 metri. Se pune pe puț forat sau fântână acoperită. Garnitura de piele se schimbă la câțiva ani.
+- titlu: Pompa de adâncime
+  text: Pistonul stă jos, în apă, și împinge. Merge și la 30 de metri, dar cere tije și efort.
+- titlu: Cum lucrează berbecul
+  text: Apa coboară printr-o țeavă și închide brusc o supapă. Șocul împinge puțină apă în sus, prin altă supapă. Apoi se repetă, de zeci de ori pe minut.
+- titlu: Ce îți trebuie
+  text: O cădere de cel puțin 1 metru, debit constant și o țeavă rigidă de alimentare.
+- titlu: Cât urcă
+  text: Cam o zecime din apă ajunge sus. La o cădere de 2 metri, o poate ridica la 15-20 de metri.
+- titlu: Piesele
+  text: Supapă de șoc, supapă de sens și o cameră cu aer, care liniștește curgerea.
+- titlu: Întreținere
+  text: Curăță sita de frunze și lasă din când în când aer în cameră. Iarna se golește.
+greseli:
+- Folosești furtun moale la alimentare. Înghite șocul și nu pompează.
+- Lași camera fără aer și bate până se rupe.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu ai cădere de apă? O pompă solară mică face același lucru, cu un panou.
+maimult:
+- nume: Low-tech Lab, tutoriale pas cu pas
+  url: https://wiki.lowtechlab.org/
+  limba: fr

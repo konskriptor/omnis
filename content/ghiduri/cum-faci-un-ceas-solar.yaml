@@ -1,0 +1,28 @@
+rezumat: Un băț înclinat spre Steaua Polară și linii pentru ore. Umbra lui arată ora solară.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu te uita direct la Soare.
+materiale:
+- O placă plată și un băț subțire și drept
+- Raportor, busolă, creion rezistent la apă
+pasi:
+- titlu: Află latitudinea
+  text: În România e între 44 și 48 de grade. București are 44, Cluj și Iași 47.
+- titlu: Fixează bățul
+  text: Prinde-l înclinat față de placă la un unghi egal cu latitudinea. Vârful lui va arăta spre nord.
+- titlu: Așază placa orizontal
+  text: Bățul se orientează spre nordul adevărat. Pornește de la busolă și corectează cu declinația, câteva grade.
+- titlu: Trage linia de amiază
+  text: E linia dreaptă de la baza bățului spre nord.
+- titlu: Marchează orele
+  text: Într-o zi senină, la fiecare oră fixă, trage o linie peste umbră. E cel mai simplu și mai exact.
+- titlu: Verifică
+  text: 'Ora solară diferă de ceas: vara cu ora de vară și încă până la o jumătate de oră, după loc și dată.'
+greseli:
+- Pui bățul vertical. Atunci orele se schimbă de la o lună la alta.
+- Muți placa după ce ai marcat orele.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Pentru o joacă de o zi, înfige un băț drept în pământ și pune câte o piatră la vârful umbrei, la fiecare oră.

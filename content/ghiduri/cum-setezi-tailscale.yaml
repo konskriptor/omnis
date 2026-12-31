@@ -1,0 +1,28 @@
+rezumat: Instalezi, te conectezi cu același cont pe fiecare aparat și se văd între ele ca în aceeași rețea.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Oricine îți ia contul ajunge în rețeaua ta. Pornește autentificarea în doi pași.
+materiale:
+- Cont Google, Microsoft sau GitHub
+- Două aparate, de exemplu PC și telefon
+pasi:
+- titlu: Instalează pe primul aparat
+  text: De pe tailscale.com. Pe Linux, comanda oficială de instalare e pe pagina de descărcare, apoi sudo tailscale up.
+- titlu: Instalează pe al doilea
+  text: Același cont. Ambele apar în consola de administrare.
+- titlu: Conectează-te
+  text: Folosește adresa 100.x.x.x sau numele aparatului.
+- titlu: Pentru servere
+  text: Dezactivează expirarea cheii, altfel pierzi accesul după câteva luni.
+- titlu: Toată rețeaua de acasă
+  text: 'Pornește pe un Linux de acasă subnet router: anunță rețeaua, de exemplu 192.168.0.0/24, și aprob-o în consolă.'
+- titlu: Limitează
+  text: În regulile de acces spune cine ajunge unde, dacă ai mai mulți utilizatori.
+greseli:
+- Uiți să activezi IP forwarding pe serverul care face subnet router.
+- Două rețele cu aceleași adrese, de exemplu 192.168.1.x, se încurcă.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Merge lent? Verifică cu tailscale status dacă scrie „relay”. Atunci legătura nu e directă, de obicei din cauza firewallului.

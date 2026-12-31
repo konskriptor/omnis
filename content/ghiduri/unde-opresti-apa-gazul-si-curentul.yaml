@@ -1,0 +1,34 @@
+rezumat: Trei robinete și întrerupătoare pe care trebuie să le știe toți din casă, înainte să fie nevoie de ele.
+timp: 20 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- 'Miros de gaz: nu aprinde lumina, nu folosi prize sau foc. Deschide geamurile, oprește gazul, ieși și sună de afară la 112 și la distribuitor.'
+- Nu redeschide singur gazul după ce a fost oprit de distribuitor.
+materiale:
+- Etichete și marker rezistent la apă
+- Lanternă
+pasi:
+- titlu: Găsește apa
+  text: 'Caută robinetul general lângă contor: baie, bucătărie, hol sau cămin. Închide-l, verifică la chiuvetă că nu mai curge, apoi deschide-l la loc.'
+- titlu: Găsește curentul
+  text: Deschide tabloul și identifică siguranța generală. Oprește pe rând câte o siguranță și notează ce se stinge.
+- titlu: Găsește gazul
+  text: Robinetul e de regulă galben, lângă contor sau la intrarea în casă. Când mânerul e de-a curmezișul țevii, e închis. Nu-l manevra de probă.
+- titlu: Etichetează tot
+  text: Scrie „APĂ”, „GAZ” și „CURENT” și lipește etichetele lângă fiecare.
+- titlu: Fă o fișă pentru frigider
+  text: Scrie unde sunt robinetele, 112, numărul de urgență al distribuitorului de gaz de pe factură, administratorul și un vecin.
+- titlu: Arată-le tuturor
+  text: Fă turul cu toată familia. Un copil mai mare poate învăța să oprească apa.
+greseli:
+- Acoperi tabloul sau robinetul cu mobilă.
+- Suni din casă când miroase a gaz. Sună de afară.
+surse:
+- nume: Distrigaz Sud Rețele și DSU, campania de siguranță din martie 2026
+  url: https://www.distrigazsud-retele.ro/wp-content/uploads/2026/03/19032026-Comunicat-de-presa-Uneori-mai-tarziu-poate-fi-prea-tarziu-campanie-siguranta.docx
+  limba: ro
+- nume: Alba24, numere de urgență la distribuitorul de gaz (articol mai vechi)
+  url: https://alba24.ro/numere-unice-de-urgenta-la-e-on-distributie-romania-cum-procedati-daca-simtiti-miros-de-gaz-in-locuinta-451454.html
+  limba: ro
+planb: Clienții Distrigaz Sud Rețele pot suna nonstop, gratuit, la 0800 877 778. Pentru alt distribuitor, numărul de urgență e pe factură. Dacă nu-l găsești, sună la 112.

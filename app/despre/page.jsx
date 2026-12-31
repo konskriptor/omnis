@@ -10,7 +10,7 @@ export default async function Despre() {
       <h2>De ce există</h2>
       <p>Pentru că internetul ar trebui să fie o bibliotecă și un atelier, nu un panou publicitar. Informațiile există deja, dar sunt împrăștiate, pline de reclame și adesea în altă limbă.</p>
       <h2>Unde suntem acum</h2>
-      <p>Lista are {ghiduri.length} de subiecte în {categorii.length} de domenii. {gata === 1 ? 'Un ghid este gata' : gata + ' ghiduri sunt gata'}, iar celelalte sunt marcate „În pregătire”. Le publicăm pe rând, după ce le scriem și le verificăm.</p>
+      <p>Lista are {ghiduri.length} de subiecte în {categorii.length} de domenii. {gata === 1 ? 'Un ghid este gata' : gata + ' ghiduri sunt gata'}, iar celelalte apar la „Urmează”. Ghidurile sunt scrise cu ajutorul AI și nu au fost încercate toate în practică, de aceea fiecare își arată starea și sursele.</p>
       <h2>Cum lucrăm</h2>
       <ul>
         <li>Pericolele sunt scrise primele, înainte de pași.</li>

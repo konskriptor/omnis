@@ -1,0 +1,28 @@
+rezumat: Oprești lumina, aștepți să se răcească, potrivești soclul și puterea.
+timp: 5 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Oprește siguranța, nu doar întrerupătorul, dacă dulia e veche, crăpată sau becul s-a spart în ea.
+- Scară stabilă, nu scaun rotativ. Becurile vechi rămân fierbinți câteva minute.
+materiale:
+- 'Bec cu același soclu: E27 gros, E14 subțire, GU10 cu doi pini'
+pasi:
+- titlu: Oprește și așteaptă
+  text: Întrerupător oprit, cinci minute de răcire.
+- titlu: Desfă becul vechi
+  text: Spre stânga. La GU10 apasă ușor și rotește un sfert.
+- titlu: Alege becul nou
+  text: 'Uită-te la lumeni, nu la wați. Vechiul bec de 60 W înseamnă cam 800 de lumeni. Lumină caldă: 2700 K.'
+- titlu: Respectă limita lămpii
+  text: Pe dulie scrie puterea maximă. LED-urile consumă mult mai puțin.
+- titlu: Înșurubează
+  text: Spre dreapta, până se oprește, fără forță. Aprinde.
+- titlu: Aruncă-l corect
+  text: LED-urile și becurile economice merg la colectare specială.
+greseli:
+- Pui bec obișnuit la un întrerupător cu variator. Trebuie să scrie „dimabil”.
+- Pui bec de interior în baie sau afară.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Becul s-a spart în dulie? Siguranța oprită, mănuși, și rotește soclul cu un clește cu vârf lung.

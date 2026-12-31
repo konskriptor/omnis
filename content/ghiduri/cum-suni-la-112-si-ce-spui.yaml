@@ -1,0 +1,38 @@
+rezumat: Spui unde ești, ce s-a întâmplat și câte persoane au nevoie de ajutor. Apoi răspunzi la întrebări și nu închizi primul.
+timp: 5 minute de citit acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Dacă e o urgență acum, nu citi mai departe. Sună la 112.
+- 'Ieși întâi din pericol, apoi sună: foc, fum, gaz, trafic.'
+pasi:
+- titlu: Spune unde ești
+  text: 'Localitate, stradă, număr, scară, etaj. Pe drum: numărul drumului, kilometrul și direcția. La munte: traseul, marcajul și ultimul loc cunoscut.'
+- titlu: Spune ce s-a întâmplat
+  text: 'O frază: „Un bărbat a căzut și nu răspunde”, „Arde o bucătărie”.'
+- titlu: Spune câte persoane
+  text: Câți răniți sunt, cam ce vârstă au, dacă sunt conștienți și dacă respiră.
+- titlu: Răspunde la întrebări
+  text: Operatorul te poate lega cu ambulanța, pompierii sau poliția. Răspunde scurt și la obiect.
+- titlu: Nu închide primul
+  text: Rămâi pe linie până ți se spune că poți închide. Dacă primești indicații de prim ajutor, pune telefonul pe difuzor.
+- titlu: Ține telefonul liber
+  text: Te pot suna înapoi. Trimite pe cineva în stradă să arată drumul și aprinde lumina.
+greseli:
+- Închizi imediat după ce ai spus adresa.
+- Presupui că a sunat altcineva.
+- Suni la 112 pentru informații. Blochezi linia pentru cineva în pericol.
+intrebari:
+- i: Cum îi învăț pe copii?
+  r: 'Exersați fără să sunați: adresa de acasă, numele întreg și ce spun la telefon.'
+surse:
+- nume: STS, Despre 112
+  url: https://www.sts.ro/ro/despre-112
+  limba: ro
+- nume: Vodafone România, broșură despre 112
+  url: https://www.vodafone.ro/consumption/groups/public/documents/digital_asset/vod040034.pdf
+  limba: ro
+- nume: Alba24, localizarea apelurilor la 112
+  url: https://alba24.ro/apelurile-la-112-pot-fi-localizate-cu-acuratete-de-pana-la-cativa-metri-cum-functioneaza-aml-pe-smartphone-android-si-ios-762755.html
+  limba: ro
+planb: Nu știi unde ești? Spune ce vezi în jur. Aplicația „Apel 112” trimite coordonatele, iar multe telefoane își trimit singure poziția. Persoanele cu dizabilități de auz sau vorbire, înscrise la STS, pot folosi SMS la 113.

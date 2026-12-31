@@ -1,0 +1,32 @@
+rezumat: Vârful potrivit și apăsarea dreaptă contează mai mult decât forța.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu ține piesa în palmă când înșurubezi. Dacă alunecă, șurubelnița intră în mână.
+- Pentru orice lucrare electrică, oprești întâi curentul. Mânerul izolat nu înlocuiește siguranța oprită.
+materiale:
+- Șurubelnițe drepte și în cruce, de mai multe mărimi
+pasi:
+- titlu: Potrivește vârful
+  text: Trebuie să umple capul șurubului și să nu joace. Încearcă două-trei mărimi până o găsești pe cea bună.
+- titlu: Fixează piesa
+  text: Pune-o pe masă sau prinde-o cu o menghină.
+- titlu: Ține șurubelnița dreaptă
+  text: Trebuie să fie în prelungirea șurubului. O mână apasă și rotește, cealaltă ghidează tija.
+- titlu: Rotește în sensul bun
+  text: Spre dreapta strângi, spre stânga desfaci. Regula e valabilă la aproape toate șuruburile.
+- titlu: Oprește-te la timp
+  text: Când capul s-a așezat, mai dă cel mult un sfert de tură. Mai mult rupe lemnul sau filetul.
+greseli:
+- Folosești un vârf prea mic și tocești capul.
+- Folosești șurubelnița ca daltă sau levier.
+- Înșurubezi direct în lemn tare, fără gaură de ghidaj.
+surse:
+- nume: Bob Vila, Types of Screwdrivers
+  url: https://www.bobvila.com/articles/types-of-screwdrivers/
+  limba: en
+- nume: Raspberry Pi Magazine, diferența dintre Phillips și Pozidriv
+  url: https://magazine.raspberrypi.com/articles/wera-tool-check-plus-review
+  limba: en
+planb: Dacă șurubul nu vine, apasă tare și strânge-l un pic înainte să-l desfaci. Pentru cele ruginite, pune ulei degripant și așteaptă 15 minute.

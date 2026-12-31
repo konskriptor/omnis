@@ -1,0 +1,36 @@
+rezumat: Patru semne și trei culori, mereu pe fond alb. Forma îți spune ce fel de traseu e, iar culoarea îl deosebește de cele din jur.
+timp: 10 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Marcajul nu spune cât de greu e traseul. Verifică înainte dificultatea, durata și dacă e deschis iarna.
+- În caz de accident sună la 112 și cere Salvamont.
+pasi:
+- titlu: Banda verticală
+  text: Traseu principal, de regulă pe creastă.
+- titlu: Crucea
+  text: Traseu de legătură între alte trasee.
+- titlu: Triunghiul
+  text: Traseu secundar.
+- titlu: Punctul
+  text: De obicei, traseu în circuit. În norma oficială apare și la traseele secundare, deci verifică pe hartă unde duce.
+- titlu: Mergi din semn în semn
+  text: Marcajele sunt la 1,5-2 metri înălțime, pe copaci, pietre sau stâlpi. Când ajungi la unul, caută-l cu ochii pe următorul.
+- titlu: Dacă ai pierdut marcajul
+  text: 'Oprește-te și întoarce-te la ultimul semn văzut. Nu coborî pe vale la întâmplare: poți ajunge la cascade sau pereți.'
+greseli:
+- Urmezi poteca cea mai bătută, nu marcajul.
+- Te uiți doar la culoare. Banda roșie și triunghiul roșu sunt trasee diferite.
+- Pleci fără hartă, bazându-te doar pe semne.
+surse:
+- nume: 'HG 77/2003, anexa 3: marcajele turistice'
+  url: https://legeaz.net/hg-77-2003-accidente-montane/anexa-nr-3
+  limba: ro
+- nume: Alba24, semnificația marcajelor turistice
+  url: https://alba24.ro/semnificatia-semnelor-de-pe-potecile-muntilor-cum-se-citesc-marcajele-turistice-675651.html
+  limba: ro
+imagine:
+  fisier: munte/marcaje.svg
+  alt: Bandă, cruce, triunghi și punct, pe fond alb
+  text: Semnele pot fi roșii, galbene sau albastre.
+planb: Descarcă harta zonei pe telefon înainte să pleci, ca s-o ai fără semnal, și ia și una pe hârtie. Pornește la timp, ca să cobori pe lumină.

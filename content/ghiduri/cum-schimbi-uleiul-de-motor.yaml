@@ -1,0 +1,45 @@
+rezumat: Scurgi uleiul vechi, schimbi filtrul și garnitura de la bușon, apoi pui exact cantitatea din manualul mașinii.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu intra niciodată sub o mașină ținută doar în cric. Folosește capre sau rampe, pe teren drept și tare.
+- Uleiul și evacuarea pot fi fierbinți. Motorul trebuie să fie călduț, nu încins.
+- Uleiul uzat nu se aruncă în canalizare, pe pământ sau la gunoi.
+materiale:
+- Ulei cu specificația din manual și filtru nou
+- Garnitură nouă pentru bușon
+- Capre sau rampe, cric, cale pentru roți
+- Chei, cheie de filtru, tavă de 6-8 litri, pâlnie, mănuși
+pasi:
+- titlu: Citește manualul
+  text: Notează tipul de ulei, cantitatea cu filtru și cuplul de strângere al bușonului.
+- titlu: Încălzește puțin motorul
+  text: Mergi câteva minute, apoi oprește și așteaptă 10-15 minute. Uleiul călduț curge mai bine.
+- titlu: Ridică mașina în siguranță
+  text: Trage frâna de mână, pune cale la roțile din spate, ridică la punctele din manual și așaz-o pe capre. Împinge în ea înainte să intri dedesubt.
+- titlu: Scurge uleiul
+  text: Deschide bușonul de sus. Pune tava, slăbește bușonul de jos și scoate-l cu mâna. Lasă-l să curgă până doar picură.
+- titlu: Pune bușonul la loc
+  text: Șterge-l, pune garnitura nouă, înfiletează cu mâna și strânge la cuplul din manual.
+- titlu: Schimbă filtrul
+  text: Scoate-l pe cel vechi și verifică să nu rămână garnitura lui pe motor. Unge cu ulei garnitura nouă și strânge filtrul cum scrie pe el, de obicei doar cu mâna.
+- titlu: Pune uleiul nou
+  text: Toarnă cu vreo jumătate de litru mai puțin decât scrie. Pornește motorul un minut, uită-te să nu curgă, oprește, așteaptă 5 minute și completează până între semnele de pe joja.
+- titlu: Notează și predă uleiul vechi
+  text: Scrie data și kilometrii, resetează avertizarea din bord. Du uleiul și filtrul la un service sau la un centru de colectare.
+greseli:
+- Rămâne garnitura veche pe motor și uleiul țâșnește la pornire.
+- Pui prea mult ulei. Și asta strică motorul.
+- Strângi bușonul cu toată forța și strici filetul băii.
+surse:
+- nume: Edmunds, How to Change Your Oil
+  url: https://www.edmunds.com/how-to/how-to-change-your-oil-the-real-down-and-dirty.html
+  limba: en
+- nume: Valvoline, How to Change Your Own Oil
+  url: https://shop.valvolineglobal.com/blog/how-to-change-your-own-oil-a-beginner-s-guide
+  limba: en
+- nume: Mobil, How to change oil in a car
+  url: https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/how-to-change-oil-in-car
+  limba: en
+planb: Nu ai capre sau rampe? Nu improviza cu cărămizi sau lemne. Cumpără uleiul și filtrul și plătește doar manopera la service.

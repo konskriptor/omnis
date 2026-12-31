@@ -1,0 +1,29 @@
+rezumat: Cum se face o fântână, ce acte cere și de ce nu cobori niciodată singur în ea.
+timp: 10 minute
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Nu coborî într-o fântână. Gazele fără miros te lasă fără aer în secunde și omoară și pe cel care vine după tine.
+- Săpatul fără tuburi se surpă. Lucrează doar o firmă cu echipament.
+- Dacă cineva a leșinat în fântână, nu coborî după el. Sună la 112.
+pasi:
+- titlu: Actele
+  text: Întreabă primăria și Apele Române înainte. Regulile diferă după adâncime și folosință.
+- titlu: Locul
+  text: Cât mai departe și mai sus de fosă, grajd și gunoi. Regula obișnuită e minimum 30 de metri. Întreabă DSP-ul.
+- titlu: Puț forat sau fântână săpată
+  text: Forajul e mai sigur, mai rapid și mai curat. Fântâna largă ține apă de rezervă.
+- titlu: Cum se sapă
+  text: Tuburi de beton coboară pe măsură ce se scoate pământul. Aerul se verifică înainte și în timpul lucrului.
+- titlu: Fundul și marginea
+  text: Pietriș jos, inele etanșe sus, capac încuiat, pantă de beton în jur, ca să nu intre apa de ploaie.
+- titlu: Prima apă
+  text: Se scoate toată, se dezinfectează cu clor, apoi se scoate din nou.
+- titlu: Analiza
+  text: 'Duci o probă la DSP sau la un laborator: nitrați și bacterii. Repetă în fiecare an.'
+greseli:
+- Bei apa pentru că e limpede. Nitrații nu se văd și sunt periculoși la sugari.
+- Lași fântâna descoperită.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Apa are nitrați? Fierberea nu ajută, îi concentrează. Folosește apă îmbuteliată pentru copii.

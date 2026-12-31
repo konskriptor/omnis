@@ -1,0 +1,32 @@
+rezumat: 'Vipera: stai nemișcat și sună la 112. Câinele: spală rana 15 minute și mergi la medic. Căpușa: scoate-o repede, drept.'
+timp: 5 minute de învățat acum
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- La viperă nu tăia, nu suge, nu pune gheață și nu strânge cu garou.
+- Orice mușcătură de animal necunoscut are nevoie de medic, în aceeași zi, din cauza rabiei.
+pasi:
+- titlu: 'Vipera: calmează-l'
+  text: Așază-l și ține-l nemișcat. Mișcarea răspândește veninul. Îndepărtați-vă de șarpe, nu încercați să-l prindeți.
+- titlu: 'Vipera: imobilizează'
+  text: Scoate inelele și ceasul. Ține brațul sau piciorul nemișcat, ca la o fractură. Sună la 112.
+- titlu: 'Câinele: spală'
+  text: Apă și săpun, 15 minute, chiar dacă rana e mică. Apoi acoperă cu un pansament curat.
+- titlu: 'Câinele: află și mergi'
+  text: Întreabă proprietarul de vaccinul antirabic. Medicul hotărăște despre vaccinul tău și despre antitetanos.
+- titlu: 'Căpușa: scoate-o'
+  text: Prinde-o cu o pensetă fină cât mai aproape de piele și trage drept în sus, constant, fără răsucire.
+- titlu: 'Căpușa: după'
+  text: Dezinfectează, notează data și fă o poză. Mergi la medic dacă apare o pată roșie care se întinde sau febră în următoarele săptămâni.
+greseli:
+- Pui ulei, alcool sau foc pe căpușă.
+- Aștepți simptome de rabie. Când apar, nu mai există tratament.
+surse:
+- nume: Resuscitation Council UK, First aid guidelines 2025
+  url: https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+  limba: en
+- nume: OMS, Rabies
+  url: https://www.who.int/westernpacific/health-topics/rabies
+  limba: en
+- nume: 'Partea despre căpușe: cunoștințe generale, încă neverificate după o sursă'
+planb: La munte fără semnal, rămâneți doi și trimiteți pe altcineva după ajutor. Cel mușcat de viperă merge pe jos doar dacă nu există altă cale.

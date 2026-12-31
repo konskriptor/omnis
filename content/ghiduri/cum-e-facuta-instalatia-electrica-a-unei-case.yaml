@@ -1,0 +1,27 @@
+rezumat: Cum circulă curentul de la stradă la priză și ce face fiecare piesă. E un ghid de înțeles, nu de executat.
+timp: 10 minute
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Proiectul și lucrarea le face un electrician autorizat ANRE. O greșeală ucide sau pornește incendii ani mai târziu.
+pasi:
+- titlu: Intrarea
+  text: Furnizorul aduce curentul la contor. De acolo pleacă un cablu gros spre tabloul casei.
+- titlu: Tabloul
+  text: Întrerupătorul general oprește tot. Siguranțele automate taie circuitul la suprasarcină sau scurtcircuit.
+- titlu: Protecția diferențială
+  text: 'Oprește în fracțiuni de secundă când curentul scapă printr-un om. Apasă butonul T o dată pe lună: trebuie să cadă.'
+- titlu: Circuitele
+  text: Lumina, prizele, cuptorul, mașina de spălat și boilerul au linii separate, cu cabluri de grosimi diferite.
+- titlu: Culorile
+  text: Galben-verde e împământarea, albastru nulul, maro, negru sau gri faza. În casele vechi pot fi altele.
+- titlu: Împământarea
+  text: Duce curentul scăpat în pământ, nu prin tine. Fără ea, carcasa unui aparat defect rămâne sub tensiune.
+- titlu: Semne de alarmă
+  text: Miros de ars, prize calde, lumini care pâlpâie, siguranță care cade des. Oprește și cheamă electricianul.
+greseli:
+- Înlocuiești o siguranță cu una mai mare ca să nu mai cadă. Cablul ia foc.
+- Legi prelungitoare unul de altul.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Casă veche, cu fire de aluminiu sau fără diferențial? Cere o verificare. E mai ieftină decât un incendiu.

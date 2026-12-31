@@ -1,0 +1,26 @@
+rezumat: GPS-ul merge și fără semnal, dar harta trebuie descărcată înainte să pleci.
+timp: 15 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu te baza doar pe telefon. Frigul golește bateria în câteva ore. Ia și o hartă pe hârtie.
+materiale:
+- Telefon și baterie externă
+- 'O aplicație cu hărți offline: OsmAnd, Organic Maps, Mapy.com'
+pasi:
+- titlu: Descarcă zona
+  text: Acasă, pe Wi-Fi, descarcă toată regiunea, cu trasee și curbe de nivel.
+- titlu: Probează în mod avion
+  text: Pornește modul avion și deschide harta. Dacă se vede, ești pregătit.
+- titlu: Pune traseul
+  text: Încarcă traseul în format GPX sau marchează pornirea, cabana și ieșirile de urgență.
+- titlu: Economisește bateria
+  text: Mod avion cu localizarea pornită, ecran întunecat și telefonul la căldură, în buzunarul interior.
+- titlu: Notează coordonatele
+  text: Ține apăsat pe poziția ta ca să vezi coordonatele. Le citești la 112, dacă e nevoie.
+greseli:
+- Descarci doar traseul, nu și zona din jur.
+- Pleci cu 40% baterie.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Fără hartă descărcată, aplicațiile de busolă și de coordonate tot îți arată poziția. Spune-o la telefon salvatorilor.

@@ -1,0 +1,31 @@
+rezumat: Începe cu o fustă pe elastic sau un șorț. Tipar, tăiat pe fir drept, cusut, călcat după fiecare pas.
+timp: o zi pentru prima
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Degetele departe de ac și mașina oprită când schimbi acul.
+materiale:
+- Bumbac fără elastic, 1,5-2 metri, spălat înainte
+- Tipar, ace, foarfecă bună, cretă, ață, elastic
+- Mașină de cusut, fier de călcat
+pasi:
+- titlu: Spală și calcă materialul
+  text: Intră la apă acum, nu după ce ai cusut.
+- titlu: Măsoară-te
+  text: Bust, talie, șold. Alege mărimea din tabelul tiparului, nu cea de la magazin.
+- titlu: Așază tiparul
+  text: Săgeata de pe tipar paralelă cu marginea țesută. Prinde cu ace.
+- titlu: Taie
+  text: Cu rezerva de cusătură, de obicei 1,5 cm. Marchează semnele.
+- titlu: Prinde și coase
+  text: Față pe față, ace, cusătură dreaptă de 2,5 mm. Întărește la capete.
+- titlu: Curăță marginile
+  text: Zigzag, ca să nu se destrame. Calcă fiecare cusătură desfăcută.
+- titlu: Probează, apoi tivește
+  text: Tivul e ultimul.
+greseli:
+- Tai înainte să verifici de două ori.
+- Sari peste călcat. Se vede.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: 'Fără mașină: cusătura în urma acului, făcută de mână, e la fel de rezistentă, doar mai lentă.'

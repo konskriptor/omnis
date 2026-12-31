@@ -1,0 +1,30 @@
+rezumat: Un Raspberry Pi sau un PC vechi cu Linux și CUPS transformă o imprimantă USB în una de rețea.
+timp: o oră
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu expune serverul pe internet. Rămâne doar în rețeaua locală.
+materiale:
+- Raspberry Pi sau PC cu Debian ori Ubuntu
+- Imprimantă USB suportată de Linux
+pasi:
+- titlu: Verifică suportul
+  text: Caută modelul imprimantei pe OpenPrinting înainte să începi.
+- titlu: Instalează
+  text: sudo apt update, apoi sudo apt install cups avahi-daemon printer-driver-all.
+- titlu: Dă-ți drepturi
+  text: sudo usermod -aG lpadmin urmat de numele tău de utilizator. Ieși și intră din nou.
+- titlu: Permite rețeaua
+  text: sudo cupsctl --share-printers --remote-admin.
+- titlu: Adaugă imprimanta
+  text: Deschide în browser adresa serverului cu portul 631, Administration, Add Printer. Bifează Share This Printer.
+- titlu: Conectează stațiile
+  text: Telefoanele și Mac-urile o găsesc singure prin AirPrint. În Windows, adaug-o prin adresa IPP.
+- titlu: Fixează adresa
+  text: Rezervă IP-ul serverului în router.
+greseli:
+- Uiți să deschizi portul 631 în firewallul serverului, doar pentru rețeaua locală.
+- Folosești un cablu USB lung și slab.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Imprimanta are deja rețea? Nu-ți trebuie server. Rezervă-i IP-ul și adaug-o direct pe fiecare stație.

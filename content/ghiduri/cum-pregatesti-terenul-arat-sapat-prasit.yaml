@@ -1,0 +1,28 @@
+rezumat: Toamna sapi adânc, primăvara mărunțești, vara prășești la suprafață. Niciodată pe pământ ud.
+timp: 1-2 zile
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- 'La motosapă: bocanci, mănuși și motorul oprit când cureți cuțitele.'
+- Înainte să sapi adânc, află dacă trec cabluri sau țevi.
+pasi:
+- titlu: Testează umezeala
+  text: Strânge un pumn de pământ. Dacă se fărâmă când îl împingi, e bun. Dacă rămâne ca plastilina, așteaptă.
+- titlu: Curăță
+  text: Scoate buruienile cu rădăcină și resturile bolnave.
+- titlu: Toamna
+  text: Întinde compost sau gunoi bine putrezit, 3-5 kg pe metru pătrat, și sapă la 20-25 cm. Lasă bulgării peste iarnă.
+- titlu: Primăvara
+  text: Mărunțește cu grebla sau freza la 10 cm, chiar înainte de semănat.
+- titlu: Analiza solului
+  text: La câțiva ani, la oficiul de studii pedologice. Afli aciditatea și ce lipsește.
+- titlu: Prășitul
+  text: Superficial, 3-5 cm, după ploaie și când răsar buruienile.
+- titlu: Varianta fără săpat
+  text: Carton pe iarbă, 15 cm de compost deasupra și plantezi direct.
+greseli:
+- Folosești gunoi proaspăt primăvara.
+- Calci pe straturi după ce le-ai săpat.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Teren înțelenit și mare? Plătește o arătură toamna, apoi continuă cu freza.

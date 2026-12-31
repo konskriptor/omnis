@@ -1,0 +1,29 @@
+rezumat: Saboții și cablul le reglezi acasă. La frânele hidraulice faci plăcuțele, restul la service.
+timp: 45 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Probează frânele pe loc drept, la viteză mică, înainte de trafic.
+- 'Nimic gras pe jantă, disc sau plăcuțe. Nu atinge discul: e tăios și fierbinte după mers.'
+materiale:
+- Saboți sau plăcuțe pentru modelul tău
+- Chei imbus, cablu nou, alcool izopropilic
+pasi:
+- titlu: Verifică uzura
+  text: Saboții au șanțuri. Dacă nu se mai văd, îi schimbi. Plăcuțele sub 1 mm se schimbă.
+- titlu: Saboți
+  text: Pune-i pe jantă, nu pe cauciuc, cu partea din față puțin mai aproape. Strânge.
+- titlu: Cablul
+  text: Trage-l până rămân 2-3 mm între sabot și jantă, apoi strânge șurubul.
+- titlu: Reglajul fin
+  text: 'Rotița de la manetă: spre afară, frâna prinde mai repede.'
+- titlu: Frână pe disc, frecare
+  text: Slăbește cele două șuruburi ale etrierului, strânge maneta și, ținând-o, strânge șuruburile pe rând.
+- titlu: Plăcuțe noi
+  text: Împinge pistoanele înapoi cu levierul de plastic. Apoi fă 20 de frânări ușoare, ca să se așeze.
+greseli:
+- Pui ulei de lanț lângă disc.
+- Maneta ajunge la ghidon și mergi așa.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Maneta hidraulică e moale? A intrat aer. Se scoate cu trusă specială, la service.

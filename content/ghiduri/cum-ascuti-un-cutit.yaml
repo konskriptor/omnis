@@ -1,0 +1,38 @@
+rezumat: Ții lama la același unghi pe piatră până simți o mică bavură pe cealaltă parte, apoi repeți invers.
+timp: 20 minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Lucrează încet și ține degetele departe de tăiș. Nu încerca ascuțimea cu degetul de-a lungul lamei.
+- Nu lăsa copiii să lucreze singuri.
+materiale:
+- Piatră de ascuțit cu două fețe, de exemplu 1000 și 3000 sau 6000
+- Apă și un prosop ud, ca piatra să nu alunece
+- O foaie de hârtie pentru probă
+pasi:
+- titlu: Pregătește piatra
+  text: Dacă e piatră cu apă, ține-o scufundată 10-15 minute, dacă așa scrie pe ambalaj. Pune-o pe prosopul ud, cu fața aspră în sus.
+- titlu: Găsește unghiul
+  text: Ține lama drept în sus, la 90 de grade. Înclin-o la jumătate, apoi încă o dată la jumătate. Ești la vreo 22 de grade. Cuțitele europene se ascut la circa 20, cele japoneze la circa 15.
+- titlu: Ascute prima parte
+  text: Plimbă lama pe piatră de la mâner spre vârf, cu apăsare ușoară și același unghi. Fă 10-15 treceri și ține piatra udă.
+- titlu: Caută bavura
+  text: Trece ușor degetul de la muchia groasă spre tăiș, niciodată de-a lungul lui. Dacă simți o mică asprime pe partea opusă, ai terminat aici.
+- titlu: Fă la fel pe partea cealaltă
+  text: Același unghi, același număr de treceri, până apare bavura pe prima parte.
+- titlu: Finisează
+  text: Întoarce piatra pe fața fină și repetă cu apăsare foarte ușoară, câte 5-10 treceri pe fiecare parte.
+- titlu: Spală și probează
+  text: Spală lama și șterge-o. Un cuțit bun taie foaia de hârtie fără s-o rupă.
+greseli:
+- Schimbi unghiul la fiecare trecere.
+- Apeși tare. Strici tăișul în loc să-l îndrepți.
+- Ascuți pe piatră un cuțit cu zimți. Acela cere altă unealtă.
+surse:
+- nume: America's Test Kitchen, How to Use a Whetstone
+  url: https://www.americastestkitchen.com/articles/275-how-to-use-a-whetstone
+  limba: en
+- nume: GearJunkie, How to Sharpen a Knife With a Whetstone
+  url: https://gearjunkie.com/knives/how-to-sharpen-knife-whetstone
+  limba: en
+planb: Nu ai piatră? Fundul nesmălțuit al unei căni de ceramică merge pentru o ascuțire rapidă, cu câteva treceri ușoare pe fiecare parte.

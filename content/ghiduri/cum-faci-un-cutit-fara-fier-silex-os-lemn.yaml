@@ -1,0 +1,30 @@
+rezumat: Silexul, osul și lemnul tare pot tăia. Cel mai ușor obții o lamă bună dintr-o așchie de silex.
+timp: 1-2 ore
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Ochelari obligatorii, mănuși groase și pantaloni lungi. Așchiile taie ca sticla.
+- 'Lucrează afară, pe o prelată. Praful de piatră și de os e dăunător la plămâni: folosește mască.'
+materiale:
+- Piatră de silex sau obsidian și o piatră rotundă pentru lovit
+- Bucată de os fiert și curat sau lemn tare
+- Piatră aspră pentru șlefuit, sfoară
+pasi:
+- titlu: Alege piatra
+  text: Silexul bun sună clar când îl lovești și se sparge în scoică, cu muchii lucioase.
+- titlu: Desprinde o așchie
+  text: Ține silexul pe coapsă, pe o piele groasă, și lovește marginea cu piatra rotundă, scurt, nu în mijloc.
+- titlu: Folosește așchia
+  text: Muchia proaspătă taie deja sfoară, piele subțire și lemn verde. Nu o mai ascuți.
+- titlu: Fă mânerul
+  text: Bagă partea groasă într-un băț despicat și leagă strâns cu sfoară udă.
+- titlu: Varianta din os sau lemn
+  text: Freacă o bucată plată de o piatră aspră, udă, până prinde muchie. Lemnul îl întărești ținându-l lângă jar, fără să ardă.
+- titlu: Curăță locul
+  text: Strânge toate așchiile. Rămân tăioase ani întregi.
+greseli:
+- Lovești fără ochelari.
+- Forțezi lama în lateral. Piatra e tare, dar se rupe.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Un ciob de sticlă înfășurat la un capăt în cârpă taie la fel, dacă ești atent.
