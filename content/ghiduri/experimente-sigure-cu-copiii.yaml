@@ -24,5 +24,11 @@ greseli:
 - Le spui răspunsul înainte să încerce.
 - Folosești substanțe de curățenie.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: KiwiCo – Varza roșie ca indicator
+  url: https://www.kiwico.com/diy/stem/quick-easy-experiments/red-cabbage-indicator-experiment
+  limba: en
+- nume: Science Museum Londra – Știință în bucătărie
+  url: https://www.worc.ac.uk/documents/KitchenScience1.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Afară plouă? Construiți cel mai înalt turn din spaghete crude și bezele.

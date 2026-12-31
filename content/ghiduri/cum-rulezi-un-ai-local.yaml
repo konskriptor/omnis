@@ -28,8 +28,8 @@ surse:
 - nume: SitePoint – Instalarea Ollama
   url: https://www.sitepoint.com/ollama-setup-guide-2026/
   limba: en
-- nume: Tech Insider – Un model AI pe calculatorul tău
-  url: https://tech-insider.org/how-to-run-a-local-llm-with-ollama-2026/
+- nume: MindStudio – Modele AI pe calculatorul tău
+  url: https://www.mindstudio.ai/blog/run-local-ai-models-ollama
   limba: en
 - nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Calculator slab? Un model de 1-4 miliarde de parametri merge și pe procesor, pentru rezumate și căutare.

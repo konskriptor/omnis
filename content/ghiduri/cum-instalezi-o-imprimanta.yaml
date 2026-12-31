@@ -24,5 +24,11 @@ greseli:
 - Descarci drivere de pe site-uri necunoscute.
 - O lași luni întregi fără să printezi și se usucă duzele.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
-planb: Documentul stă blocat în coadă? Oprește serviciul „Print Spooler”, golește coada și pornește-l din nou.
+- nume: Microsoft – Probleme cu imprimanta în Windows
+  url: https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73
+  limba: en
+- nume: Microsoft – Documente blocate în coadă
+  url: https://support.microsoft.com/en-US/Windows/Hardware/Printer/fix-print-job-stuck-in-queue-errors-in-windows
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Documentul stă blocat în coadă? Oprește serviciul „Print Spooler”, șterge fișierele din C:\Windows\System32\spool\PRINTERS și pornește-l din nou.

@@ -28,8 +28,8 @@ greseli:
 - Crezi că scade temperatura camerei. Congelatorul încălzește bucătăria la loc.
 - Lași apa să se scurgă pe jos.
 surse:
-- nume: Departamentul Energiei SUA – Răcitoare cu evaporare
-  url: https://www.energy.gov/energysaver/evaporative-coolers
+- nume: Laboratorul Național PNNL – Răcire prin evaporare
+  url: https://basc.pnnl.gov/resource-guides/evaporative-cooling-systems
   limba: en
 - nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără gheață: prosop umed pe ceafă și ventilator. Peste 35 de grade, doar ventilatorul nu ajută: du-te într-un loc cu aer condiționat.'

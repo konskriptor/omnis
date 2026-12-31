@@ -26,5 +26,11 @@ greseli:
 - Alegi Flexible la SSL și obții bucle de redirecționare.
 - Pui nor portocaliu pe adresa serverului de mail.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Cloudflare – Mutarea nameserverelor
+  url: https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/
+  limba: en
+- nume: Cloudflare – DNSSEC, de ce se oprește întâi
+  url: https://developers.cloudflare.com/dns/dnssec/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Vrei să publici un server de acasă fără porturi deschise? Folosește Cloudflare Tunnel: un program pe server care iese spre Cloudflare.'
