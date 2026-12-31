@@ -27,5 +27,14 @@ greseli:
 - Le dai doar porumb. Slăbesc și ouă puțin.
 - Folosești încălzitor cu bec lângă paie. Ia foc.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Minnesota – Găini pentru ouă
+  url: https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs
+  limba: en
+- nume: Universitatea Utah – Găini în curte
+  url: https://extension.usu.edu/poultry/research/basics-for-raising-backyard-chickens
+  limba: en
+- nume: Universitatea Maryland – Adăpostul găinilor
+  url: https://extension.umd.edu/resource/housing-requirements
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu mai ouă? Verifică vârsta, năpârlitul, lumina, apa și acarienii, în ordinea asta.

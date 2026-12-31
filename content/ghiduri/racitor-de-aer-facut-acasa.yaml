@@ -18,6 +18,8 @@ pasi:
   text: Tava la 30-40 cm în fața ventilatorului, pe o suprafață stabilă, mai jos decât el.
 - titlu: Stai în dreptul lui
   text: La 1-2 metri. Efectul ține câteva ore.
+- titlu: Prosop ud în loc de gheață
+  text: Ajută doar când aerul e uscat. Pe zăpușeală adaugă umezeală și te simți mai rău.
 - titlu: Schimbă sticlele
   text: Folosește două seturi, pe rând.
 - titlu: Răcește casa altfel
@@ -26,5 +28,8 @@ greseli:
 - Crezi că scade temperatura camerei. Congelatorul încălzește bucătăria la loc.
 - Lași apa să se scurgă pe jos.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Departamentul Energiei SUA – Răcitoare cu evaporare
+  url: https://www.energy.gov/energysaver/evaporative-coolers
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără gheață: prosop umed pe ceafă și ventilator. Peste 35 de grade, doar ventilatorul nu ajută: du-te într-un loc cu aer condiționat.'

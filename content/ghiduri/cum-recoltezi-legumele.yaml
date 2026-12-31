@@ -14,7 +14,7 @@ pasi:
 - titlu: Fasole verde
   text: Când se rupe cu pocnet și nu se văd boabele.
 - titlu: Ceapă și usturoi
-  text: Când două treimi din frunze s-au culcat. Usucă-le 2-3 săptămâni la umbră și aer.
+  text: Când două treimi din frunze s-au culcat. Usucă-le 2-4 săptămâni la umbră și aer.
 - titlu: Cartofi
   text: La două săptămâni după ce s-au uscat vrejurile, pe vreme uscată. Ține-i la întuneric.
 - titlu: Rădăcinoase
@@ -23,5 +23,11 @@ greseli:
 - Smulgi fructul și rupi ramura.
 - Mănânci cartofi verzi sau încolțiți. Conțin solanină, toxică.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Minnesota – Recoltat și păstrat
+  url: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/harvesting-and-storing-home-garden-vegetables
+  limba: en
+- nume: Universitatea Purdue – Când culegi legumele
+  url: https://www.purdue.edu/hla/sites/yardandgarden/harvesting-and-storing-garden-vegetables/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Vine înghețul? Culege tot, și verde. Roșiile verzi se coc în cutie, cu un măr lângă ele.

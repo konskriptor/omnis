@@ -26,5 +26,11 @@ greseli:
 - Sari peste spate și mobila se clatină.
 - Strângi prea tare în PAL și șurubul se învârte în gol.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Anchor It – Prinde mobila de perete
+  url: https://anchorit.gov/
+  limba: en
+- nume: Consumer Reports – Cum prinzi mobila
+  url: https://www.consumerreports.org/furniture/how-to-anchor-furniture-to-help-prevent-tip-overs-a4328328212
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără unelte: etajeră din lăzi de lemn prinse între ele și de perete.'

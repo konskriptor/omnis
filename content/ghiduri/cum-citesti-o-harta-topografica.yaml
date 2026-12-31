@@ -24,5 +24,11 @@ greseli:
 - Numeri doar kilometrii și uiți urcușul.
 - Te uiți pe hartă abia când te-ai rătăcit.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: LibreTexts – Hărți topografice
+  url: https://geo.libretexts.org/Bookshelves/Geography_(Physical)/The_Environment_of_the_Earth's_Surface_(Southard)/03%3A_Topography/3.03%3A_Topographic_Maps
+  limba: en
+- nume: USGS – Orientare cu harta și busola
+  url: https://pubs.usgs.gov/fs//0079-99/report.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Ai pierdut locul pe hartă? Întoarce-te la ultimul punct sigur: o intersecție, un pod, un marcaj.'

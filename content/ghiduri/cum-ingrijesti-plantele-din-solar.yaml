@@ -6,7 +6,7 @@ pericole:
 - La stropit poartă mănuși, mască și ochelari. Respectă doza și timpul de pauză până la cules.
 pasi:
 - titlu: Dimineața
-  text: Deschide ușile înainte să se facă foarte cald. Ținta e 20-28 de grade.
+  text: Deschide ușile înainte să se facă foarte cald. Ținta e 20-28 de grade. Când noaptea sunt peste 13 grade afară, lasă-l deschis.
 - titlu: Udatul
   text: Rar și mult, la rădăcină, dimineața. Frunzele rămân uscate.
 - titlu: Legatul
@@ -23,5 +23,11 @@ greseli:
 - Uzi seara și închizi solarul ud. Vine mana.
 - Lași temperatura peste 35 de grade. Cad florile.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Kentucky – Roșii în solar
+  url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/hightunneltomatoes.pdf
+  limba: en
+- nume: Universitatea Missouri – Udatul în solar
+  url: https://extension.missouri.edu/publications/g6462
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Pleci câteva zile? Pune paie groase pe pământ și un sistem de picurare cu programator.

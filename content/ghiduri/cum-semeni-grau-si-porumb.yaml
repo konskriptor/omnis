@@ -8,7 +8,7 @@ pasi:
 - titlu: Grâul, când
   text: De la sfârșit de septembrie până la jumătatea lui octombrie, după zonă.
 - titlu: Grâul, cum
-  text: 4-5 cm adâncime, rânduri la 12 cm. Pe suprafețe mici, cam 200-250 g la 10 metri pătrați, apoi greblat și tasat.
+  text: 4-6 cm adâncime, rânduri la 12 cm. Pe suprafețe mici, cam 200-250 g la 10 metri pătrați, apoi greblat și tasat.
 - titlu: Porumbul, când
   text: De obicei în aprilie, când pământul are 8-10 grade dimineața, câteva zile la rând.
 - titlu: Porumbul, cum
@@ -23,5 +23,8 @@ greseli:
 - Semeni porumbul în pământ rece și putrezește.
 - Lași păsările să adune semințele. Tasează bine.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Mother Earth News – Grâu în grădină
+  url: https://www.motherearthnews.com/organic-gardening/growing-wheat-zmaz10fmzraw/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără semănătoare: fă rigole cu sapa, trase după o sfoară.'

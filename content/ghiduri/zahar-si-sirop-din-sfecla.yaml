@@ -13,7 +13,7 @@ pasi:
 - titlu: Taie mărunt
   text: Cubulețe sau răzuită.
 - titlu: Extrage
-  text: Acoperă cu apă fierbinte, circa 70-80 de grade, o oră. Nu fierbe în clocot, că iese gust amar.
+  text: Acoperă cu apă și fierbe încet, cu capac, 1-2 ore, până se înmoaie sfecla.
 - titlu: Strecoară
   text: Prin pânză și stoarce. Resturile merg la animale sau la compost.
 - titlu: Fierbe la foc mic
@@ -26,5 +26,11 @@ greseli:
 - Lași oala nesupravegheată la final. Se arde într-un minut.
 - Te aștepți la zahăr alb. Rămâne un sirop cu gust de caramel.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: First We Eat – Sirop și zahăr din sfeclă
+  url: https://firstweeat.ca/sugar-beet-sugar-and-syrup
+  limba: en
+- nume: Instructables – Zahăr din sfeclă
+  url: https://www.instructables.com/Making-Sugar-From-Sugar-Beets
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Vrei cristale? Lasă siropul foarte gros la uscat în tavă, săptămâni. Ies cristale brune, puține.

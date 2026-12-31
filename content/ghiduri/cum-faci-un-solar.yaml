@@ -10,7 +10,7 @@ materiale:
 - Profile de prindere, scânduri, uși la capete
 pasi:
 - titlu: Alege locul
-  text: Soare toată ziua, plat, ferit de vânt. Lungimea pe direcția est-vest prinde mai multă lumină primăvara.
+  text: 'Soare toată ziua, plat, ferit de vânt. Pune lungimea de-a curmezișul vântului obișnuit: vara se aerisește doar prin laterale și uși.'
 - titlu: Bate țărușii
   text: La 1-1,5 metri unul de altul, 50 cm în pământ, pe două linii paralele la 3 metri.
 - titlu: Pune arcele
@@ -27,5 +27,11 @@ greseli:
 - Folosești folie obișnuită, fără UV. Se fărâmă într-un sezon.
 - Uiți aerisirea și fierbi plantele.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Missouri – Roșii în solar
+  url: https://extension.missouri.edu/m170
+  limba: en
+- nume: Universitatea Kentucky – Roșii în solar
+  url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/hightunneltomatoes.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Spațiu mic? Fă un tunel jos, din arce de un metru și folie prinsă cu saci de nisip.

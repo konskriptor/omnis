@@ -10,7 +10,7 @@ materiale:
 - Spațiu pe disc extern sau NAS
 pasi:
 - titlu: Alege ce arhivezi
-  text: Fișier, Deschidere și export, Import/Export.
+  text: 'În Outlook clasic: Fișier, Deschidere și export, Import/Export. În noul Outlook: Setări, Fișiere, Export.'
 - titlu: Exportă
   text: Export într-un fișier, Fișier de date Outlook (.pst). Alege folderul și bifează subfolderele.
 - titlu: Alege locul
@@ -25,5 +25,11 @@ greseli:
 - Ștergi mailurile înainte să verifici arhiva.
 - Lași PST-ul să crească peste 20-30 GB. Fă unul pe an.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Microsoft – Export în fișier PST
+  url: https://support.microsoft.com/outlook/export-emails-contacts-and-calendar-items-to-outlook-using-a-pst-file
+  limba: en
+- nume: Dell – Mutarea unui PST, pas cu pas
+  url: https://www.dell.com/support/kbdoc/en-us/000138994/how-to-move-your-email-account-and-pst-file-from-one-computer-to-another-using-microsoft-outlook
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Fișier stricat? Închide Outlook, fă o copie și rulează SCANPST.EXE, din folderul de instalare Office. Noul Outlook are suport limitat pentru PST, deci folosește varianta clasică.

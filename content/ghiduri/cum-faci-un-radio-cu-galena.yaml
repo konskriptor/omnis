@@ -25,5 +25,8 @@ greseli:
 - Folosești căști obișnuite de telefon. Nu se aude nimic.
 - Folosești diodă cu siliciu, prea puțin sensibilă.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Science Buddies – Radio cu cristal
+  url: https://www.sciencebuddies.org/science-fair-projects/project_ideas/Elec_p014.shtml
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu prinzi nimic? Lungește antena și îmbunătățește împământarea. Verifică și dacă în zona ta mai emite un post AM.

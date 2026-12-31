@@ -24,5 +24,8 @@ greseli:
 - Uiți să activezi IP forwarding pe serverul care face subnet router.
 - Două rețele cu aceleași adrese, de exemplu 192.168.1.x, se încurcă.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Home Assistant Community – Tailscale
+  url: https://github.com/hassio-addons/app-tailscale/blob/main/tailscale/DOCS.md
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Merge lent? Verifică cu tailscale status dacă scrie „relay”. Atunci legătura nu e directă, de obicei din cauza firewallului.

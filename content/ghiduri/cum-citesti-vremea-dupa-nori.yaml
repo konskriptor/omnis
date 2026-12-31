@@ -24,5 +24,14 @@ greseli:
 - Te adăpostești sub un copac singur.
 - Te bazezi doar pe nori. Verifică și prognoza ANM.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: NOAA – Cele zece tipuri de nori
+  url: https://www.noaa.gov/jetstream/clouds/ten-basic-clouds
+  limba: en
+- nume: NOAA – Norii și vremea care vine
+  url: https://www.nesdis.noaa.gov/node/18456
+  limba: en
+- nume: Serviciul Meteorologic SUA – Fulgere
+  url: https://weather.gov/lwx/IdentifyThreatsLightning
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Prins în furtună pe munte: departe de creastă, stânci singure și apă. Ghemuiește-te pe rucsac, cu picioarele lipite, la câțiva metri unii de alții.'

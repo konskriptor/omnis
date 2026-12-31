@@ -21,10 +21,19 @@ pasi:
 - titlu: Lasă să se răcească
   text: O zi, fără curent. Dacă se face o groapă, mai toarnă puțin.
 - titlu: Folosește
-  text: Taie fitilul la 5 mm. Prima dată arde-o până se topește toată suprafața.
+  text: Taie fitilul la 6 mm. Prima dată arde-o până se topește toată suprafața.
 greseli:
 - Folosești pahar subțire. Crapă.
 - Pui flori uscate lângă fitil. Iau foc.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: EBSCO – Lumânări, echipament și siguranță
+  url: https://ebsco.com/research-starters/visual-arts/candle-making
+  limba: en
+- nume: Alpha Foodie – Lumânări pentru începători
+  url: https://www.alphafoodie.com/candle-making-for-beginners/
+  limba: en
+- nume: Bob Vila – Siguranța lumânărilor
+  url: https://www.bobvila.com/articles/candle-safety/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Din resturi: topește capete de lumânări, strecoară-le și toarnă-le din nou cu fitil nou.'

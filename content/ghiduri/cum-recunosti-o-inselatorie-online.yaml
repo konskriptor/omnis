@@ -18,11 +18,22 @@ pasi:
   text: Reclamele cu politicieni sau medici care promit câștig sigur sunt false, inclusiv filmele. Voci și fețe se imită ușor.
 - titlu: Rude în necaz
   text: Mesaj de pe număr nou care cere bani? Sună-l pe numărul vechi. Stabiliți un cuvânt secret în familie.
+- titlu: Ai dat deja datele cardului?
+  text: Sună imediat la bancă și blochează cardul. Păstrează mesajele și capturile, fă plângere la Poliție și anunță DNSC la 1911.
 - titlu: Protejează-te
   text: Autentificare în doi pași, parole diferite, limite mici la cardul online.
 greseli:
 - Apeși pe link „doar ca să vezi”.
 - Te rușinezi și nu spui nimănui.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: StartupCafe – Sfaturi DNSC, Poliție și bănci
+  url: https://startupcafe.ro/recomandari-black-friday-2026-dnsc-politie-arb-verificati-oferte-solicitari-plata-mesaje-livrari-109212
+  limba: ro
+- nume: Capital – DNSC, ce faci dacă ai dat datele cardului
+  url: https://www.capital.ro/dnsc-noi-tentative-de-fraude-online-escrocii-folosesc-amenzi-false-pentru-a-fura-banii-din-conturi.html
+  limba: ro
+- nume: Bitdefender – Unde raportezi o fraudă
+  url: https://www.bitdefender.com/ro-ro/blog/hotforsecurity/unde-raportezi-frauda-online
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Ai dat datele? Sună imediat banca pentru blocarea cardului, schimbă parola, păstrează dovezile și fă plângere la poliție. Pentru incidente cibernetice există numărul 1911, al DNSC.

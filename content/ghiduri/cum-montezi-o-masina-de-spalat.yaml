@@ -9,11 +9,11 @@ materiale:
 - Furtun de alimentare cu garnituri, nivelă, chei, găleată
 pasi:
 - titlu: Scoate șuruburile de transport
-  text: Sunt în spate, 3-4 bucăți. Astupă găurile și păstrează-le pentru mutări.
+  text: Sunt în spate, 3-5 bucăți. Astupă găurile și păstrează-le pentru mutări.
 - titlu: Leagă apa
   text: Furtunul la robinetul de apă rece. Garnitură la ambele capete, strâns cu mâna.
 - titlu: Leagă scurgerea
-  text: Furtunul urcă la 60-90 cm, apoi intră în sifon sau în țeavă, fără să fie etanș.
+  text: Furtunul urcă la 60-90 cm, apoi intră în sifon sau în țeavă, cel mult 15 cm înăuntru, fără să fie etanș.
 - titlu: Așaz-o și echilibreaz-o
   text: Podea tare. Reglează picioarele până nu se mai clatină, apoi strânge piulițele lor.
 - titlu: Verifică
@@ -24,5 +24,11 @@ greseli:
 - Bagi furtunul de scurgere prea adânc și apa se trage înapoi.
 - O lași pe o podea moale și „merge” prin baie.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Samsung – Montarea mașinii de spălat
+  url: https://www.samsung.com/ie/support/home-appliances/how-to-install-your-washing-machine
+  limba: en
+- nume: Bosch – Șuruburile de transport
+  url: https://bosch-home.com.au/experience-bosch/kitchen-installation-guide/washing-machines-installation
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Vibrează tare la stoarcere? Verifică întâi șuruburile de transport, apoi picioarele, apoi cât de mult ai încărcat-o.

@@ -8,8 +8,8 @@ materiale:
 - Telefon încărcat, fluier, lanternă
 - Ceva colorat și folia de supraviețuire
 pasi:
-- titlu: Sună la 112
-  text: Merge și prin rețeaua altui operator. Spune traseul, marcajul, ultimul loc cunoscut, câți sunteți, cine e rănit și cum e vremea.
+- titlu: Sună la 112 sau la Salvamont
+  text: Dispeceratul Salvamont răspunde non-stop la 0725 826 668 (0SALVAMONT). 112 merge și prin rețeaua altui operator. Spune traseul, marcajul, ultimul loc cunoscut, câți sunteți, cine e rănit și cum e vremea.
 - titlu: Dă coordonatele
   text: Citește-le din aplicația de hărți sau din „Apel 112”.
 - titlu: Fără semnal
@@ -24,5 +24,11 @@ greseli:
 - Pleci toți după ajutor și lași rănitul singur.
 - Consumi bateria cu alte apeluri.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Mediafax – Recomandările Salvamont România
+  url: https://www.mediafax.ro/social/recomandari-pentru-turistul-montan-de-la-salvamont-romania-sfaturile-pe-care-sa-le-urmezi-23758369/amp
+  limba: ro
+- nume: Alba24 – Accident montan, ce faci
+  url: https://alba24.ro/peste-120-de-persoane-salvate-de-pe-munte-in-ultimele-24-de-ore-cum-se-acorda-prim-ajutor-in-caz-de-accident-montan-1117210.html
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Dacă sunteți cel puțin trei și nu e semnal, unul rămâne cu rănitul, iar altul pleacă cu un bilet: locul, ora și starea lui.'

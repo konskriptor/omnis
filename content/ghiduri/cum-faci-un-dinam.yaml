@@ -26,5 +26,8 @@ greseli:
 - Magneții ating cutia și se freacă.
 - Nu cureți emailul și nu face contact.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Science Buddies – Generator simplu
+  url: https://www.sciencebuddies.org/science-fair-projects/project_ideas/Elec_p034.shtml?from=Home
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Mai ușor: ia un motoraș de jucărie, învârte-i axul și leagă un LED. Orice motoraș cu magneți e și dinam.'

@@ -17,12 +17,18 @@ pasi:
 - titlu: Culege-l
   text: Rupe știuletele în jos și răsucește. Curăță-l de pănuși.
 - titlu: Usucă
-  text: Știuleții în pătul aerisit. Boabele se păstrează sub 14% umiditate.
+  text: Știuleții în pătul aerisit. Boabele se păstrează la cel mult 13% umiditate.
 - titlu: Depozitează
   text: Loc răcoros, uscat, în vase închise sau saci pe paleți, ferit de șoareci. Verifică lunar.
 greseli:
 - Pui boabe umede în saci de plastic.
 - Lași grâul copt în ploaie. Încolțește în spic.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: SARE – Cereale pe suprafețe mici
+  url: https://projects.sare.org/media/pdf/G/r/a/Grain-Handbook-2.pdf
+  limba: en
+- nume: NC State – Când recoltezi cerealele
+  url: https://ocr.lib.ncsu.edu/ocr/ua/ua102_200-001-bx0004-001-011/ua102_200-001-bx0004-001-011.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Test simplu de umezeală: pune boabe și sare uscată într-un borcan închis, câteva ore. Dacă sarea se lipește de sticlă, sunt prea umede.'

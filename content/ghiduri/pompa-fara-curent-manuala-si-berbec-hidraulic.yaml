@@ -24,7 +24,13 @@ greseli:
 - Folosești furtun moale la alimentare. Înghite șocul și nu pompează.
 - Lași camera fără aer și bate până se rupe.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Clemson – Berbec hidraulic din PVC
+  url: https://lgpress.clemson.edu/publication/homemade-hydraulic-ram-pump-for-livestock-water/
+  limba: en
+- nume: NC State – Pompe cu berbec hidraulic
+  url: https://content.ces.ncsu.edu/hydraulic-ram-pumps
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu ai cădere de apă? O pompă solară mică face același lucru, cu un panou.
 maimult:
 - nume: Low-tech Lab, tutoriale pas cu pas

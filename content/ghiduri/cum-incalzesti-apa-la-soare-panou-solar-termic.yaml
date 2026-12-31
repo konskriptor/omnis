@@ -28,7 +28,13 @@ greseli:
 - Pui rezervorul pe un acoperiș care nu a fost verificat.
 - Bei apa din furtun.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Departamentul Energiei SUA – Apă caldă solară
+  url: https://www.energy.gov/energysaver/solar-water-heaters
+  limba: en
+- nume: ENERGY STAR – Cum lucrează panourile
+  url: https://www.energystar.gov/products/solar_water_heaters/how-it-works
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Un sac negru de duș pentru camping, de 20 de litri, face același lucru pentru câțiva zeci de lei.
 maimult:
 - nume: Low-tech Lab, tutoriale pas cu pas

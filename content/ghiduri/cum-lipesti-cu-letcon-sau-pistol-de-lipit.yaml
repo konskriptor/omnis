@@ -27,5 +27,11 @@ greseli:
 - Topești aliajul pe vârf și îl pui pe piesa rece.
 - Ții prea mult și desprinzi pista de pe placă.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: SparkFun – Cum lipești
+  url: https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all
+  limba: en
+- nume: Universitatea Louisiana – Tehnica lipirii
+  url: https://laspace.lsu.edu/laaces/wp-content/uploads/2025/08/02.04-Soldering-Techniques.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Pistolul de lipit e bun la fire groase. Pentru plăci electronice folosește letcon cu vârf subțire și temperatură reglabilă.

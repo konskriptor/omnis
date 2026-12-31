@@ -24,5 +24,10 @@ greseli:
 - Folosești șurubelnița ca levier și înțepi camera.
 - Montezi cauciucul invers. Săgeata arată sensul de mers.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Primăria Portland – Pana la bicicletă
+  url: https://www.portland.gov/zh-hans/media/39278/download
+  limba: en
+- nume: Park Tool – Roți, cauciucuri și camere
+  url: https://www.parktool.com/blog/repair-help?area%5B%5D=60
+  limba: en
 planb: 'Pe drum, fără cameră: găsește gaura, curăț-o, lipește peticul. Dacă nu ai nimic, leagă camera strâns în nod la gaură și mergi încet.'

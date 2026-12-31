@@ -23,5 +23,11 @@ greseli:
 - Speli legumele înainte de depozitare.
 - Pui cartofii lângă ceapă.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Minnesota – Recoltat și păstrat
+  url: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/harvesting-and-storing-home-garden-vegetables
+  limba: en
+- nume: Universitatea Purdue – Când culegi legumele
+  url: https://www.purdue.edu/hla/sites/yardandgarden/harvesting-and-storing-garden-vegetables/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără pivniță: o ladă izolată cu polistiren, pe balcon. Verifică să nu înghețe.'

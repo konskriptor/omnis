@@ -27,5 +27,8 @@ greseli:
 - Rulezi pe un card SD ieftin. Moare după luni de scriere.
 - Cumperi aparate care merg doar prin cloudul producătorului.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Raspberry.tips – Home Assistant prin tunel
+  url: https://raspberry.tips/?p=10362
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Vrei doar să încerci? Rulează-l într-o mașină virtuală și mută-l mai târziu printr-o copie de siguranță.

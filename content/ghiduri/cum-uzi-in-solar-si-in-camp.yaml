@@ -10,7 +10,7 @@ pasi:
 - titlu: Udă adânc
   text: Mai bine de două ori pe săptămână mult, decât zilnic puțin. Rădăcinile coboară.
 - titlu: În solar
-  text: Bandă de picurare, 30-60 de minute, după sol. Nisipul cere des și puțin, lutul rar și mult.
+  text: Bandă de picurare, 30-60 de minute, după sol. O roșie mare bea cam 2 litri pe zi. Nisipul cere des și puțin, lutul rar și mult.
 - titlu: În câmp
   text: Pe brazde sau prin picurare. Aspersia pierde multă apă la soare și vânt.
 - titlu: Cât
@@ -21,5 +21,8 @@ greseli:
 - Uzi cu apă foarte rece de puț, la prânz.
 - Uzi neregulat. Roșiile crapă și fac vârf negru.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Missouri – Udatul în solar
+  url: https://extension.missouri.edu/publications/g6462
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Fără bandă de picurare: sticlă de plastic cu găuri mici în capac, îngropată cu gâtul în jos lângă plantă.'
