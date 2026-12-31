@@ -29,6 +29,10 @@ docker compose --profile arhive up -d
 
 Arhivele stau în `../arhive`, în afara proiectului. Lista lor este în `content/arhive.tsv`. Portul 3401 este doar pentru rețeaua locală: unele colecții și filme nu au licența verificată pentru publicare.
 
+## Asistentul de căutare
+
+Pornește dacă `OLLAMA_URL` este completat în `.env`. Traduce întrebarea în cuvinte de căutare, caută în ghiduri și în Kiwix, apoi rezumă ce a găsit, cu surse. Răspunde doar în rețeaua locală.
+
 ## Ce nu ajunge pe GitHub
 
 Fișierul `.env`, propunerile primite (`date/`) și arhivele `.zim`.

@@ -14,6 +14,10 @@ services:
       OPERATOR: ${OPERATOR:-Aurelian (Bobi)}
       CONTACT_EMAIL: ${CONTACT_EMAIL:-}
       TZ: Europe/Bucharest
+      # asistentul de cautare; fara OLLAMA_URL ramane oprit
+      OLLAMA_URL: ${OLLAMA_URL:-}
+      OMNIS_MODEL: ${OMNIS_MODEL:-gemma4:e2b-it-qat}
+      KIWIX_URL: http://kiwix:8080
     volumes:
       # ghidurile stau in afara containerului: le modifici fara sa reconstruiesti site-ul
       - ./content:/app/content:ro

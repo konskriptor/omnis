@@ -19,6 +19,7 @@ export default function Confidentialitate() {
       </table></div>
       <h2>Cine mai vede datele</h2>
       <p>Site-ul rulează pe serverul nostru, iar propunerile se păstrează acolo. Când îl accesezi prin internet, conexiunea trece prin Cloudflare, care prelucrează adresa IP și date tehnice pentru livrarea și protecția site-ului. Unele pot ajunge în afara Uniunii Europene. Nu vindem și nu dăm datele altora în scop publicitar.</p>
+      <p>Asistentul funcționează doar în rețeaua locală. Întrebările merg la serverul nostru de AI, iar OMNIS nu le salvează.</p>
       <h2>Cookie-uri</h2>
       <p>OMNIS nu pune cookie-uri. Fonturile și imaginile se încarcă de pe serverul nostru. Cloudflare poate folosi un cookie strict necesar pentru securitate, iar biblioteca offline, disponibilă doar în rețeaua locală, ține minte limba aleasă.</p>
       <h2>Linkuri și coduri QR</h2>

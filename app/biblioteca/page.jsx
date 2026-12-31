@@ -3,7 +3,7 @@ import { arhive, adresaLocala } from '@/lib/arhive';
 export const metadata = { title: 'Biblioteca offline', robots: { index: false } };
 const gb = (mb) => (mb >= 1000 ? (mb / 1000).toFixed(1).replace('.', ',') + ' GB' : mb + ' MB');
 export default async function Biblioteca() {
-  const baza = adresaLocala((await headers()).get('host'));
+  const h = await headers(), baza = h.get('cf-connecting-ip') ? null : adresaLocala(h.get('host'));
   const toate = await arhive(), am = toate.filter((a) => a.gata).length;
   return (
     <section className="banda sus">

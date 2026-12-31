@@ -2,7 +2,9 @@ import '@fontsource-variable/sora';
 import '@fontsource-variable/manrope';
 import './globals.css';
 import Link from 'next/link';
+import { headers } from 'next/headers';
 import { Phone } from 'lucide-react';
+import { adresaLocala } from '@/lib/arhive';
 
 export const metadata = {
   title: { default: 'OMNIS – Tot ce ai nevoie să știi', template: '%s – OMNIS' },
@@ -11,7 +13,9 @@ export const metadata = {
 export const viewport = { themeColor: '#06123a', width: 'device-width', initialScale: 1 };
 export const dynamic = 'force-dynamic';
 
-export default function Layout({ children }) {
+export default async function Layout({ children }) {
+  // asistentul si biblioteca exista doar in reteaua locala, deci nu le aratam pe internet
+  const h = await headers(), local = !h.get('cf-connecting-ip') && adresaLocala(h.get('host'));
   return (
     <html lang="ro">
       <body>
@@ -21,7 +25,7 @@ export default function Layout({ children }) {
             <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M16 1 31 16 16 31 1 16Z" fill="#1f5eff" /><path d="M16 1 31 16H1Z" fill="#5a8bff" /><circle cx="16" cy="16" r="5.5" fill="#06123a" /><circle cx="16" cy="16" r="2.5" fill="#4de8ff" /></svg>
             OMNIS
           </Link>
-          <nav aria-label="Principal"><Link href="/#categorii">Categorii</Link><Link href="/cauta">Toate ghidurile</Link><Link href="/biblioteca">Biblioteca</Link></nav>
+          <nav aria-label="Principal"><Link href="/#categorii">Categorii</Link><Link href="/cauta">Toate ghidurile</Link>{local && <><Link href="/biblioteca">Biblioteca</Link><Link href="/asistent">Asistent</Link></>}</nav>
           <a className="urgenta" href="tel:112"><Phone size={18} aria-hidden="true" />Urgență: 112</a>
         </header>
         <main id="continut">{children}</main>
@@ -35,7 +39,7 @@ export default function Layout({ children }) {
               <Link href="/despre">Despre proiect</Link>
               <Link href="/contact">Contact / Propune un subiect</Link>
               <Link href="/confidentialitate">Politica de confidențialitate</Link>
-              <Link href="/biblioteca">Biblioteca offline</Link>
+              {local && <><Link href="/biblioteca">Biblioteca offline</Link><Link href="/asistent">Asistent de căutare</Link></>}
             </nav>
           </div>
           <p className="copy"><span>© 2026 Omnis • Fără reclame, mereu.</span><span>Construit de Aurelian (Bobi).</span></p>
