@@ -4,7 +4,7 @@ stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Nu folosi baterii litiu scoase din aparate. Scurtcircuitate, iau foc.
-- Bateriile rotunde mici se țin departe de copii. Înghițite, pot ucide.
+- Bateriile rotunde mici se țin departe de copii. Înghițite, pot ucide. Dacă bănuiești că un copil a înghițit una, sună imediat la 112, nu aștepta simptome.
 materiale:
 - Suport cu două baterii AA, 3 V
 - LED alb de 5 mm și rezistență de 22-47 ohmi
@@ -26,5 +26,11 @@ greseli:
 - Pui LED-ul invers.
 - Sari peste rezistență la baterii mai puternice și îl arzi.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea West Virginia – Lanternă făcută de copii
+  url: https://extension.wvu.edu/youth-family/youth-family-learning-activities/diy-flashlight
+  limba: en
+- nume: Comisia SUA pentru siguranța produselor – Bateriile rotunde
+  url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Varianta de un minut: LED-ul prins direct pe o baterie rotundă de 3 V, cu bandă. Doar sub supravegherea unui adult.'

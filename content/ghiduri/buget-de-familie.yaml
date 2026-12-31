@@ -15,7 +15,7 @@ pasi:
 - titlu: Compară
   text: Dacă ieși pe minus, taie întâi abonamentele nefolosite și comisioanele.
 - titlu: Împarte
-  text: 'Un punct de plecare: jumătate nevoi, o treime dorințe, restul economii și datorii. Adaptează la voi.'
+  text: 'Un punct de plecare: 50% nevoi, 30% dorințe, 20% economii și datorii. E un reper, nu o obligație: la venituri mici, nevoile iau mai mult.'
 - titlu: Fondul de urgență
   text: Întâi o lună de cheltuieli, apoi 3-6, într-un cont separat.
 - titlu: Automatizează
@@ -26,5 +26,11 @@ greseli:
 - Faci un buget perfect și nerealist.
 - Uiți cheltuielile de o dată pe an.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Financiarul – Cinci pași pentru buget
+  url: https://financiarul.ro/actualitate/cum-organizezi-banii-salariul-5-pasi/
+  limba: ro
+- nume: Economica.net – Școala de bani BCR, bugetul personal
+  url: https://www.economica.net/?p=154533
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Nu-ți plac tabelele? Metoda plicurilor: scoți banii pe mâncare și ieșiri și îi împarți în plicuri pe săptămâni.'

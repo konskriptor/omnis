@@ -28,5 +28,11 @@ greseli:
 - Lași distanțe mari între scânduri. Se strică salteaua.
 - Uiți că patul trebuie să treacă pe ușă. Fă-l demontabil.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Kreg – Plan de pat
+  url: https://learn.kregtool.com/plans/easy-full-platform-bed/
+  limba: en
+- nume: Ana White – Pat cu platformă, toate mărimile
+  url: https://www.ana-white.com/node/46531
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Mai simplu: cumpără un cadru metalic și fă doar tăblia.'

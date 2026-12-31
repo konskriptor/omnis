@@ -20,7 +20,13 @@ pasi:
 - titlu: Unde le vezi
   text: Muzeul ASTRA din Sibiu, Muzeul Satului și Muzeul Țăranului Român din București, târgurile de meșteri.
 greseli:
-- Cumperi „tradițional” făcut la mașină. Întreabă meșterul cum lucrează.
+- Cumperi „tradițional” făcut la mașină. Directorul Muzeului ASTRA spunea că 80% din marfa de la standurile de pe drumul Horezului e adusă din China. Cumpără din atelier și întreabă meșterul cum lucrează.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: UNESCO – Ceramica de Horezu
+  url: https://ich.unesco.org/en/RL/horezu-ceramics-00610
+  limba: en
+- nume: G4Media – Directorul Muzeului ASTRA despre marfa de la Horezu
+  url: https://www.g4media.ro/directorul-muzeului-astra-daca-mergeti-in-horezu-o-sa-ramaneti-surprinsi-sa-vedeti-ca-80-din-marfa-expusa-la-standurile-de-pe-marginea-drumului-este-adusa-din-china.html
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Ai un bunic meșter? Filmează-l lucrând și notează cuvintele pe care le folosește. Asta e deja salvare.

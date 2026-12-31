@@ -3,6 +3,7 @@ timp: o oră
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
+- Dacă pui un electromagnet în loc de buzzer, ține tasta apăsată doar câteva secunde. Firul se încinge.
 - Folosește doar baterii. Nu lega nimic la priză.
 materiale:
 - Baterie de 4,5 V sau trei baterii AA cu suport
@@ -26,5 +27,8 @@ greseli:
 - Pui buzzerul invers. Are plus și minus.
 - Lași tasta apăsată și golești bateria.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Science North – Telegraf făcut la școală
+  url: https://schools.sciencenorth.ca/sites/default/files/inline-files/Terrific-Telegraphs-Assembly-Instructions.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu sună? Verifică pe rând bateria, contactele curățate de izolație și pionezele vopsite, care nu conduc.

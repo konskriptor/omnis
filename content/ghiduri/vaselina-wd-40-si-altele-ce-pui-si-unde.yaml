@@ -1,4 +1,4 @@
-rezumat: Sprayul degripant curăță și desface. Nu ține loc de unsoare. Pentru uns, alegi după piesă.
+rezumat: Sprayul degripant curăță și desface. Unge puțin, dar nu ține loc de unsoare. Pentru uns, alegi după piesă.
 timp: 10 minute
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
@@ -7,9 +7,9 @@ pericole:
 - Nu pune ulei sau vaselină pe frâne și nici pe echipamente de oxigen.
 pasi:
 - titlu: Spray degripant, tip WD-40
-  text: Șuruburi ruginite, umezeală, urme de adeziv. Se evaporă repede, deci nu e lubrifiant de durată.
+  text: Șuruburi ruginite, umezeală, urme de adeziv. Lasă un strat subțire de ulei, care nu ține mult la piese care lucrează.
 - titlu: Vaselină cu litiu
-  text: Balamale de poartă, rulmenți, șine metalice. Rămâne pe loc, dar adună praf.
+  text: 'Balamale de poartă, rulmenți, șine metalice. Rămâne pe loc, dar adună praf. Nu pe cauciuc: pe unele tipuri le strică în timp.'
 - titlu: Spray siliconic
   text: Garnituri de cauciuc, chedere, plastic, sertare. Nu atacă cauciucul.
 - titlu: Grafit sau PTFE uscat
@@ -24,5 +24,11 @@ greseli:
 - Pui lubrifiant nou peste mizerie veche. Curăță întâi.
 - Pui prea mult.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: WD-40 – Întrebări frecvente
+  url: https://wd40.com.au/faqs
+  limba: en
+- nume: SlashGear – Unde se pune vaselina albă cu litiu
+  url: https://www.slashgear.com/2310640/wd-40-white-lithium-grease-spray-uses/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Scârțâie o balama din casă și n-ai nimic? Scoate bolțul și freacă-l cu puțină ceară de lumânare.

@@ -26,5 +26,11 @@ greseli:
 - Pleci cu bocanci noi pe un traseu lung.
 - Porți blugi. Uzi, sunt reci și grei.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Serviciul Parcurilor Naționale SUA – Cele zece lucruri esențiale
+  url: https://www.nps.gov/articles/10essentials.htm
+  limba: en
+- nume: Washington Trails Association – Ce pui în rucsac
+  url: https://www.wta.org/go-outside/new-to-hiking/hiking-101-1/hiking-101-part-2-selecting-clothing-and-gear
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Buget mic? Cumpără întâi bocanci buni și geacă de ploaie. Restul îl completezi din ce ai.

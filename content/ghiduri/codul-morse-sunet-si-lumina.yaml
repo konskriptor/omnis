@@ -22,7 +22,10 @@ greseli:
 - Faci liniile și punctele aproape la fel de lungi.
 - Nu lași pauză între litere.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Uniunea Internațională a Telecomunicațiilor – Codul Morse internațional
+  url: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-0-200405-S!!PDF-E.pdf
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 imagine:
   fisier: comunicatii/morse.svg
   alt: Alfabetul Morse, litere și cifre cu puncte și linii

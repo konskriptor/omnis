@@ -24,7 +24,13 @@ pasi:
   text: Mișcări scurte și ritmice.
 greseli:
 - Montezi supapele invers. Săgeata arată încotro merge apa.
-- Aștepți să tragă de la 10 metri. Orice pompă prin aspirație se oprește în practică la 7-8 metri.
+- Aștepți să tragă de la 10 metri. Prin aspirație, o pompă bună ajunge cam la 6,5-7 metri, iar una făcută acasă la mai puțin.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Institutul Indian de Știință – Pompe de mână și limita de aspirație
+  url: https://wgbis.ces.iisc.ac.in/energy/water/paper/drinkingwater/wellsconstruction/appendix7.html
+  limba: en
+- nume: Low-tech Lab – Pompă manuală verticală
+  url: https://wiki.lowtechlab.org/wiki/Pompe_manuelle_(verticale)/en
+  limba: fr
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Pentru butoi, un furtun plin cu apă, cu un capăt mai jos decât nivelul din butoi, curge singur.

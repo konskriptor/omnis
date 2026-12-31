@@ -29,7 +29,13 @@ greseli:
 - Uiți cablul de alimentare al procesorului.
 - Pui memoria pe jumătate.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Tom's Hardware – Cum construiești un PC
+  url: https://www.tomshardware.com/how-to/build-a-pc
+  limba: en
+- nume: Intel – Cum asamblezi un PC
+  url: https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu pornește? Scoate tot în afară de procesor, răcire și un modul de memorie. Adaugă apoi piesele pe rând.
 maimult:
 - nume: iFixit, ghiduri de reparații cu poze

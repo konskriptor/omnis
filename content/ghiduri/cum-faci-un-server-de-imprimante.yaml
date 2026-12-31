@@ -26,5 +26,11 @@ greseli:
 - Uiți să deschizi portul 631 în firewallul serverului, doar pentru rețeaua locală.
 - Folosești un cablu USB lung și slab.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Raspberry Pi – Printare de acasă cu CUPS
+  url: https://www.raspberrypi.com/news/printing-at-home-from-your-raspberry-pi/
+  limba: en
+- nume: Tom's Hardware – Server de imprimante pe Raspberry Pi
+  url: https://www.tomshardware.com/how-to/raspberry-pi-print-server
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Imprimanta are deja rețea? Nu-ți trebuie server. Rezervă-i IP-ul și adaug-o direct pe fiecare stație.

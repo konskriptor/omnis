@@ -3,7 +3,7 @@ timp: 5 minute
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 materiale:
-- Furtun nou cu garnituri, cârpă, bandă de teflon
+- Furtun nou cu garnituri, cârpă
 pasi:
 - titlu: Oprește apa la baterie
   text: Nu trebuie oprită din casă.
@@ -12,7 +12,7 @@ pasi:
 - titlu: Curăță filetul
   text: Calcarul iese cu oțet și o periuță.
 - titlu: Pune garniturile
-  text: Câte una la fiecare capăt. Fără ele curge.
+  text: Câte una la fiecare capăt. Fără ele curge. Dacă ai garnitură, nu mai trebuie bandă de teflon.
 - titlu: Strânge cu mâna
   text: Capătul conic la pară, cel cu piuliță la baterie.
 - titlu: Probează
@@ -21,5 +21,8 @@ greseli:
 - Strângi cu cleștele direct pe crom și îl zgârii.
 - Uiți garnitura veche lipită în baterie.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Delta Faucet – Schimbarea parei și a furtunului
+  url: https://www.deltafaucet.com/il/home-improvement-101/how-replace-shower-head
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Para picură sau împroașcă? Ține-o o noapte în oțet amestecat cu apă, jumătate-jumătate.

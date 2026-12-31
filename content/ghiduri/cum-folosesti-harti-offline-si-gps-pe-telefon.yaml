@@ -22,5 +22,14 @@ greseli:
 - Descarci doar traseul, nu și zona din jur.
 - Pleci cu 40% baterie.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Google – Hărți offline în Google Maps
+  url: https://support.google.com/maps/answer/6291838?hl=en
+  limba: en
+- nume: Organic Maps – Hărți offline pentru drumeție
+  url: https://organicmaps.app/
+  limba: en
+- nume: onX – GPS fără semnal
+  url: https://www.onxmaps.com/insights/best-offline-maps-app
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Fără hartă descărcată, aplicațiile de busolă și de coordonate tot îți arată poziția. Spune-o la telefon salvatorilor.

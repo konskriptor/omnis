@@ -27,5 +27,11 @@ greseli:
 - Încarci poze de 8 MB. Micșorează-le întâi.
 - Lași site-ul neactualizat un an.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: WordPress.org – Cerințe
+  url: https://wordpress.org/about/requirements/
+  limba: en
+- nume: 'WordPress.org – Ghiduri tehnice: instalare, întreținere, securitate'
+  url: https://wordpress.org/documentation/technical-guides/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Îți trebuie doar o pagină cu date de contact? O pagină statică simplă e mai rapidă și nu se sparge.
