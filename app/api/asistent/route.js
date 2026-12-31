@@ -1,4 +1,4 @@
-import { cautaArhive, cautaGhiduri, configurat, cuvinteEngleza, eUrgenta, rezuma } from '@/lib/asistent';
+import { cautaArhive, cautaGhiduri, configurat, cuvinteEngleza, dinGhid, eUrgenta, rezuma } from '@/lib/asistent';
 import { adresaLocala } from '@/lib/arhive';
 
 let lucreaza = false;
@@ -20,11 +20,13 @@ export async function POST(req) {
       try {
         const ghiduri = (await cautaGhiduri(q)).map((g, i) => ({ ...g, nr: i + 1 }));
         trimite({ tip: 'ghiduri', ghiduri });
+        const extras = await dinGhid(q, ghiduri);
+        if (extras) trimite({ tip: 'extras', extras });
         let cuv = [], pagini = [];
-        try { cuv = await cuvinteEngleza(q, stop.signal); } catch (e) { console.error('asistent, AI:', e.message); trimite({ tip: 'eroare', mesaj: 'Serverul de AI nu răspunde. Mai jos ai ce am găsit direct în OMNIS.' }); return; }
+        try { cuv = await cuvinteEngleza(q, stop.signal); } catch (e) { console.error('asistent, AI:', e.message); trimite({ tip: 'eroare', mesaj: 'Serverul de AI nu răspunde, așa că am căutat doar în ghiduri.' }); return; }
         try { pagini = (await cautaArhive(cuv, stop.signal)).map((p, i) => ({ ...p, nr: ghiduri.length + i + 1 })); } catch (e) { console.error('asistent, Kiwix:', e.message); trimite({ tip: 'aviz', mesaj: 'Biblioteca offline nu răspunde acum, așa că am căutat doar în ghiduri.' }); }
         trimite({ tip: 'pagini', cuvinte: cuv.join(' '), pagini });
-        trimite({ tip: 'raspuns', text: await rezuma(q, ghiduri, pagini, stop.signal) });
+        if (!extras) trimite({ tip: 'raspuns', text: await rezuma(q, pagini, stop.signal) });
       } catch (e) {
         if (!stop.signal.aborted) { console.error('asistent:', e.message); trimite({ tip: 'eroare', mesaj: 'Nu am putut scrie răspunsul. Folosește linkurile găsite.' }); }
       } finally { lucreaza = false; try { c.close(); } catch { /* deja inchis */ } }

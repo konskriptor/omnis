@@ -1,0 +1,50 @@
+rezumat: Oprești curentul și apa, vezi de unde pornește balta, apoi verifici furtunurile, ușa, sertarul și filtrul.
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 31 decembrie 2026
+pericole:
+- Nu atinge mașina și nu călca în baltă cât e în priză. Oprește întâi siguranța din tablou, cu mâinile uscate.
+- Apa din mașină poate fi fierbinte. Lasă-o să se răcească înainte să deschizi filtrul.
+materiale:
+- Lighean, prosoape, lanternă, cârpă
+- Garnituri noi pentru furtunul de alimentare
+pasi:
+- titlu: Oprește tot
+  text: Siguranța din tablou, apoi scoate ștecherul. Închide robinetul mașinii.
+- titlu: Vezi de unde pornește
+  text: Usucă podeaua. Uită-te în spate, sub ușă, la sertar și jos la filtru. Locul bălții îți arată vinovatul.
+- titlu: În spate, la umplere
+  text: Furtunul de alimentare. Caută crăpături, schimbă garniturile și strânge-l cu mâna.
+- titlu: În spate, la golire
+  text: Furtunul de scurgere e slăbit, crăpat sau scurgerea casei e înfundată și apa se întoarce.
+- titlu: În față, la ușă
+  text: Șterge garnitura de scame, păr și detergent. Caută rupturi. Vezi să nu fie prinsă o rufă.
+- titlu: La sertar
+  text: 'Scoate-l și spală-l. Pune mai puțin detergent: spuma multă iese pe afară.'
+- titlu: Jos, la filtru
+  text: Pune ligheanul, golește apa, curăță filtrul și strânge-l bine la loc.
+- titlu: Probează
+  text: Totul uscat, apoi pornește un program scurt fără rufe și stai lângă mașină până la final.
+greseli:
+- O pornești din nou „să vezi dacă mai curge”, fără să fi verificat nimic.
+- Lași filtrul strâns pe jumătate după curățare.
+intrebari:
+- i: Pot să o folosesc până vine depanatorul?
+  r: Nu. Apa ajunsă la partea electrică poate curenta.
+- i: A ajuns apa la vecini.
+  r: Închide apa, anunță-i imediat și fă poze pentru asigurare.
+surse:
+- nume: Bosch – Mașina de spălat curge
+  url: https://bosch-home.com/us/owner-support/get-support/washing-machine-leaking
+  limba: en
+- nume: AEG – Cauze și soluții
+  url: https://support.aeg.co.uk/support-articles/article/washing-machine-is-leaking-water
+  limba: en
+- nume: LG – Ce verifici când curge
+  url: https://www.lg.com/ae/support/product-help/CT20076045-20154502875273
+  limba: en
+- nume: Beko – Ce verifici când mașina curge
+  url: https://www.beko.com/ro-ro/blog/cum-sa/masina-de-spalat-curge-ce-ar-trebui-sa-verifici
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Curge de sub mijloc și toate cele de mai sus sunt bune? Poate fi pompa, un furtun din interior sau garnitura cuvei. Las-o oprită, cu robinetul închis, și cheamă un depanator.
