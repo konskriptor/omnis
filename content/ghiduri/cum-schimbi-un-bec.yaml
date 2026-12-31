@@ -18,11 +18,19 @@ pasi:
   text: Pe dulie scrie puterea maximă. LED-urile consumă mult mai puțin.
 - titlu: Înșurubează
   text: Spre dreapta, până se oprește, fără forță. Aprinde.
+- titlu: S-a spart un bec economic
+  text: Conține puțin mercur. Scoate oamenii și animalele, aerisește 5-10 minute, adună cioburile cu carton și bandă, nu cu aspiratorul.
 - titlu: Aruncă-l corect
   text: LED-urile și becurile economice merg la colectare specială.
 greseli:
 - Pui bec obișnuit la un întrerupător cu variator. Trebuie să scrie „dimabil”.
 - Pui bec de interior în baie sau afară.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: EPA – Becul economic spart
+  url: https://www.epa.gov/cflcleanup
+  limba: en
+- nume: HomeServe – Cum schimbi un bec
+  url: https://www.homeserve.com/blog/how-to/change-lightbublb
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Becul s-a spart în dulie? Siguranța oprită, mănuși, și rotește soclul cu un clește cu vârf lung.

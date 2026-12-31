@@ -3,7 +3,8 @@ timp: o zi
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
-- Ochelari, mască de praf și mănuși. Nu folosi mănuși largi la mașini cu disc.
+- Ochelari și mască cu filtru de particule (FFP2 sau mai bună), nu doar o mască simplă de praf. Nu folosi mănuși largi la mașini cu disc.
+- Cârpele cu ulei de in se pot aprinde singure. Usucă-le întinse, afară.
 - Verifică legea înainte să porți la tine un cuțit cu lamă fixă. În public poate fi interzis.
 materiale:
 - Lamă veche de fierăstrău sau bandă de oțel de scule, 3-4 mm
@@ -28,5 +29,11 @@ greseli:
 - Supraîncălzești oțelul. Dacă se face albastru, acolo s-a înmuiat.
 - Ascuți înainte să pui mânerul și te tai.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Kiln Frog – Primul cuțit, unelte și protecție
+  url: https://kilnfrog.com/blogs/frogblog/knife-making-for-beginners
+  limba: en
+- nume: Bladeforums – Cuțit dintr-o pilă
+  url: https://www.bladeforums.com/threads/how-to-make-a-knife-from-a-file.907667
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Mai simplu: cumpără o lamă gata făcută și fă doar mânerul.'

@@ -24,5 +24,11 @@ greseli:
 - Continui cu bitul care alunecă și termini capul.
 - Rupi extractorul în gaură. E foarte dur și greu de scos.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: iFixit – Șurub tocit
+  url: https://www.ifixit.com/Guide/How+to+Remove+a+Stripped+Screw/13213
+  limba: en
+- nume: Bob Vila – Extractorul de șuruburi
+  url: https://bobvila.com/articles/how-to-use-a-screw-extractor
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: În lemn, găurește în jurul lui cu o carotă mică și pune la loc un dop de lemn lipit.

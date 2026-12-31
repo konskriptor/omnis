@@ -4,7 +4,8 @@ stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Soda calcinată irită ochii și plămânii. Mănuși, fără praf, departe de copii.
-- Nu amesteca cu clor. Pune etichetă pe borcan.
+- Oțetul și clorul nu se întâlnesc niciodată, nici la clătire. Fac gaz toxic.
+- Nu amesteca detergentul cu clor. Pune etichetă pe borcan.
 materiale:
 - 200 g săpun de rufe ras fin
 - 200 g sodă calcinată, 100 g percarbonat de sodiu
@@ -24,5 +25,11 @@ greseli:
 - Îl folosești la lână și mătase. Soda le strică.
 - Pui mult săpun. Se depune în rufe și în mașină.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Florida – Curățenie cu produse simple
+  url: https://ask.ifas.ufl.edu/fy1449
+  limba: en
+- nume: Oregon Metro – Spălatul rufelor
+  url: https://oregonmetro.gov/tools-living/healthy-home/green-cleaning/laundry-cleaners
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Prosoapele nu mai absorb? S-a depus săpun. Spală-le o dată fierbinte, cu sodă, fără săpun.

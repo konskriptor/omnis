@@ -9,7 +9,7 @@ materiale:
 - Apă
 pasi:
 - titlu: Pregătește fibrele
-  text: Desprinde coaja de pe tulpina uscată și freac-o în palme până rămân doar fibrele. Umezește-le puțin.
+  text: Desprinde coaja de pe tulpina uscată și freac-o în palme până rămân doar fibrele. Lucrează-le uscate sau abia umede. Făcută din fibre ude, frânghia se slăbește când se usucă.
 - titlu: Îndoaie un mănunchi
   text: Prinde-l la o treime din lungime, nu la jumătate, ca firele să se termine pe rând.
 - titlu: Răsucește și înfășoară
@@ -22,5 +22,11 @@ greseli:
 - Adaugi fibre noi la ambele fire în același loc. Acolo se rupe.
 - Răsucești prea slab.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Primitive Ways – Sfoară făcută de mână
+  url: https://primitiveways.com/cordage.html
+  limba: en
+- nume: Instructables – Frânghie din plante
+  url: https://www.instructables.com/Make-rope-out-of-dead-plants----with-no-tools
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Pentru o frânghie mai groasă, îndoaie sfoara gata făcută și repetă aceeași mișcare.

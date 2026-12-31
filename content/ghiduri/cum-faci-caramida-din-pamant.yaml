@@ -10,7 +10,7 @@ materiale:
 - Prelată și apă
 pasi:
 - titlu: Testează pământul
-  text: Pune-l într-un borcan cu apă, scutură și lasă o zi. Vrei cam o treime lut și restul mai mult nisip.
+  text: Pune-l într-un borcan cu apă, scutură și lasă o zi. Vrei cel puțin jumătate nisip și cel mult o treime lut.
 - titlu: Amestecă
   text: Pământ, apă puțină și paie, călcat cu picioarele pe prelată, până devine ca o pastă tare.
 - titlu: Fă o probă
@@ -25,5 +25,11 @@ greseli:
 - Le usuci la soare puternic și crapă.
 - Folosești pământ negru, de grădină. Are resturi vegetale și putrezește.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea New Mexico – Cărămizi din pământ
+  url: https://pubs.nmsu.edu/_g/G521/index.html
+  limba: en
+- nume: Mother Earth News – Cărămizi din pământ
+  url: https://www.motherearthnews.com/sustainable-living/green-homes/making-adobe-bricks-zmaz81mazraw/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Plouă des? Fă un șopron simplu întâi. Chirpiciul moare de apă, nu de vârstă.

@@ -4,7 +4,7 @@ stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Folosește doar vârfuri boante. Nu trage spre oameni, animale sau în sus.
-- Verifică fiecare săgeată înainte. Una crăpată se rupe la plecare și intră în mână.
+- Verifică fiecare săgeată înainte. Îndoaie-o ușor și apasă crestătura din lateral. Una crăpată se rupe la plecare și intră în mână.
 materiale:
 - Bețe drepte de lemn de 8 mm, din comerț
 - Capace de cauciuc sau de plută pentru vârf
@@ -26,5 +26,14 @@ greseli:
 - Faci crestătura de-a lungul fibrei și lemnul se despică.
 - Penele sunt inegale și săgeata zboară strâmb.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Archery 360 – Săgeți din lemn în 5 pași
+  url: https://archery360.com/2019/12/18/build-wooden-arrows-in-5-steps
+  limba: en
+- nume: 3Rivers Archery – Lungimea săgeții
+  url: https://www.3riversarchery.com/blog/?p=87
+  limba: en
+- nume: Arrow Building – Verificarea săgeților
+  url: https://dvhthomas.github.io/arrow-building/modules/05-tuning-maintenance-repair/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Cele mai sigure sunt săgețile din fibră de sticlă pentru începători, de la magazinele de tir cu arcul.

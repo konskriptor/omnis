@@ -1,0 +1,56 @@
+rezumat: Alegi după grosimea lemnului, nu după putere. Echipamentul de protecție se cumpără odată cu drujba.
+timp: o oră pentru alegere și pregătire
+stare: Cere părerea unui specialist
+actualizat: 31 decembrie 2026
+pericole:
+- Ghidul e pentru tăiat lemne de foc deja căzute. Copacii în picioare îi taie un om instruit, iar în pădure și în multe localități îți trebuie aprobare.
+- 'Reculul: vârful lamei atinge ceva și drujba sare spre față într-o clipă. Nu tăia niciodată cu vârful.'
+- Nu lucra singur, pe scară, în copac sau cu drujba mai sus de umeri.
+materiale:
+- Cască cu vizieră, protecție pentru urechi, ochelari
+- Pantaloni sau jambiere anti-tăiere, mănuși, bocanci cu bombeu
+- Capră de tăiat, ulei de lanț, pilă rotundă potrivită lanțului
+pasi:
+- titlu: Alege tipul
+  text: Pe baterie sau electrică pentru crengi și lucru puțin. Pe benzină pentru multe lemne, departe de priză.
+- titlu: Alege lama
+  text: Nu mai lungă decât îți trebuie. Pentru casă ajung de obicei 30-40 cm. Una lungă e grea și mai greu de stăpânit.
+- titlu: Cere siguranțele
+  text: Frână de lanț, lanț cu recul redus, apărătoare de mână și blocaj la accelerație.
+- titlu: Verifică înainte
+  text: 'Lanț ascuțit și întins: motorul oprit, mănuși, se trage puțin de pe lamă și revine singur. Ulei plin, șuruburi strânse.'
+- titlu: Alimentează
+  text: Afară, cu motorul rece, departe de foc. Pornește la cel puțin 3 metri de canistră.
+- titlu: Pornește pe jos
+  text: Frâna trasă, drujba pe pământ, ținută bine cu mâna și piciorul. Niciodată din mână.
+- titlu: Taie
+  text: Lemnul stă pe capră, fără cuie. Ambele mâini pe mânere, picioare depărtate, corpul în lateral față de lamă.
+- titlu: Oprește
+  text: La fiecare mutare trage frâna sau oprește motorul. Așteaptă să stea lanțul.
+greseli:
+- Tai lemnul așezat pe pământ. Lanțul atinge pietre și se tocește imediat.
+- Tai de sus o creangă îndoită sub tensiune. Sare când o eliberezi.
+- Lucrezi obosit sau după ce ai băut.
+intrebari:
+- i: Lanțul fumegă sau taie strâmb.
+  r: Oprește. E tocit, prea strâns sau fără ulei.
+- i: Merge la mâna a doua?
+  r: Da, dacă frâna de lanț oprește lanțul imediat. Dacă nu, n-o cumpăra.
+surse:
+- nume: OSHA – Siguranța la drujbă
+  url: https://osha.gov/OshDoc/data_Hurricane_Facts/chain_saw_safety.pdf
+  limba: en
+- nume: Universitatea Oklahoma – Folosirea drujbei
+  url: https://extension.okstate.edu/fact-sheets/safe-use-of-chainsaws.html
+  limba: en
+- nume: Universitatea Maine – Siguranța la drujbă
+  url: https://extension.umaine.edu/publications/2353e/
+  limba: en
+- nume: Departamentul de Sănătate New York – Drujba
+  url: https://Health.NY.Gov/publications/3233.pdf
+  limba: en
+- nume: Universitatea Alabama – Echipamentul de protecție
+  url: https://www.aces.edu/blog/topics/forestry/chainsaw-safety-personal-protective-equipment/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Ai doar câteva crengi? Un fierăstrău de mână bun taie repede până la 10-15 cm și e mult mai sigur.

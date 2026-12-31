@@ -1,4 +1,5 @@
 import { cautaArhive, cautaGhiduri, configurat, cuvinteEngleza, dinGhid, eUrgenta, rezuma } from '@/lib/asistent';
+import { termeni } from '@/lib/dictionar';
 import { adresaLocala } from '@/lib/arhive';
 
 let lucreaza = false;
@@ -25,7 +26,7 @@ export async function POST(req) {
         let cuv = [], pagini = [];
         try { cuv = await cuvinteEngleza(q, stop.signal); } catch (e) { console.error('asistent, AI:', e.message); trimite({ tip: 'eroare', mesaj: 'Serverul de AI nu răspunde, așa că am căutat doar în ghiduri.' }); return; }
         try { pagini = (await cautaArhive(cuv, stop.signal)).map((p, i) => ({ ...p, nr: ghiduri.length + i + 1 })); } catch (e) { console.error('asistent, Kiwix:', e.message); trimite({ tip: 'aviz', mesaj: 'Biblioteca offline nu răspunde acum, așa că am căutat doar în ghiduri.' }); }
-        trimite({ tip: 'pagini', cuvinte: cuv.join(' '), pagini });
+        trimite({ tip: 'pagini', cuvinte: cuv.join(' '), nesigur: !termeni(q).length, pagini });
         if (!extras) trimite({ tip: 'raspuns', text: await rezuma(q, pagini, stop.signal) });
       } catch (e) {
         if (!stop.signal.aborted) { console.error('asistent:', e.message); trimite({ tip: 'eroare', mesaj: 'Nu am putut scrie răspunsul. Folosește linkurile găsite.' }); }

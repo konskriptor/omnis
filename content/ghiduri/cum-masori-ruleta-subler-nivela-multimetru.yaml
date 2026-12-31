@@ -22,5 +22,11 @@ greseli:
 - Măsori rezistența pe un circuit alimentat.
 - Lași firul roșu în mufa de amperi și apoi măsori tensiune.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Fluke – Cum folosești multimetrul
+  url: https://www.fluke.com/en-gb/learn/blog/maintenance-monitoring/how-to-use-a-multimeter-guide
+  limba: en
+- nume: SparkFun – Multimetrul, pas cu pas
+  url: https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all?print=1
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu ai șubler? Înfășoară o hârtie în jurul țevii, marchează, măsoară și împarte la 3,14.

@@ -3,6 +3,7 @@ timp: 1-2 ore
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
+- 'Ochii sunt cei mai expuși: într-un sondaj cu 173 de cioplitori, 35 aveau așchii intrate în ochi.'
 - Ochelari obligatorii, mănuși groase și pantaloni lungi. Așchiile taie ca sticla.
 - 'Lucrează afară, pe o prelată. Praful de piatră și de os e dăunător la plămâni: folosește mască.'
 materiale:
@@ -26,5 +27,8 @@ greseli:
 - Lovești fără ochelari.
 - Forțezi lama în lateral. Piatra e tare, dar se rupe.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Kent – Accidente la cioplitul silexului
+  url: https://www.kent.edu/node/981743
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Un ciob de sticlă înfășurat la un capăt în cârpă taie la fel, dacă ești atent.

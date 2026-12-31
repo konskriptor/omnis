@@ -11,9 +11,9 @@ pasi:
 - titlu: Grăsime
   text: Detergent de vase, 15 minute, apoi spălat la temperatura maximă de pe etichetă.
 - titlu: Sânge
-  text: Apă rece și săpun. Apoi apă oxigenată de 3%, doar pe alb.
+  text: Ține în apă rece 30 de minute, apoi freacă cu detergent. La urmă, apă oxigenată de 3%, doar pe alb.
 - titlu: Vin roșu, cafea, ceai
-  text: Absoarbe, apă rece, apoi percarbonat dizolvat în apă călduță, pe bumbac.
+  text: 'Absoarbe, apă rece, apoi detergent, nu săpun: săpunul fixează petele acestea. La urmă, percarbonat dizolvat în apă călduță, pe bumbac.'
 - titlu: Iarbă
   text: Alcool sanitar, tamponat, apoi detergent cu enzime.
 - titlu: Cerneală, pix
@@ -26,5 +26,11 @@ greseli:
 - Torni sare pe vin și aștepți minuni. Absorbe puțin și poate decolora.
 - Folosești înălbitor pe lână și mătase.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Universitatea Iowa – Scoaterea petelor
+  url: https://blogs.extension.iastate.edu/answerline/tag/stains/
+  limba: en
+- nume: Universitatea Mississippi – Pete greu de scos
+  url: https://extension.msstate.edu/blog/how-remove-pesky-stains
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Haină scumpă sau eticheta spune „curățare chimică”? Absoarbe, nu uda, și du-o la curățătorie.

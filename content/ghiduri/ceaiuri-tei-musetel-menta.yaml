@@ -4,6 +4,7 @@ stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Ceaiurile nu înlocuiesc tratamentul. Dacă iei medicamente, ești gravidă sau e pentru un copil, întreabă farmacistul.
+- Mușețelul poate interacționa cu anticoagulante (warfarină), sedative și pilule contraceptive. Menta poate înrăutăți refluxul.
 - Cine e alergic la ambrozie sau margarete poate reacționa la mușețel.
 pasi:
 - titlu: Tei
@@ -24,5 +25,11 @@ greseli:
 - Usuci la soare. Pierzi aroma.
 - Pui pe ochi ceai făcut acasă. Nu e steril.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: NCCIH – Mușețelul, siguranță
+  url: https://www.nccih.nih.gov/health/chamomile
+  limba: en
+- nume: Universitatea Western Washington – Ceaiuri, contraindicații
+  url: https://wwura.wwu.edu/plant-products-herbal-teas-contraindications-use
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu ai unde usca? Congelează menta tocată în cuburi de gheață.

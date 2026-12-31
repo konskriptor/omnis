@@ -4,6 +4,7 @@ stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
 - Un cap prost fixat zboară. Verifică-l înainte de fiecare folosire.
+- Cârpele cu ulei de in se pot aprinde singure. Usucă-le întinse, afară.
 - Forjarea cere atelier, echipament și instruire. Nu o improviza.
 materiale:
 - Cap de topor vechi sau nou
@@ -26,5 +27,11 @@ greseli:
 - Folosești lemn ud. Se strânge și capul se mișcă.
 - Pui capul în apă ca să se umfle lemnul. Ține doar o zi.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: Serviciul Forestier SUA – Manualul toporului
+  url: https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm99232823/page03.htm
+  limba: en
+- nume: Appalachian Trail – Montarea cozii
+  url: https://appalachiantrail.org/the-register/flashback-hanging-up-the-axe/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Cozi gata făcute se găsesc la orice magazin de fierărie. Ia capul cu tine la măsurat.

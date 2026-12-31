@@ -3,7 +3,8 @@ timp: o jumătate de zi
 stare: Netestat de noi
 actualizat: 31 decembrie 2026
 pericole:
-- Ai nevoie de permis de pescuit și uneori de autorizația apei. Verifică perioada de prohibiție și mărimile minime.
+- Ai nevoie de permis de pescuit și uneori de autorizația apei. Verifică și mărimile minime.
+- În prohibiție nu pescuiești deloc. În 2026 a fost 9 aprilie - 7 iunie, iar unele specii au perioade proprii. Verifică în fiecare an pe anpa.ro.
 - Nu pescui sub linii electrice. Lansetele din carbon conduc curentul.
 materiale:
 - Lansetă de 3-4 metri cu mulinetă și fir de 0,18-0,20
@@ -26,5 +27,11 @@ greseli:
 - Faci zgomot și umbră pe mal.
 - Folosești cârlig prea mare.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: ANPA – Ordinul prohibiției
+  url: https://www.anpa.ro/wp-content/uploads/2011/05/ordin-23-297-2025-prohibitie-consolidat-la-27.10.2025.pdf
+  limba: ro
+- nume: Capital – Regulile de pescuit din 2026
+  url: https://www.capital.ro/prohibitia-la-pescuit-2026-intra-in-vigoare-la-nivel-national-calendarul-complet-speciile-vizate-si-regulile-stricte-pentru-pescari.html
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: Nu trage nimic într-o oră? Schimbă adâncimea, apoi momeala, apoi locul.

@@ -26,5 +26,11 @@ greseli:
 - Ții discul de backup lângă calculator. Un furt sau un incendiu le ia pe amândouă.
 - Pierzi parola backupului criptat.
 surse:
-- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+- nume: CISA – Regula 3-2-1
+  url: https://www.cisa.gov/back-business-data
+  limba: en
+- nume: MalwareTips – Cum testezi copia
+  url: https://malwaretips.com/blogs/?p=448908
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
 planb: 'Începe azi cu pozele: copiază-le pe un disc extern și dă-l unui membru al familiei.'
