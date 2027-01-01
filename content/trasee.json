@@ -1,0 +1,607 @@
+[
+ {
+  "slug": "primii-pasi-cu-sculele",
+  "nume": "Primii pași cu sculele",
+  "icon": "drill",
+  "domeniu": "atelier",
+  "descriere": "De la prima șurubelniță la prima mobilă făcută de tine.",
+  "module": [
+   {
+    "nume": "Cunoaște sculele",
+    "ghiduri": [
+     "cum-masori-ruleta-subler-nivela-multimetru",
+     "cum-folosesti-o-surubelnita",
+     "tipuri-de-suruburi-capete-si-dibluri"
+    ]
+   },
+   {
+    "nume": "Lucrează cu ele",
+    "ghiduri": [
+     "cum-folosesti-o-bormasina",
+     "cum-scoti-un-surub-rupt-sau-tocit",
+     "cum-ascuti-un-cutit"
+    ]
+   },
+   {
+    "nume": "Construiește",
+    "ghiduri": [
+     "cum-faci-o-cutie-din-lemn",
+     "cum-faci-o-mobila-simpla"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Când folosești percuția la bormașină?",
+    "v": [
+     "La beton și cărămidă plină",
+     "La faianță",
+     "La metal",
+     "La lemn"
+    ],
+    "c": 0,
+    "e": "La faianță, lemn și metal percuția strică piesa."
+   },
+   {
+    "i": "Cum verifici dacă nivela arată corect?",
+    "v": [
+     "O încălzești puțin",
+     "O întorci cu 180 de grade și compari",
+     "O compari cu podeaua",
+     "Nu se poate verifica"
+    ],
+    "c": 1,
+    "e": "Dacă bula se mută când o întorci, nivela greșește."
+   },
+   {
+    "i": "Ce strică cel mai des capul unui șurub?",
+    "v": [
+     "Uleiul",
+     "Un vârf prea mic",
+     "O șurubelniță prea lungă",
+     "Rotirea spre stânga"
+    ],
+    "c": 1,
+    "e": "Vârful trebuie să umple tot capul, fără joc."
+   }
+  ]
+ },
+ {
+  "slug": "stapan-in-casa-ta",
+  "nume": "Stăpân în casa ta",
+  "icon": "house",
+  "domeniu": "atelier",
+  "descriere": "Lucrurile care se strică la toată lumea și pe care le poți rezolva singur.",
+  "module": [
+   {
+    "nume": "Înainte de orice",
+    "ghiduri": [
+     "unde-opresti-apa-gazul-si-curentul",
+     "teava-sparta-primele-10-minute"
+    ]
+   },
+   {
+    "nume": "Apă",
+    "ghiduri": [
+     "cum-schimbi-un-furtun-de-dus",
+     "cum-schimbi-un-robinet",
+     "cum-desfunzi-o-chiuveta-sau-un-wc"
+    ]
+   },
+   {
+    "nume": "Restul casei",
+    "ghiduri": [
+     "cum-schimbi-un-bec",
+     "cum-reglezi-balamalele-unui-dulap",
+     "cum-schimbi-un-butuc-de-usa",
+     "cum-scapi-de-mucegai"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Simți miros de gaz. Ce NU faci?",
+    "v": [
+     "Deschizi geamurile",
+     "Aprinzi lumina ca să vezi mai bine",
+     "Oprești gazul",
+     "Ieși și suni de afară"
+    ],
+    "c": 1,
+    "e": "O scânteie de la întrerupător poate aprinde gazul."
+   },
+   {
+    "i": "Cu ce nu amesteci niciodată clorul?",
+    "v": [
+     "Cu apă rece",
+     "Cu oțet sau alt acid",
+     "Cu nimic, merge cu orice"
+    ],
+    "c": 1,
+    "e": "Iese un gaz toxic. La fel și cu amoniac."
+   },
+   {
+    "i": "Cum stă mânerul robinetului de gaz când e închis?",
+    "v": [
+     "De-a lungul țevii",
+     "De-a curmezișul țevii",
+     "Nu contează"
+    ],
+    "c": 1,
+    "e": "De-a curmezișul înseamnă închis."
+   }
+  ]
+ },
+ {
+  "slug": "pregatit-pentru-72-de-ore",
+  "nume": "Pregătit pentru 72 de ore",
+  "icon": "tent",
+  "domeniu": "natura",
+  "descriere": "Primele trei zile fără curent, apă sau ajutor din afară.",
+  "module": [
+   {
+    "nume": "Pregătește-te",
+    "ghiduri": [
+     "rucsacul-de-urgenta-pentru-72-de-ore",
+     "unde-opresti-apa-gazul-si-curentul",
+     "cum-folosesti-harti-offline-si-gps-pe-telefon"
+    ]
+   },
+   {
+    "nume": "Fără curent și apă",
+    "ghiduri": [
+     "ce-faci-o-saptamana-fara-curent-apa-sau-gaz",
+     "cum-faci-un-filtru-de-apa-si-cum-o-faci-buna-de-baut",
+     "cum-folosesti-un-generator-in-siguranta",
+     "intoxicatie-cu-monoxid-de-carbon"
+    ]
+   },
+   {
+    "nume": "Comunică",
+    "ghiduri": [
+     "cum-suni-la-112-si-ce-spui",
+     "codul-morse-sunet-si-lumina"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Unde pui generatorul?",
+    "v": [
+     "În garaj, cu ușa deschisă",
+     "Pe balcon",
+     "Afară, la minimum 6 metri de casă",
+     "În pivniță, cu geamul deschis"
+    ],
+    "c": 2,
+    "e": "Monoxidul de carbon ucide în minute, chiar și cu geamul deschis."
+   },
+   {
+    "i": "Ce semne dă monoxidul de carbon?",
+    "v": [
+     "Miros puternic și tuse",
+     "Durere de cap, amețeală, greață",
+     "Febră și frisoane"
+    ],
+    "c": 1,
+    "e": "Nu are miros. Seamănă cu gripa, dar fără febră."
+   },
+   {
+    "i": "Unde stă greutatea în rucsac?",
+    "v": [
+     "La fund",
+     "Lipită de spate, la mijloc",
+     "În buzunarele din față"
+    ],
+    "c": 1,
+    "e": "Așa nu te trage în spate."
+   }
+  ]
+ },
+ {
+  "slug": "prim-ajutor",
+  "nume": "Primele minute contează",
+  "icon": "heart",
+  "domeniu": "natura",
+  "descriere": "Ce faci până vine ambulanța. Nu înlocuiește un curs practic.",
+  "module": [
+   {
+    "nume": "Chemi ajutor",
+    "ghiduri": [
+     "cum-suni-la-112-si-ce-spui"
+    ]
+   },
+   {
+    "nume": "Viața e în pericol",
+    "ghiduri": [
+     "resuscitare-rcp-si-defibrilator",
+     "inec-cu-mancare-adult-copil-sugar",
+     "cum-opresti-o-sangerare"
+    ]
+   },
+   {
+    "nume": "Alte urgențe",
+    "ghiduri": [
+     "arsuri",
+     "electrocutare-ce-faci-si-ce-nu",
+     "hipotermie-si-insolatie",
+     "intoxicatie-cu-monoxid-de-carbon"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Cât de repede apeși pieptul la resuscitare?",
+    "v": [
+     "60-80 pe minut",
+     "100-120 pe minut",
+     "Peste 150 pe minut"
+    ],
+    "c": 1,
+    "e": "De 100-120 de ori pe minut, la 5-6 cm adâncime."
+   },
+   {
+    "i": "Cât răcești o arsură cu apă?",
+    "v": [
+     "Un minut",
+     "5 minute",
+     "20 de minute"
+    ],
+    "c": 2,
+    "e": "20 de minute, cu apă curgătoare. Fără gheață și fără unt."
+   },
+   {
+    "i": "Cineva se curentează în casă. Ce faci întâi?",
+    "v": [
+     "Îl tragi de mână",
+     "Oprești curentul fără să-l atingi",
+     "Arunci apă"
+    ],
+    "c": 1,
+    "e": "Dacă îl atingi cât e sub tensiune, te electrocutezi și tu."
+   },
+   {
+    "i": "Cineva respiră foarte rar și zgomotos, ca un gâfâit, și nu răspunde. Înseamnă că:",
+    "v": [
+     "Respiră normal, aștepți",
+     "Nu respiră normal, începi resuscitarea"
+    ],
+    "c": 1,
+    "e": "Gâfâitul rar nu e respirație normală. Suni la 112 și începi."
+   }
+  ]
+ },
+ {
+  "slug": "pe-munte-in-siguranta",
+  "nume": "Pe munte în siguranță",
+  "icon": "compass",
+  "domeniu": "natura",
+  "descriere": "Pleci pregătit, știi unde ești și știi cum ceri ajutor.",
+  "module": [
+   {
+    "nume": "Înainte să pleci",
+    "ghiduri": [
+     "cum-alegi-echipamentul-pentru-drumetie",
+     "cum-citesti-vremea-dupa-nori",
+     "cum-folosesti-harti-offline-si-gps-pe-telefon"
+    ]
+   },
+   {
+    "nume": "Pe traseu",
+    "ghiduri": [
+     "marcajele-turistice-din-muntii-romaniei",
+     "cum-citesti-o-harta-topografica",
+     "cum-folosesti-o-busola"
+    ]
+   },
+   {
+    "nume": "Când ceva merge prost",
+    "ghiduri": [
+     "cum-te-porti-daca-intalnesti-un-urs",
+     "semnale-de-salvare-si-cum-chemi-salvamont",
+     "hipotermie-si-insolatie"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Ai pierdut marcajul. Ce faci?",
+    "v": [
+     "Cobori pe vale, sigur ajungi la un sat",
+     "Te întorci la ultimul semn văzut",
+     "Mergi drept înainte"
+    ],
+    "c": 1,
+    "e": "Pe vale poți ajunge la cascade sau pereți."
+   },
+   {
+    "i": "Te-a văzut un urs. Ce faci?",
+    "v": [
+     "Fugi",
+     "Te urci într-un copac",
+     "Vorbești calm și te retragi încet, cu fața la el"
+    ],
+    "c": 2,
+    "e": "Fuga îi pornește instinctul de urmărire, iar ursul se și cațără."
+   },
+   {
+    "i": "Cum ceri ajutor cu fluierul?",
+    "v": [
+     "Șase semnale într-un minut, apoi un minut pauză",
+     "Un semnal lung la fiecare oră",
+     "Trei semnale pe zi"
+    ],
+    "c": 0,
+    "e": "Salvatorii răspund cu trei semnale pe minut."
+   }
+  ]
+ },
+ {
+  "slug": "prima-gradina",
+  "nume": "Prima ta grădină",
+  "icon": "sprout",
+  "domeniu": "gradina",
+  "descriere": "De la pământ gol la prima recoltă.",
+  "module": [
+   {
+    "nume": "Pământul",
+    "ghiduri": [
+     "cum-pregatesti-terenul-arat-sapat-prasit",
+     "compost"
+    ]
+   },
+   {
+    "nume": "Plantele",
+    "ghiduri": [
+     "cum-semeni-castraveti-rosii-vinete-ardei",
+     "cum-uzi-in-solar-si-in-camp",
+     "calendarul-gradinii-luna-de-luna"
+    ]
+   },
+   {
+    "nume": "Recolta",
+    "ghiduri": [
+     "cum-recoltezi-legumele",
+     "cum-pastrezi-fructe-si-legume-iarna"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Ce nu pui în compost?",
+    "v": [
+     "Coji de legume",
+     "Frunze uscate",
+     "Carne și lactate",
+     "Zaț de cafea"
+    ],
+    "c": 2,
+    "e": "Atrag șobolani și pot aduce boli."
+   },
+   {
+    "i": "Când scoți răsadurile de roșii afară de tot?",
+    "v": [
+     "La 1 martie",
+     "După ultimul îngheț",
+     "Când au două frunze"
+    ],
+    "c": 1,
+    "e": "O singură noapte rece le omoară."
+   },
+   {
+    "i": "Unde uzi plantele?",
+    "v": [
+     "Pe frunze, la prânz",
+     "La rădăcină",
+     "Nu contează"
+    ],
+    "c": 1,
+    "e": "Frunzele ude se îmbolnăvesc mai ușor."
+   }
+  ]
+ },
+ {
+  "slug": "sofer-descurcaret",
+  "nume": "Șofer descurcăreț",
+  "icon": "car",
+  "domeniu": "mecanica",
+  "descriere": "Ce rezolvi singur și când te oprești și suni.",
+  "module": [
+   {
+    "nume": "De știut",
+    "ghiduri": [
+     "ce-inseamna-martorii-din-bord",
+     "cum-alimentezi-benzina-motorina-gpl",
+     "cum-umfli-o-roata-de-masina"
+    ]
+   },
+   {
+    "nume": "Pe drum",
+    "ghiduri": [
+     "cum-schimbi-o-roata-cu-pana",
+     "cum-pornesti-masina-cu-cabluri"
+    ]
+   },
+   {
+    "nume": "În curte",
+    "ghiduri": [
+     "cum-schimbi-bateria-la-masina",
+     "cum-schimbi-uleiul-de-motor"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Se aprinde canistra roșie (ulei) în mers. Ce faci?",
+    "v": [
+     "Mergi până la service",
+     "Oprești și stingi motorul",
+     "Aștepți să se stingă"
+    ],
+    "c": 1,
+    "e": "Câteva minute fără presiune pot distruge motorul."
+   },
+   {
+    "i": "Când slăbești prezoanele la roată?",
+    "v": [
+     "Cu roata încă pe pământ",
+     "După ce ai ridicat mașina",
+     "Nu contează"
+    ],
+    "c": 0,
+    "e": "În aer, roata se învârte și mașina poate cădea de pe cric."
+   },
+   {
+    "i": "Unde prinzi primul clește roșu?",
+    "v": [
+     "La borna + a bateriei descărcate",
+     "La borna − a bateriei bune",
+     "Pe caroserie"
+    ],
+    "c": 0,
+    "e": "Apoi + la bateria bună, − la bateria bună și ultimul pe metal, departe de bateria descărcată."
+   }
+  ]
+ },
+ {
+  "slug": "gatit-de-la-zero",
+  "nume": "Gătit de la zero",
+  "icon": "pot",
+  "domeniu": "bucatarie",
+  "descriere": "Opt feluri simple, de la ouă la prima ta pâine.",
+  "module": [
+   {
+    "nume": "Ușor",
+    "ghiduri": [
+     "oua-ochiuri-omleta-si-oua-fierte",
+     "paste-cu-sos-de-rosii",
+     "orez-si-pilaf",
+     "piure-de-cartofi"
+    ]
+   },
+   {
+    "nume": "O masă întreagă",
+    "ghiduri": [
+     "ciorba-de-legume",
+     "supa-de-pui-cu-taitei-sau-galuste"
+    ]
+   },
+   {
+    "nume": "Aluat",
+    "ghiduri": [
+     "clatite",
+     "paine-simpla-cu-drojdie"
+    ]
+   }
+  ],
+  "test": []
+ },
+ {
+  "slug": "atelierul-celor-mici",
+  "nume": "Atelierul celor mici",
+  "icon": "flask",
+  "domeniu": "viata",
+  "descriere": "Proiecte de făcut împreună, copil și adult.",
+  "module": [
+   {
+    "nume": "Știință",
+    "ghiduri": [
+     "experimente-sigure-cu-copiii",
+     "cum-faci-hartie",
+     "cum-faci-un-ceas-solar"
+    ]
+   },
+   {
+    "nume": "Electricitate cu baterii",
+    "ghiduri": [
+     "cum-faci-o-lanterna",
+     "cum-faci-un-telegraf-simplu",
+     "codul-morse-sunet-si-lumina"
+    ]
+   },
+   {
+    "nume": "Îndemânare",
+    "ghiduri": [
+     "cum-cosi-un-nasture-si-un-fermoar",
+     "cum-faci-noduri-12-noduri-de-baza"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Ce faci dacă un copil a înghițit o baterie rotundă?",
+    "v": [
+     "Aștepți să iasă",
+     "Suni imediat la 112",
+     "Îi dai apă cu sare"
+    ],
+    "c": 1,
+    "e": "Poate arde interiorul corpului în două ore. Nu aștepta simptome."
+   },
+   {
+    "i": "Cum se transmite SOS în Morse?",
+    "v": [
+     "Trei scurte, trei lungi, trei scurte",
+     "Trei lungi, trei scurte, trei lungi",
+     "Nouă scurte"
+    ],
+    "c": 0,
+    "e": "Punct punct punct, linie linie linie, punct punct punct, fără pauze între litere."
+   }
+  ]
+ },
+ {
+  "slug": "calculatorul-in-siguranta",
+  "nume": "Calculatorul în siguranță",
+  "icon": "cpu",
+  "domeniu": "energie",
+  "descriere": "Îți aperi banii, pozele și rețeaua.",
+  "module": [
+   {
+    "nume": "Aperă-te",
+    "ghiduri": [
+     "cum-recunosti-o-inselatorie-online",
+     "cum-faci-backup-regula-3-2-1"
+    ]
+   },
+   {
+    "nume": "Repară",
+    "ghiduri": [
+     "cum-schimbi-bateria-la-un-laptop",
+     "cum-instalezi-o-imprimanta",
+     "cum-asamblezi-un-pc"
+    ]
+   },
+   {
+    "nume": "Serverul tău",
+    "ghiduri": [
+     "cum-setezi-tailscale",
+     "cum-iti-faci-un-home-assistant",
+     "cum-rulezi-un-ai-local"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Te sună „banca” și îți cere codul din SMS. Ce faci?",
+    "v": [
+     "I-l spui, dacă știe cum te cheamă",
+     "Închizi și suni tu la numărul de pe card",
+     "Îl trimiți prin mesaj"
+    ],
+    "c": 1,
+    "e": "Nicio bancă nu cere codul din SMS."
+   },
+   {
+    "i": "De ce nu e sincronizarea un backup?",
+    "v": [
+     "E prea lentă",
+     "Dacă ștergi un fișier, dispare peste tot",
+     "Costă prea mult"
+    ],
+    "c": 1,
+    "e": "La fel și dacă fișierele sunt criptate de un virus."
+   }
+  ]
+ }
+]

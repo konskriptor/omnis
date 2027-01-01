@@ -1,0 +1,66 @@
+[
+ {
+  "id": "natura",
+  "fisier": "OMNIS-Supravietuire-si-natura.pdf",
+  "ghiduri": 39,
+  "pagini": 77,
+  "octeti": 1665981,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "atelier",
+  "fisier": "OMNIS-Casa-si-atelier.pdf",
+  "ghiduri": 46,
+  "pagini": 89,
+  "octeti": 1775546,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "energie",
+  "fisier": "OMNIS-Energie-si-tehnologie.pdf",
+  "ghiduri": 23,
+  "pagini": 47,
+  "octeti": 1030461,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "mecanica",
+  "fisier": "OMNIS-Auto-si-bicicleta.pdf",
+  "ghiduri": 13,
+  "pagini": 25,
+  "octeti": 756871,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "gradina",
+  "fisier": "OMNIS-Gradina-si-animale.pdf",
+  "ghiduri": 15,
+  "pagini": 27,
+  "octeti": 771075,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "bucatarie",
+  "fisier": "OMNIS-Bucatarie-si-camara.pdf",
+  "ghiduri": 24,
+  "pagini": 49,
+  "octeti": 1104678,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "viata",
+  "fisier": "OMNIS-Viata-stiinta-cultura.pdf",
+  "ghiduri": 6,
+  "pagini": 14,
+  "octeti": 495279,
+  "data": "1 ianuarie 2027"
+ },
+ {
+  "id": "tot",
+  "fisier": "OMNIS-complet.pdf",
+  "ghiduri": 166,
+  "pagini": 320,
+  "octeti": 5653998,
+  "data": "1 ianuarie 2027"
+ }
+]

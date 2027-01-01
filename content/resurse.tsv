@@ -6,12 +6,12 @@ ro	Salvamont România	Recomandări pentru munte și starea traseelor.	https://ww
 en	Resuscitation Council UK	Ghidurile actuale de resuscitare și prim ajutor.	https://www.resus.org.uk/	prim-ajutor
 fr	Croix-Rouge française	Gesturile de prim ajutor explicate de Crucea Roșie franceză.	https://www.croix-rouge.fr/	prim-ajutor
 de	Crucea Roșie Germană	Primul ajutor, de la arsuri la resuscitare.	https://www.drk.de/hilfe-in-deutschland/erste-hilfe/	prim-ajutor
-en,fr,de,es,it	iFixit	Mii de reparații cu poze, licență CC BY-NC-SA 3.0. Limba se alege pe site.	https://www.ifixit.com/Guide	electronica-si-it,casa-si-instalatii,auto-si-mecanica
+en,fr,de,es,it	iFixit	Mii de reparații cu poze, licență CC BY-NC-SA 3.0. Limba se alege pe site.	https://www.ifixit.com/Guide	electronica-si-it,casa-si-instalatii,auto-si-mecanica,electrocasnice
 en	Repair Café	Locuri unde repari împreună cu voluntari și ghiduri de reparații.	https://www.repaircafe.org/en/	electronica-si-it,casa-si-instalatii
-fr	CommentReparer	Forum și ghiduri de reparat electrocasnice.	https://www.commentreparer.com/	casa-si-instalatii,electronica-si-it
-fr	Bricoleur du Dimanche	Fișe practice de bricolaj, cu poze.	https://www.bricoleurdudimanche.com/	scule-si-bricolaj,casa-si-instalatii
-de	diybook	Instrucțiuni pas cu pas pentru casă, lemn și instalații.	https://www.diybook.at/	scule-si-bricolaj,casa-si-instalatii
-de	selbermachen	Proiecte de atelier, mobilă și renovare.	https://www.selbermachen.de/	scule-si-bricolaj
+fr	CommentReparer	Forum și ghiduri de reparat electrocasnice.	https://www.commentreparer.com/	casa-si-instalatii,electronica-si-it,electrocasnice
+fr	Bricoleur du Dimanche	Fișe practice de bricolaj, cu poze.	https://www.bricoleurdudimanche.com/	scule-si-bricolaj,casa-si-instalatii,instalatii-sanitare,tamplarie,constructii
+de	diybook	Instrucțiuni pas cu pas pentru casă, lemn și instalații.	https://www.diybook.at/	scule-si-bricolaj,casa-si-instalatii,instalatii-sanitare,incalzire-si-climatizare,constructii,tamplarie
+de	selbermachen	Proiecte de atelier, mobilă și renovare.	https://www.selbermachen.de/	scule-si-bricolaj,tamplarie,metal-si-sudura
 fr,en	Low-tech Lab	Tutoriale pentru eoliene, sobe, apă caldă solară. Licența e scrisă la fiecare articol.	https://wiki.lowtechlab.org/	energie,apa-si-fantani,facut-in-casa
 en,fr,de,es	Low-tech Magazine	Articole despre tehnologii simple. Site-ul merge pe panou solar.	https://solar.lowtechmagazine.com/	energie,istorie-si-cultura
 en,fr,de,es,it	PVGIS, Comisia Europeană	Calculează cât produce un panou solar la tine acasă.	https://re.jrc.ec.europa.eu/pvg_tools/en/	energie

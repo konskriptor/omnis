@@ -1,0 +1,742 @@
+[
+{
+"nume": "Roșii",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+5,
+6
+]
+],
+"afara": null,
+"plantat": [
+[
+9,
+10
+]
+],
+"recolta": [
+[
+13,
+19
+]
+],
+"rand": 70,
+"pe": 50,
+"ad": 0.5
+},
+{
+"nume": "Ardei",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+4,
+5
+]
+],
+"afara": null,
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+14,
+19
+]
+],
+"rand": 60,
+"pe": 35,
+"ad": 0.5
+},
+{
+"nume": "Vinete",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+4,
+5
+]
+],
+"afara": null,
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+14,
+19
+]
+],
+"rand": 70,
+"pe": 50,
+"ad": 0.5
+},
+{
+"nume": "Castraveți",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+7,
+8
+]
+],
+"afara": [
+[
+9,
+12
+]
+],
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+12,
+17
+]
+],
+"rand": 100,
+"pe": 35,
+"ad": 2
+},
+{
+"nume": "Dovlecei",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+7,
+8
+]
+],
+"afara": [
+[
+9,
+12
+]
+],
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+12,
+19
+]
+],
+"rand": 100,
+"pe": 80,
+"ad": 3
+},
+{
+"nume": "Dovleac",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+7,
+8
+]
+],
+"afara": [
+[
+9,
+10
+]
+],
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+18,
+20
+]
+],
+"rand": 200,
+"pe": 100,
+"ad": 3
+},
+{
+"nume": "Pepene verde",
+"grup": "Fructe",
+"gingas": true,
+"casa": [
+[
+7,
+8
+]
+],
+"afara": [
+[
+9,
+10
+]
+],
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+14,
+17
+]
+],
+"rand": 200,
+"pe": 100,
+"ad": 3
+},
+{
+"nume": "Porumb dulce",
+"grup": "Fructe",
+"gingas": true,
+"casa": null,
+"afara": [
+[
+8,
+11
+]
+],
+"plantat": null,
+"recolta": [
+[
+14,
+17
+]
+],
+"rand": 70,
+"pe": 25,
+"ad": 4
+},
+{
+"nume": "Morcov",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+5,
+8
+]
+],
+"plantat": null,
+"recolta": [
+[
+12,
+21
+]
+],
+"rand": 30,
+"pe": 5,
+"ad": 1.5
+},
+{
+"nume": "Pătrunjel",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+5,
+8
+]
+],
+"plantat": null,
+"recolta": [
+[
+11,
+21
+]
+],
+"rand": 30,
+"pe": 5,
+"ad": 1.5
+},
+{
+"nume": "Ridichi",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+5,
+8
+],
+[
+16,
+18
+]
+],
+"plantat": null,
+"recolta": [
+[
+7,
+11
+],
+[
+19,
+20
+]
+],
+"rand": 15,
+"pe": 4,
+"ad": 1.5
+},
+{
+"nume": "Sfeclă roșie",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+7,
+11
+]
+],
+"plantat": null,
+"recolta": [
+[
+13,
+20
+]
+],
+"rand": 30,
+"pe": 10,
+"ad": 2.5
+},
+{
+"nume": "Țelină",
+"grup": "Rădăcini și bulbi",
+"gingas": true,
+"casa": [
+[
+3,
+4
+]
+],
+"afara": null,
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+19,
+21
+]
+],
+"rand": 45,
+"pe": 30,
+"ad": 0.3
+},
+{
+"nume": "Ceapă din arpagic",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": null,
+"plantat": [
+[
+5,
+7
+]
+],
+"recolta": [
+[
+13,
+15
+]
+],
+"rand": 30,
+"pe": 8,
+"ad": 3
+},
+{
+"nume": "Usturoi de toamnă",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": null,
+"plantat": [
+[
+19,
+20
+]
+],
+"recolta": [
+[
+12,
+13
+]
+],
+"rand": 30,
+"pe": 10,
+"ad": 5
+},
+{
+"nume": "Praz",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": [
+[
+4,
+5
+]
+],
+"afara": null,
+"plantat": [
+[
+9,
+11
+]
+],
+"recolta": [
+[
+18,
+23
+]
+],
+"rand": 40,
+"pe": 12,
+"ad": 1
+},
+{
+"nume": "Cartof",
+"grup": "Rădăcini și bulbi",
+"gingas": false,
+"casa": null,
+"afara": null,
+"plantat": [
+[
+7,
+8
+]
+],
+"recolta": [
+[
+13,
+18
+]
+],
+"rand": 70,
+"pe": 30,
+"ad": 8
+},
+{
+"nume": "Mazăre",
+"grup": "Păstăi",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+5,
+7
+]
+],
+"plantat": null,
+"recolta": [
+[
+11,
+12
+]
+],
+"rand": 30,
+"pe": 6,
+"ad": 4
+},
+{
+"nume": "Fasole verde",
+"grup": "Păstăi",
+"gingas": true,
+"casa": null,
+"afara": [
+[
+9,
+13
+]
+],
+"plantat": null,
+"recolta": [
+[
+12,
+18
+]
+],
+"rand": 45,
+"pe": 8,
+"ad": 4
+},
+{
+"nume": "Fasole boabe",
+"grup": "Păstăi",
+"gingas": true,
+"casa": null,
+"afara": [
+[
+9,
+10
+]
+],
+"plantat": null,
+"recolta": [
+[
+16,
+18
+]
+],
+"rand": 50,
+"pe": 8,
+"ad": 4
+},
+{
+"nume": "Salată",
+"grup": "Frunze și varză",
+"gingas": false,
+"casa": [
+[
+4,
+5
+]
+],
+"afara": [
+[
+5,
+8
+],
+[
+16,
+18
+]
+],
+"plantat": [
+[
+6,
+8
+]
+],
+"recolta": [
+[
+8,
+12
+],
+[
+19,
+21
+]
+],
+"rand": 30,
+"pe": 25,
+"ad": 0.5
+},
+{
+"nume": "Spanac",
+"grup": "Frunze și varză",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+5,
+7
+],
+[
+16,
+18
+]
+],
+"plantat": null,
+"recolta": [
+[
+8,
+11
+],
+[
+19,
+21
+]
+],
+"rand": 25,
+"pe": 8,
+"ad": 2
+},
+{
+"nume": "Varză timpurie",
+"grup": "Frunze și varză",
+"gingas": false,
+"casa": [
+[
+3,
+4
+]
+],
+"afara": null,
+"plantat": [
+[
+6,
+7
+]
+],
+"recolta": [
+[
+11,
+13
+]
+],
+"rand": 50,
+"pe": 35,
+"ad": 1
+},
+{
+"nume": "Varză de toamnă",
+"grup": "Frunze și varză",
+"gingas": false,
+"casa": [
+[
+10,
+11
+]
+],
+"afara": null,
+"plantat": [
+[
+13,
+14
+]
+],
+"recolta": [
+[
+19,
+22
+]
+],
+"rand": 60,
+"pe": 50,
+"ad": 1
+},
+{
+"nume": "Conopidă de toamnă",
+"grup": "Frunze și varză",
+"gingas": false,
+"casa": [
+[
+10,
+11
+]
+],
+"afara": null,
+"plantat": [
+[
+12,
+13
+]
+],
+"recolta": [
+[
+17,
+20
+]
+],
+"rand": 60,
+"pe": 50,
+"ad": 1
+},
+{
+"nume": "Mărar",
+"grup": "Aromatice și fructe mici",
+"gingas": false,
+"casa": null,
+"afara": [
+[
+6,
+13
+]
+],
+"plantat": null,
+"recolta": [
+[
+9,
+18
+]
+],
+"rand": 25,
+"pe": 8,
+"ad": 1
+},
+{
+"nume": "Busuioc",
+"grup": "Aromatice și fructe mici",
+"gingas": true,
+"casa": [
+[
+6,
+7
+]
+],
+"afara": [
+[
+10,
+11
+]
+],
+"plantat": [
+[
+10,
+10
+]
+],
+"recolta": [
+[
+12,
+18
+]
+],
+"rand": 30,
+"pe": 20,
+"ad": 0.5
+},
+{
+"nume": "Căpșuni",
+"grup": "Aromatice și fructe mici",
+"gingas": false,
+"casa": null,
+"afara": null,
+"plantat": [
+[
+16,
+18
+]
+],
+"recolta": [
+[
+10,
+12
+]
+],
+"rand": 60,
+"pe": 30,
+"ad": 0
+}
+]

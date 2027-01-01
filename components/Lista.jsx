@@ -10,7 +10,7 @@ const Randuri = ({ ghiduri, nume, catre }) => (
         <Link href={catre(g)} className={g.gata ? 'gata' : ''}>
           <strong>{g.titlu}</strong>
           <span>{nume ? nume[g.categorie] + ' · ' : ''}{g.dificultate}{g.risc === 'Ridicat' ? ' · risc ridicat' : ''}</span>
-          <em>{g.gata ? 'Citește' : catre.asistent ? 'Întreabă' : 'În lucru'}</em>
+          {!g.gata && <em>{catre.asistent ? 'Întreabă' : 'În lucru'}</em>}
         </Link>
       </li>
     ))}

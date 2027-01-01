@@ -1,0 +1,1453 @@
+[
+ {
+  "slug": "ruleta",
+  "nume": "Ruletă",
+  "grup": "Măsurat și trasat",
+  "icon": "ruleta",
+  "ce": "O bandă de oțel gradată, care se strânge singură în carcasă. Prima sculă pe care o scoți și ultima pe care o pui la loc.",
+  "folos": [
+   "Măsori camere, mobilă, scânduri",
+   "Verifici dacă ceva e în unghi drept, măsurând diagonalele"
+  ],
+  "cum": [
+   "Agață cârligul de margine sau împinge-l într-un perete. Se mișcă puțin intenționat, ca să compenseze grosimea lui.",
+   "Ține banda întinsă și citește exact de deasupra.",
+   "Pentru precizie, pornește de la 10 cm și scade 10 la final."
+  ],
+  "tipuri": [
+   [
+    "3-5 m",
+    "Pentru casă și atelier. Încape în buzunar."
+   ],
+   [
+    "8-10 m, bandă lată",
+    "Stă dreaptă în aer când măsori singur."
+   ],
+   [
+    "Telemetru cu laser",
+    "Rapid pe distanțe mari, în interior."
+   ]
+  ],
+  "greseli": [
+   "Uiți să adaugi lungimea carcasei când măsori între doi pereți.",
+   "Lași banda să se întoarcă liberă. Se rupe cârligul și te poate tăia."
+  ],
+  "intretinere": "Șterge banda de praf și apă înainte să o strângi.",
+  "protectie": [],
+  "ghiduri": [
+   "cum-masori-ruleta-subler-nivela-multimetru"
+  ],
+  "surse": []
+ },
+ {
+  "slug": "nivela",
+  "nume": "Nivelă cu bulă",
+  "grup": "Măsurat și trasat",
+  "icon": "nivela",
+  "ce": "O riglă dreaptă cu un tub cu lichid. Când bula stă la mijloc, suprafața e dreaptă.",
+  "folos": [
+   "Pui drept rafturi, mașina de spălat, faianță, tocuri de uși"
+  ],
+  "cum": [
+   "Așaz-o pe suprafață și așteaptă să se oprească bula.",
+   "Întoarce-o cu 180 de grade și citește din nou. Dacă bula stă altfel, nivela greșește.",
+   "Pentru vertical, folosește tubul de la capăt."
+  ],
+  "tipuri": [
+   [
+    "40-60 cm",
+    "Bună la aproape orice prin casă."
+   ],
+   [
+    "120 cm și mai mult",
+    "Pentru pereți, uși și pardoseli."
+   ],
+   [
+    "Nivelă laser",
+    "Trage o linie pe tot peretele, bună la faianță."
+   ]
+  ],
+  "greseli": [
+   "O pui pe praf sau pe o așchie.",
+   "O scapi și nu o mai verifici."
+  ],
+  "intretinere": "Ține-o în husă, departe de soare și de lovituri.",
+  "protectie": [
+   "La nivela laser: nu privi în rază și nu o îndrepta spre ochi"
+  ],
+  "ghiduri": [
+   "cum-masori-ruleta-subler-nivela-multimetru",
+   "cum-montezi-o-masina-de-spalat"
+  ],
+  "surse": []
+ },
+ {
+  "slug": "subler",
+  "nume": "Șubler",
+  "grup": "Măsurat și trasat",
+  "icon": "ruleta",
+  "ce": "Un instrument care măsoară la zecime de milimetru sau mai fin: în exterior, în interior și în adâncime.",
+  "folos": [
+   "Afli diametrul unui șurub, al unui burghiu sau al unei țevi",
+   "Potrivești piese de schimb"
+  ],
+  "cum": [
+   "Închide-l și verifică să arate zero.",
+   "Strânge ușor fălcile pe piesă, fără să forțezi.",
+   "Citește milimetrii întregi la zeroul cursorului, apoi zecimea la linia care se potrivește perfect."
+  ],
+  "tipuri": [
+   [
+    "Clasic, cu cursor",
+    "Nu are baterie, deci merge oricând."
+   ],
+   [
+    "Digital",
+    "Se citește ușor și se pune la zero oriunde."
+   ]
+  ],
+  "greseli": [
+   "Îl folosești ca trasator sau ca levier.",
+   "Măsori o piesă care se învârte."
+  ],
+  "intretinere": "Șterge-l, dă-l cu o urmă de ulei fin și ține-l în cutie, cu fălcile ușor depărtate.",
+  "protectie": [],
+  "ghiduri": [
+   "cum-masori-ruleta-subler-nivela-multimetru",
+   "tipuri-de-suruburi-capete-si-dibluri"
+  ],
+  "surse": []
+ },
+ {
+  "slug": "multimetru",
+  "nume": "Multimetru",
+  "grup": "Măsurat și trasat",
+  "icon": "multimetru",
+  "ce": "Un aparat care măsoară tensiune, curent și rezistență și îți spune dacă un fir e întreg.",
+  "folos": [
+   "Verifici baterii, becuri, cabluri și siguranțe",
+   "Cauți un contact întrerupt"
+  ],
+  "cum": [
+   "Pune firul negru în COM și pe cel roșu în V.",
+   "Alege V cu linie dreaptă pentru baterii. Dacă nu știi valoarea, pornește de la domeniul cel mai mare.",
+   "Pentru continuitate, oprește circuitul și alege simbolul de sunet. Dacă piuie, firul e întreg."
+  ],
+  "tipuri": [
+   [
+    "Cu domeniu automat",
+    "Alegi doar ce măsori. Cel mai potrivit pentru început."
+   ],
+   [
+    "Cu domeniu manual",
+    "Mai ieftin, dar alegi tu scara."
+   ],
+   [
+    "Cleștele ampermetric",
+    "Măsoară curentul fără să desfaci firul."
+   ]
+  ],
+  "greseli": [
+   "Lași firul roșu în mufa de amperi și apoi măsori tensiune. E scurtcircuit.",
+   "Măsori rezistența pe un circuit alimentat."
+  ],
+  "intretinere": "Schimbă bateria când apare semnul ei, altfel minte. Aruncă firele cu izolația crăpată.",
+  "protectie": [
+   "Nu măsura la 230 V dacă nu ești instruit",
+   "Pentru rețea, aparatul și firele trebuie să fie de categoria CAT II sau CAT III"
+  ],
+  "ghiduri": [
+   "cum-masori-ruleta-subler-nivela-multimetru",
+   "cum-schimbi-bateria-la-masina"
+  ],
+  "surse": []
+ },
+ {
+  "slug": "surubelnita",
+  "nume": "Șurubelniță",
+  "grup": "Strâns și desfăcut",
+  "icon": "surubelnita",
+  "ce": "O tijă cu vârf potrivit pe capul șurubului. Vârful corect contează mai mult decât forța.",
+  "folos": [
+   "Strângi și desfaci șuruburi mici și medii la mobilă, prize oprite, jucării și aparate"
+  ],
+  "cum": [
+   "Alege vârful care umple tot capul șurubului, fără joc.",
+   "Apasă drept, în lungul șurubului, și abia apoi rotește.",
+   "Spre dreapta strângi, spre stânga desfaci."
+  ],
+  "tipuri": [
+   [
+    "PH și PZ",
+    "Seamănă, dar PZ are patru linii fine între brațele crucii."
+   ],
+   [
+    "Dreaptă",
+    "Pentru șuruburi cu o singură crestătură."
+   ],
+   [
+    "Torx",
+    "Stea cu șase colțuri. Alunecă cel mai greu."
+   ],
+   [
+    "Izolată la 1000 V",
+    "Pentru electricieni. Nu înlocuiește oprirea curentului."
+   ]
+  ],
+  "greseli": [
+   "Folosești un vârf prea mic și tocești șurubul.",
+   "O folosești ca daltă sau levier.",
+   "Ții piesa în palmă, în dreptul vârfului."
+  ],
+  "intretinere": "Aruncă vârfurile rotunjite. La cea dreaptă, păstrează vârful cu muchii drepte.",
+  "protectie": [
+   "Ochelari, dacă lucrezi deasupra capului"
+  ],
+  "ghiduri": [
+   "cum-folosesti-o-surubelnita",
+   "tipuri-de-suruburi-capete-si-dibluri",
+   "cum-scoti-un-surub-rupt-sau-tocit",
+   "cum-reglezi-balamalele-unui-dulap"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   },
+   {
+    "nume": "Universitatea Georgia – Siguranța sculelor",
+    "url": "https://fmd.uga.edu/wp-content/uploads/tool_safety_2018.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "chei-fixe-si-inelare",
+  "nume": "Chei fixe și inelare",
+  "grup": "Strâns și desfăcut",
+  "icon": "cheie",
+  "ce": "Chei de mărime fixă, pentru piulițe și șuruburi cu cap hexagonal. Cea fixă e deschisă, cea inelară cuprinde tot capul.",
+  "folos": [
+   "Montezi mobilă, repari bicicleta, lucrezi la mașină"
+  ],
+  "cum": [
+   "Alege mărimea care intră fără joc. Numărul de pe cheie e în milimetri.",
+   "Folosește partea inelară la strâns și la desfăcut, iar cea deschisă la rotit repede.",
+   "Trage cheia spre tine, cu o mișcare lentă. Dacă trebuie să împingi, împinge cu palma deschisă."
+  ],
+  "tipuri": [
+   [
+    "Combinate",
+    "Fixă la un capăt, inelară la celălalt, aceeași mărime. Cu un set de la 8 la 19 mm faci aproape orice."
+   ],
+   [
+    "Inelare cu clichet",
+    "Rotești fără să scoți cheia."
+   ]
+  ],
+  "greseli": [
+   "Pui o țeavă pe cheie ca să ai forță. Cheia alunecă sau se rupe.",
+   "Folosești o cheie cu fălcile lărgite."
+  ],
+  "intretinere": "Șterge-le de ulei. Aruncă-le pe cele îndoite.",
+  "protectie": [
+   "Mănuși, dacă piulița e ruginită"
+  ],
+  "ghiduri": [
+   "cum-schimbi-placutele-de-frana",
+   "cum-schimbi-uleiul-de-motor",
+   "cum-schimbi-si-reglezi-franele"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   },
+   {
+    "nume": "Universitatea Carolina de Nord – Chei",
+    "url": "https://ise.ncsu.edu/processes/equipment/various-hand-tools/wrenches/",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "trusa-tubulare",
+  "nume": "Trusă de tubulare cu clichet",
+  "grup": "Strâns și desfăcut",
+  "icon": "cheie",
+  "ce": "Capete cilindrice care îmbracă piulița și un mâner care prinde doar într-un sens, deci nu mai muți cheia la fiecare rotire.",
+  "folos": [
+   "Lucrezi la mașină, motocoasă, mobilier cu multe șuruburi"
+  ],
+  "cum": [
+   "Alege capul fără joc și împinge-l până face clic pe mâner.",
+   "Pune maneta de sens pe strâns sau pe desfăcut și încearcă întâi cu forță mică.",
+   "La prelungitor, sprijină capul mânerului cu cealaltă mână."
+  ],
+  "tipuri": [
+   [
+    "1/4 țol",
+    "Șuruburi mici, interior de mașină."
+   ],
+   [
+    "3/8 țol",
+    "Cel mai bun compromis."
+   ],
+   [
+    "1/2 țol",
+    "Roți și șuruburi mari."
+   ],
+   [
+    "Cheie dinamometrică",
+    "Strânge exact cât scrie în manual."
+   ]
+  ],
+  "greseli": [
+   "Desfaci piulițe înțepenite cu clichetul. Folosește un mâner fix.",
+   "Folosești capete cromate obișnuite la pistolul de impact."
+  ],
+  "intretinere": "Ține clichetul curat și pune o picătură de ulei. Lasă cheia dinamometrică pe valoarea minimă după lucru.",
+  "protectie": [
+   "Ochelari sub mașină"
+  ],
+  "ghiduri": [
+   "cum-schimbi-o-roata-cu-pana",
+   "cum-schimbi-placutele-de-frana",
+   "cum-schimbi-uleiul-de-motor"
+  ],
+  "surse": [
+   {
+    "nume": "Universitatea Carolina de Nord – Chei",
+    "url": "https://ise.ncsu.edu/processes/equipment/various-hand-tools/wrenches/",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "cheie-reglabila",
+  "nume": "Cheie reglabilă",
+  "grup": "Strâns și desfăcut",
+  "icon": "cheie",
+  "ce": "O cheie cu o falcă mobilă, care se potrivește pe mai multe mărimi. Bună când nu ai cheia exactă.",
+  "folos": [
+   "Racorduri la chiuvetă, piulițe mari, lucrări mici fără trusă"
+  ],
+  "cum": [
+   "Strânge rola până când fălcile ating piulița fără joc.",
+   "Așaz-o astfel încât forța să cadă pe falca fixă.",
+   "Trage spre tine și verifică rola după fiecare priză."
+  ],
+  "tipuri": [
+   [
+    "200 mm",
+    "Destul pentru casă."
+   ],
+   [
+    "250-300 mm",
+    "Pentru racorduri și piulițe mari."
+   ]
+  ],
+  "greseli": [
+   "O lași cu joc și rotunjești piulița.",
+   "O folosești drept ciocan."
+  ],
+  "intretinere": "Curăță rola și pune o picătură de ulei.",
+  "protectie": [],
+  "ghiduri": [
+   "cum-schimbi-un-robinet",
+   "cum-montezi-o-chiuveta"
+  ],
+  "surse": [
+   {
+    "nume": "Universitatea Carolina de Nord – Chei",
+    "url": "https://ise.ncsu.edu/processes/equipment/various-hand-tools/wrenches/",
+    "limba": "en"
+   },
+   {
+    "nume": "This Old House – Clești și chei",
+    "url": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-pliers-and-wrenches",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "chei-imbus-si-torx",
+  "nume": "Chei imbus și Torx",
+  "grup": "Strâns și desfăcut",
+  "icon": "cheie",
+  "ce": "Tije îndoite în L, pentru șuruburi cu gaură hexagonală sau în stea.",
+  "folos": [
+   "Mobilă la pachet, bicicletă, butuci de ușă, aparate"
+  ],
+  "cum": [
+   "Curăță gaura șurubului de praf sau vopsea.",
+   "Bagă cheia până la fund. Dacă intră doar vârful, tocești gaura.",
+   "Folosește brațul scurt în șurub când ai nevoie de forță și brațul lung când vrei viteză."
+  ],
+  "tipuri": [
+   [
+    "Metric, 1,5-10 mm",
+    "Cel obișnuit în Europa."
+   ],
+   [
+    "Cu cap sferic",
+    "Intră și înclinat, dar nu e pentru forță mare."
+   ],
+   [
+    "Torx",
+    "T10-T50. Nu o înlocui cu imbus."
+   ]
+  ],
+  "greseli": [
+   "Forțezi cu o mărime apropiată."
+  ],
+  "intretinere": "Când muchiile se rotunjesc, schimb-o sau pilește vârful drept.",
+  "protectie": [],
+  "ghiduri": [
+   "cum-schimbi-un-butuc-de-usa",
+   "cum-schimbi-si-reglezi-franele",
+   "cum-faci-un-pat"
+  ],
+  "surse": []
+ },
+ {
+  "slug": "cleste-patent",
+  "nume": "Clește patent",
+  "grup": "Strâns și desfăcut",
+  "icon": "cleste",
+  "ce": "Clește cu vârf plat, zonă zimțată și tăiș lateral. Ține, îndoaie și taie sârmă.",
+  "folos": [
+   "Îndoi și tai sârmă, ții piese mici, scoți un cui subțire"
+  ],
+  "cum": [
+   "Ține mânerele departe de articulație, ca să ai forță.",
+   "Taie cu sârma adânc în tăiș, cu capătul îndreptat în jos."
+  ],
+  "tipuri": [
+   [
+    "Patent",
+    "Universal."
+   ],
+   [
+    "Cu vârf lung",
+    "Pentru locuri strâmte."
+   ],
+   [
+    "Sfic",
+    "Doar pentru tăiat."
+   ]
+  ],
+  "greseli": [
+   "Îl folosești la piulițe și le rotunjești.",
+   "Tai arc sau oțel călit cu un clește obișnuit."
+  ],
+  "intretinere": "O picătură de ulei în articulație. Ține-l uscat.",
+  "protectie": [
+   "Ochelari când tai sârmă, pentru că sare capătul"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   },
+   {
+    "nume": "This Old House – Clești și chei",
+    "url": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-pliers-and-wrenches",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "cleste-papagal",
+  "nume": "Clește papagal",
+  "grup": "Strâns și desfăcut",
+  "icon": "cleste",
+  "ce": "Clește cu deschidere reglabilă și fălci zimțate, pentru țevi și racorduri.",
+  "folos": [
+   "Piulițe de sifon, racorduri de apă, țevi"
+  ],
+  "cum": [
+   "Reglează deschiderea ca fălcile să fie aproape paralele.",
+   "Rotește spre falca mică, cea mobilă. Așa se strânge singur pe piesă.",
+   "Pune o cârpă între fălci și piesele cromate."
+  ],
+  "tipuri": [
+   [
+    "250 mm",
+    "Mărimea potrivită pentru casă."
+   ]
+  ],
+  "greseli": [
+   "Strângi piulițele de plastic cu toată forța și le crapi."
+  ],
+  "intretinere": "Curăță zimții cu o perie.",
+  "protectie": [],
+  "ghiduri": [
+   "cum-schimbi-un-robinet",
+   "cum-montezi-o-chiuveta",
+   "cum-desfunzi-o-chiuveta-sau-un-wc"
+  ],
+  "surse": [
+   {
+    "nume": "This Old House – Clești și chei",
+    "url": "https://www.thisoldhouse.com/tools/how-to-choose-and-use-pliers-and-wrenches",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "menghina-si-cleme",
+  "nume": "Menghină și cleme",
+  "grup": "Strâns și desfăcut",
+  "icon": "menghina",
+  "ce": "Țin piesa fixă, ca să ai ambele mâini libere. Cea mai simplă protecție când tai sau găurești.",
+  "folos": [
+   "Ții piese la tăiat, găurit și pilit",
+   "Strângi lemnul până se usucă adezivul"
+  ],
+  "cum": [
+   "Prinde piesa cât mai aproape de locul unde lucrezi.",
+   "Pune bucăți de lemn între fălci și piesă, ca să nu lași urme.",
+   "Trage de ea înainte să pornești scula. Nu trebuie să se miște."
+  ],
+  "tipuri": [
+   [
+    "Menghină de banc",
+    "Fixată cu șuruburi pe masă."
+   ],
+   [
+    "Cleme F",
+    "Cele mai folosite la lemn."
+   ],
+   [
+    "Cleme rapide",
+    "Le strângi cu o mână, dar apasă mai slab."
+   ]
+  ],
+  "greseli": [
+   "Ții piesa cu mâna și găurești cu cealaltă.",
+   "Prinzi un polizor în menghină."
+  ],
+  "intretinere": "Curăță șurubul de așchii și unge-l.",
+  "protectie": [],
+  "ghiduri": [
+   "cum-faci-o-cutie-din-lemn",
+   "cum-faci-o-mobila-simpla",
+   "cum-lipesti-cu-letcon-sau-pistol-de-lipit"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "ciocan",
+  "nume": "Ciocan",
+  "grup": "Lovit și desprins",
+  "icon": "ciocan",
+  "ce": "Cap de oțel pe o coadă. Greutatea face treaba, nu forța brațului.",
+  "folos": [
+   "Bați și scoți cuie, potrivești piese, spargi"
+  ],
+  "cum": [
+   "Ține cuiul de sus, între degete, și bate-l ușor până stă singur.",
+   "Mută mâna, apucă ciocanul de capătul cozii și lovește drept.",
+   "La scos cuie, pune o scândurică sub ciocan, ca să nu lași urme."
+  ],
+  "tipuri": [
+   [
+    "Cu gheare, 450-600 g",
+    "Pentru cuie. Cel bun de casă."
+   ],
+   [
+    "Lăcătușesc",
+    "Pentru metal și dălți."
+   ],
+   [
+    "De cauciuc",
+    "Pentru gresie, mobilă și piese fragile."
+   ]
+  ],
+  "greseli": [
+   "Lovești cu el în alt ciocan. Sar așchii.",
+   "Îl folosești cu coada crăpată sau cu capul slăbit."
+  ],
+  "intretinere": "Verifică înainte de lucru dacă se mișcă capul. Schimbă coada crăpată.",
+  "protectie": [
+   "Ochelari de protecție"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   },
+   {
+    "nume": "Universitatea Georgia – Siguranța sculelor",
+    "url": "https://fmd.uga.edu/wp-content/uploads/tool_safety_2018.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "ranga",
+  "nume": "Rangă și levier",
+  "grup": "Lovit și desprins",
+  "icon": "ciocan",
+  "ce": "Bară de oțel îndoită, cu vârf plat și crestătură pentru cuie. Transformă o forță mică în una mare.",
+  "folos": [
+   "Scoți cuie mari, desfaci paleți, ridici o lespede"
+  ],
+  "cum": [
+   "Bagă vârful plat sub piesă, bătând ușor cu ciocanul.",
+   "Pune un lemn dedesubt, ca punct de sprijin.",
+   "Apasă treptat și mută ranga pe măsură ce se ridică piesa."
+  ],
+  "tipuri": [
+   [
+    "30-40 cm",
+    "Cuie și baghete."
+   ],
+   [
+    "60-90 cm",
+    "Paleți și demolări mici."
+   ]
+  ],
+  "greseli": [
+   "Te lași cu toată greutatea. Când cedează, cazi.",
+   "Bagi mâna sub piesa ridicată."
+  ],
+  "intretinere": "Îndreaptă vârful știrbit cu pila.",
+  "protectie": [
+   "Mănuși",
+   "Ochelari",
+   "Bocanci"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "dalta",
+  "nume": "Daltă pentru lemn",
+  "grup": "Tăiat și cioplit",
+  "icon": "dalta",
+  "ce": "O lamă cu vârf drept, ascuțit ca briciul, cu care scoți lemn exact unde vrei.",
+  "folos": [
+   "Faci locaș pentru balamale și yale, cureți îmbinări"
+  ],
+  "cum": [
+   "Fixează piesa în menghină sau cu cleme.",
+   "Trasează conturul și crestează-l, cu teșitura spre partea pe care o scoți.",
+   "Scoate straturi subțiri, împingând dinspre tine."
+  ],
+  "tipuri": [
+   [
+    "6, 12 și 25 mm",
+    "Trei lățimi ajung la început."
+   ]
+  ],
+  "greseli": [
+   "Ții mâna liberă în fața tăișului.",
+   "Lucrezi cu o daltă tocită. Îți cere forță și alunecă."
+  ],
+  "intretinere": "Ascute-o des pe piatră și pune-i capac.",
+  "protectie": [
+   "Ochelari",
+   "Nicio mână în fața lamei"
+  ],
+  "ghiduri": [
+   "cum-ascuti-un-cutit",
+   "cum-faci-o-cutie-din-lemn"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "cutter",
+  "nume": "Cutter",
+  "grup": "Tăiat și cioplit",
+  "icon": "cutter",
+  "ce": "Cuțit cu lamă subțire, care se retrage și se schimbă. Taie curat carton, folie, mochetă, gips-carton.",
+  "folos": [
+   "Tai carton, folie, tapet, gips-carton, izolație"
+  ],
+  "cum": [
+   "Scoate doar cât îți trebuie din lamă și blocheaz-o.",
+   "Ține rigla metalică și degetele în afara liniei de tăiere.",
+   "Fă mai multe treceri ușoare în loc de una adâncă."
+  ],
+  "tipuri": [
+   [
+    "Cu lamă segmentată",
+    "Rupi vârful tocit și continui."
+   ],
+   [
+    "Cu lamă trapez",
+    "Mai rigid, pentru gips-carton și mochetă."
+   ]
+  ],
+  "greseli": [
+   "Tai spre tine sau pe genunchi.",
+   "Îl lași deschis pe masă."
+  ],
+  "intretinere": "Schimbă lama des. Strânge lamele vechi într-o cutie închisă, nu direct în gunoi.",
+  "protectie": [
+   "Mănuși rezistente la tăiere"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "ferastrau-de-mana",
+  "nume": "Ferăstrău de mână",
+  "grup": "Tăiat și cioplit",
+  "icon": "ferastrau",
+  "ce": "Lamă cu dinți pentru lemn. Ieftin, silențios și sigur pentru tăieturi mici.",
+  "folos": [
+   "Tai scânduri, șipci, crengi"
+  ],
+  "cum": [
+   "Fixează lemnul și trasează linia.",
+   "Începe cu câteva trageri spre tine, cu lama sprijinită de degetul mare ținut sus, departe de dinți.",
+   "Taie cu mișcări lungi, la vreo 45 de grade, fără să apeși.",
+   "Sprijină bucata care cade, ca să nu rupă lemnul."
+  ],
+  "tipuri": [
+   [
+    "Pentru tăiat de-a latul",
+    "Dinți mici și deși."
+   ],
+   [
+    "Cu spate rigid",
+    "Pentru îmbinări drepte."
+   ],
+   [
+    "Pliabil de grădină",
+    "Pentru crengi verzi."
+   ]
+  ],
+  "greseli": [
+   "Apeși tare și lama se îndoaie.",
+   "Tai lemn cu cuie în el."
+  ],
+  "intretinere": "După lucru, șterge lama cu o cârpă ușor unsă. Pune apărătoarea pe dinți.",
+  "protectie": [
+   "Ochelari"
+  ],
+  "ghiduri": [
+   "cum-faci-o-cutie-din-lemn",
+   "cum-tai-si-altoiesti-pomii"
+  ],
+  "surse": [
+   {
+    "nume": "Universitatea Georgia – Siguranța sculelor",
+    "url": "https://fmd.uga.edu/wp-content/uploads/tool_safety_2018.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "bonfaier",
+  "nume": "Bonfaier",
+  "grup": "Tăiat și cioplit",
+  "icon": "ferastrau",
+  "ce": "Un cadru cu o lamă subțire, cu dinți fini, pentru metal și plastic tare.",
+  "folos": [
+   "Tai șuruburi, țeavă, profil, tijă filetată"
+  ],
+  "cum": [
+   "Montează lama cu dinții spre înainte și întinde-o bine.",
+   "Prinde piesa în menghină, cu tăietura aproape de fălci.",
+   "Apasă la dus și ridică ușor la întors. Cam o mișcare pe secundă."
+  ],
+  "tipuri": [
+   [
+    "18 dinți pe țol",
+    "Metal gros."
+   ],
+   [
+    "24-32 dinți pe țol",
+    "Tablă și țeavă subțire."
+   ]
+  ],
+  "greseli": [
+   "Tai tablă subțire cu dinți mari. Se agață și se rup.",
+   "Grăbești și arzi lama."
+  ],
+  "intretinere": "Slăbește lama după lucru. Pilește marginile tăieturii, pentru că sunt tăioase.",
+  "protectie": [
+   "Ochelari",
+   "Mănuși la manevrat bucățile tăiate"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "topor",
+  "nume": "Topor",
+  "grup": "Tăiat și cioplit",
+  "icon": "topor",
+  "ce": "Cap greu, cu tăiș, pe o coadă. Despică și cioplește.",
+  "folos": [
+   "Despici lemne de foc, cioplești țăruși, cureți crengi căzute"
+  ],
+  "cum": [
+   "Pune butucul de despicat pe un suport lat și solid, nu pe pământ.",
+   "Stai cu picioarele depărtate. Nimeni la mai puțin de 3 metri, mai ales în față și în spate.",
+   "Lovește drept. Dacă ratezi, toporul trebuie să se oprească în suport, nu în picior."
+  ],
+  "tipuri": [
+   [
+    "De despicat",
+    "Cap gros, ca o pană."
+   ],
+   [
+    "Secure mică",
+    "Pentru vreascuri și drumeție."
+   ]
+  ],
+  "greseli": [
+   "Lucrezi cu capul slăbit sau cu coada crăpată.",
+   "Lovești cu muchia toporului în alt topor.",
+   "Ții lemnul cu mâna. Folosește alt băț ca să-l ții drept."
+  ],
+  "intretinere": "Ascute tăișul, dă coada cu ulei de in și pune-i teacă. Cârpele cu ulei de in se pot aprinde singure: întinde-le la uscat afară.",
+  "protectie": [
+   "Ochelari",
+   "Bocanci cu bombeu"
+  ],
+  "ghiduri": [
+   "cum-ascuti-un-topor",
+   "cum-faci-un-topor",
+   "cum-aprinzi-focul-metode-amnar-vreascuri-vreme-umeda"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   },
+   {
+    "nume": "Universitatea Illinois – Întreținerea uneltelor de grădină",
+    "url": "https://extension.illinois.edu/sites/default/files/garden_tool_maintenance.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "bormasina",
+  "nume": "Bormașină",
+  "grup": "Scule electrice",
+  "icon": "bormasina",
+  "ce": "Motor care învârte un burghiu. Cu percuție, intră și în zidărie.",
+  "folos": [
+   "Găurești lemn, metal și pereți",
+   "Înșurubezi cu turație mică"
+  ],
+  "cum": [
+   "Verifică peretele cu un detector de cabluri și țevi.",
+   "Alege burghiul după material și strânge bine mandrina.",
+   "Pornește încet, drept, cu ambele mâini. Crește turația după ce a prins."
+  ],
+  "tipuri": [
+   [
+    "Cu acumulator",
+    "Destul pentru mobilă și lemn."
+   ],
+   [
+    "Cu percuție",
+    "Cărămidă plină și zidărie."
+   ],
+   [
+    "Rotopercutor SDS",
+    "Beton."
+   ]
+  ],
+  "greseli": [
+   "Folosești percuția pe faianță sau pe metal.",
+   "Porți mănuși largi lângă burghiu."
+  ],
+  "intretinere": "Suflă praful din fante. Nu lăsa acumulatorul în ger sau la soare.",
+  "protectie": [
+   "Ochelari",
+   "Mască la zidărie",
+   "Căști antifonice la percuție"
+  ],
+  "ghiduri": [
+   "cum-folosesti-o-bormasina",
+   "tipuri-de-suruburi-capete-si-dibluri"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "autofiletanta",
+  "nume": "Mașină de înșurubat",
+  "grup": "Scule electrice",
+  "icon": "bormasina",
+  "ce": "O bormașină mică, cu ambreiaj reglabil. Se oprește singură la forța aleasă, ca să nu rupă șurubul.",
+  "folos": [
+   "Montezi mobilă, gips-carton, terase din lemn"
+  ],
+  "cum": [
+   "Alege vârful potrivit și ambreiajul pe o valoare mică. Crește până intră șurubul la nivel.",
+   "Fă o gaură de ghidaj la marginea lemnului, ca să nu crape.",
+   "Apasă drept și pornește încet."
+  ],
+  "tipuri": [
+   [
+    "12 V",
+    "Ușoară, pentru mobilă."
+   ],
+   [
+    "18 V",
+    "Pentru lemn gros și lucru mult."
+   ],
+   [
+    "Cu impact",
+    "Forță mare, zgomot mare. Cere vârfuri speciale."
+   ]
+  ],
+  "greseli": [
+   "Pui ambreiajul la maximum și rupi capul șurubului."
+  ],
+  "intretinere": "Încarcă acumulatorul doar cu încărcătorul lui. Nu folosi unul umflat sau crăpat.",
+  "protectie": [
+   "Ochelari"
+  ],
+  "ghiduri": [
+   "cum-folosesti-o-surubelnita",
+   "cum-faci-un-pat",
+   "cum-faci-o-mobila-simpla"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "ferastrau-pendular",
+  "nume": "Ferăstrău pendular",
+  "grup": "Scule electrice",
+  "icon": "ferastrau",
+  "ce": "Ferăstrău electric cu o pânză îngustă, care se mișcă în sus și în jos. Taie curbe.",
+  "folos": [
+   "Decupezi blaturi, tai curbe în placaj, scurtezi polițe"
+  ],
+  "cum": [
+   "Alege pânza pentru material și verific-o că e strânsă.",
+   "Fixează piesa și verifică să nu fie nimic dedesubt.",
+   "Pornește-l înainte să atingă materialul și ține talpa lipită de piesă."
+  ],
+  "tipuri": [
+   [
+    "Pânză cu dinți rari",
+    "Tăiere rapidă în lemn."
+   ],
+   [
+    "Pânză cu dinți fini",
+    "Margine curată la PAL."
+   ],
+   [
+    "Pânză pentru metal",
+    "Turație mică."
+   ]
+  ],
+  "greseli": [
+   "Împingi cu forța. Pânza se îndoaie și taie strâmb.",
+   "Ții mâna sub piesă."
+  ],
+  "intretinere": "Schimbă pânza când fumegă lemnul. Curăță talpa.",
+  "protectie": [
+   "Ochelari",
+   "Căști antifonice",
+   "Mască la PAL și MDF"
+  ],
+  "ghiduri": [
+   "cum-faci-o-mobila-simpla"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "ferastrau-circular",
+  "nume": "Ferăstrău circular de mână",
+  "grup": "Scule electrice",
+  "icon": "ferastrau",
+  "ce": "Disc dințat care taie drept și repede. Una dintre sculele cu cele mai grave accidente, deci cere atenție la fiecare tăietură.",
+  "folos": [
+   "Tai scânduri, OSB și placaj în linie dreaptă"
+  ],
+  "cum": [
+   "Scoate-l din priză și reglează adâncimea: discul trece cu câțiva milimetri de piesă.",
+   "Verifică apărătoarea de jos: trebuie să se închidă singură.",
+   "Sprijină piesa ca tăietura să se deschidă, nu să se strângă pe disc.",
+   "Ține-l cu ambele mâini, stai lateral față de linia discului și lasă-l să ajungă la turație.",
+   "După tăiere, așteaptă să se oprească discul înainte să-l pui jos."
+  ],
+  "tipuri": [
+   [
+    "Cu cablu",
+    "Forță constantă."
+   ],
+   [
+    "Cu acumulator",
+    "Comod la tăieturi puține."
+   ]
+  ],
+  "greseli": [
+   "Blochezi apărătoarea cu o pană.",
+   "Tragi discul înapoi cât se învârte. Poate sări spre tine."
+  ],
+  "intretinere": "Schimbă discul tocit. Curăță rășina de pe el cu scula scoasă din priză.",
+  "protectie": [
+   "Ochelari",
+   "Căști antifonice",
+   "Mască",
+   "Fără mănuși largi sau mâneci atârnate"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "polizor-unghiular",
+  "nume": "Polizor unghiular (flex)",
+  "grup": "Scule electrice",
+  "icon": "polizor",
+  "ce": "Un disc care se rotește cu peste 10.000 de ture pe minut. Taie și șlefuiește metal, piatră și beton.",
+  "folos": [
+   "Tai fier, gresie groasă și beton",
+   "Cureți sudura și rugina"
+  ],
+  "cum": [
+   "Alege discul pentru material. Turația scrisă pe disc trebuie să fie cel puțin cât cea de pe aparat.",
+   "Verifică discul să nu fie crăpat sau umed. Montează apărătoarea între tine și disc, și mânerul lateral.",
+   "Ține-l cu ambele mâini și lasă-l să ajungă la turație înainte să atingi piesa.",
+   "Apasă puțin. Așteaptă să se oprească de tot înainte să-l lași jos."
+  ],
+  "tipuri": [
+   [
+    "115-125 mm",
+    "Cel potrivit pentru acasă."
+   ],
+   [
+    "230 mm",
+    "Greu și puternic. Nu e pentru începători."
+   ],
+   [
+    "Disc de tăiere, disc de polizare",
+    "Nu le schimba între ele: cel de tăiere se sparge dacă apeși din lateral."
+   ]
+  ],
+  "greseli": [
+   "Scoți apărătoarea ca să încapă un disc mai mare. Discul poate exploda.",
+   "Lucrezi lângă lemn, benzină sau cârpe. Scânteile aprind la câțiva metri.",
+   "Îl folosești deasupra capului."
+  ],
+  "intretinere": "Ține discurile la uscat și aruncă-le pe cele căzute pe jos. Suflă praful din fante.",
+  "protectie": [
+   "Vizieră peste ochelari",
+   "Căști antifonice",
+   "Mască cu filtru",
+   "Mănuși",
+   "Haine strânse pe corp, din bumbac gros sau piele"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "SafeWork SA (Australia) – Polizorul unghiular",
+    "url": "https://safework.sa.gov.au/workplaces/plant-tools-and-vehicles/angle-grinders",
+    "limba": "en"
+   },
+   {
+    "nume": "OSHA (SUA) – Fișă despre polizorul unghiular",
+    "url": "https://www.osha.gov/sites/default/files/2018-12/fy15_sh-27664-sh5_Toolbox_Angle_Grinder.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "slefuitor",
+  "nume": "Șlefuitor cu excentric",
+  "grup": "Scule electrice",
+  "icon": "polizor",
+  "ce": "O talpă rotundă cu șmirghel, care se rotește și vibrează. Lasă lemnul neted, fără urme adânci.",
+  "folos": [
+   "Cureți lac și vopsea, netezești lemn înainte de finisaj"
+  ],
+  "cum": [
+   "Începe cu granulație mare (80), apoi 120, apoi 180. Nu sări peste trepte.",
+   "Pune-l pe lemn și abia apoi pornește-l.",
+   "Mișcă-l încet, în benzi suprapuse, fără să apeși."
+  ],
+  "tipuri": [
+   [
+    "Cu excentric",
+    "Universal."
+   ],
+   [
+    "Cu bandă",
+    "Scoate mult, repede. Sapă ușor."
+   ],
+   [
+    "Delta",
+    "Pentru colțuri."
+   ]
+  ],
+  "greseli": [
+   "Șlefuiești vopsea veche. În casele vechi poate avea plumb.",
+   "Apeși tare și lași cercuri."
+  ],
+  "intretinere": "Golește sacul de praf. Praful de lemn arde ușor, deci nu-l lăsa grămadă.",
+  "protectie": [
+   "Mască cu filtru FFP2",
+   "Ochelari",
+   "Căști antifonice"
+  ],
+  "ghiduri": [
+   "cum-faci-o-mobila-simpla",
+   "cum-faci-o-cutie-din-lemn"
+  ],
+  "surse": [
+   {
+    "nume": "OSHA (SUA) – Scule de mână și electrice, broșura 3080",
+    "url": "https://osha.gov/Publications/osha3080.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "letcon",
+  "nume": "Letcon și pistol de lipit",
+  "grup": "Scule electrice",
+  "icon": "letcon",
+  "ce": "Un vârf încălzit la peste 300 de grade, care topește aliajul de lipit.",
+  "folos": [
+   "Lipești fire, mufe și piese electronice"
+  ],
+  "cum": [
+   "Scoate aparatul de reparat din priză sau scoate-i bateria.",
+   "Încălzește locul lipiturii, nu aliajul. Atinge apoi aliajul de piesă.",
+   "Lasă lipitura să se răcească fără să o miști. Trebuie să fie netedă."
+  ],
+  "tipuri": [
+   [
+    "Letcon cu temperatură reglabilă",
+    "Cel mai bun pentru electronică."
+   ],
+   [
+    "Pistol",
+    "Se încălzește repede, pentru fire groase."
+   ]
+  ],
+  "greseli": [
+   "Îl lași pe masă fără suport.",
+   "Lucrezi fără aerisire."
+  ],
+  "intretinere": "Curăță vârful pe burete umed și acoperă-l cu puțin aliaj înainte să-l oprești.",
+  "protectie": [
+   "Ochelari",
+   "Geam deschis sau aspirare",
+   "Spală-te pe mâini după aliajul cu plumb"
+  ],
+  "ghiduri": [
+   "cum-lipesti-cu-letcon-sau-pistol-de-lipit",
+   "cum-schimbi-benzile-led-la-un-televizor"
+  ],
+  "surse": []
+ },
+ {
+  "slug": "scara",
+  "nume": "Scară",
+  "grup": "Lucru la înălțime",
+  "icon": "scara",
+  "ce": "Nu pare sculă, dar e printre cele mai periculoase din casă. Se folosește puțin timp și la lucrări ușoare.",
+  "folos": [
+   "Schimbi un bec, cureți o streașină, ajungi la pod"
+  ],
+  "cum": [
+   "Verifică picioarele, treptele și blocajul. Pune-o pe loc tare și drept.",
+   "Scara sprijinită: la 4 metri înălțime, baza stă la 1 metru de perete.",
+   "Urcă cu fața la ea și păstrează trei puncte de contact: două picioare și o mână.",
+   "Ține-ți mijlocul între laturile scării. Dacă nu ajungi, coboară și mut-o."
+  ],
+  "tipuri": [
+   [
+    "Dublă, cu trepte late",
+    "Pentru casă."
+   ],
+   [
+    "Sprijinită",
+    "Trebuie legată sau ținută jos."
+   ],
+   [
+    "Din fibră de sticlă",
+    "Când lucrezi aproape de curent."
+   ]
+  ],
+  "greseli": [
+   "Urci pe ultimele trei trepte ale scării sprijinite.",
+   "O pui pe ladă, paleți sau zăpadă.",
+   "O sprijini de jgheab sau de geam."
+  ],
+  "intretinere": "Curăță noroiul de pe trepte. Aruncă scara cu trepte îndoite sau picioare lipsă.",
+  "protectie": [
+   "Pantofi închiși, cu talpă care nu alunecă",
+   "Cineva care ține scara"
+  ],
+  "ghiduri": [
+   "cum-schimbi-un-bec",
+   "cum-tai-si-altoiesti-pomii",
+   "cum-faci-un-acoperis"
+  ],
+  "surse": [
+   {
+    "nume": "HSE (Marea Britanie) – Tipuri de scări și folosirea lor",
+    "url": "https://hse.gov.uk/work-at-height/ladders/types-of-ladder.htm",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "cazma-si-lopata",
+  "nume": "Cazma și lopată",
+  "grup": "Grădină",
+  "icon": "cazma",
+  "ce": "Cazmaua are lama dreaptă și taie pământul. Lopata e scobită și îl mută.",
+  "folos": [
+   "Sapi straturi, gropi pentru pomi și șanțuri",
+   "Muți nisip și compost"
+  ],
+  "cum": [
+   "Apasă cazmaua cu talpa bocancului, drept în jos, nu înclinat.",
+   "Ia bucăți mici. Ține coada aproape de corp și ridică din genunchi.",
+   "Întoarce-te cu tot corpul când arunci, nu doar din spate."
+  ],
+  "tipuri": [
+   [
+    "Cazma dreaptă",
+    "Săpat și margini."
+   ],
+   [
+    "Furcă de săpat",
+    "Pământ greu, fără să tai râmele și rădăcinile."
+   ]
+  ],
+  "greseli": [
+   "Sapi pământ ud. Se întărește în bulgări.",
+   "Sapi fără să știi pe unde trec cablurile și țevile."
+  ],
+  "intretinere": "Spală lama, usuc-o și dă-o cu ulei. Ascute muchia cu pila o dată pe an.",
+  "protectie": [
+   "Bocanci",
+   "Mănuși"
+  ],
+  "ghiduri": [
+   "cum-pregatesti-terenul-arat-sapat-prasit",
+   "cum-plantezi-un-pom-fructifer",
+   "compost"
+  ],
+  "surse": [
+   {
+    "nume": "Universitatea Illinois – Întreținerea uneltelor de grădină",
+    "url": "https://extension.illinois.edu/sites/default/files/garden_tool_maintenance.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "sapa",
+  "nume": "Sapă și săpăligă",
+  "grup": "Grădină",
+  "icon": "cazma",
+  "ce": "O lamă prinsă în unghi pe o coadă lungă. Taie buruienile și afânează stratul de sus.",
+  "folos": [
+   "Prășești, faci rânduri, acoperi semințe, mușuroiești"
+  ],
+  "cum": [
+   "Lucrează pe vreme uscată, ca buruienile tăiate să se usuce.",
+   "Taie la 2-3 cm adâncime, trăgând spre tine, fără să lovești rădăcinile plantelor.",
+   "Ține spatele drept și schimbă mâna din când în când."
+  ],
+  "tipuri": [
+   [
+    "Sapă lată",
+    "Mușuroit și rânduri."
+   ],
+   [
+    "Săpăligă",
+    "Între plante."
+   ],
+   [
+    "Oscilantă",
+    "Taie la dus și la întors."
+   ]
+  ],
+  "greseli": [
+   "Prășești adânc și tai rădăcinile legumelor.",
+   "O lași pe jos cu lama în sus."
+  ],
+  "intretinere": "Pilește muchia când nu mai taie. Dă coada cu ulei de in, iar cârpa pune-o la uscat întinsă, afară.",
+  "protectie": [
+   "Mănuși",
+   "Încălțări închise"
+  ],
+  "ghiduri": [
+   "cum-pregatesti-terenul-arat-sapat-prasit",
+   "cum-ingrijesti-plantele-din-solar"
+  ],
+  "surse": [
+   {
+    "nume": "Universitatea Illinois – Întreținerea uneltelor de grădină",
+    "url": "https://extension.illinois.edu/sites/default/files/garden_tool_maintenance.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "foarfeca-de-pomi",
+  "nume": "Foarfecă de pomi",
+  "grup": "Grădină",
+  "icon": "foarfeca",
+  "ce": "Foarfecă puternică pentru crengi. O tăietură curată se vindecă repede.",
+  "folos": [
+   "Tai crengi până la 2 cm, butași, trandafiri, viță"
+  ],
+  "cum": [
+   "Pune lama tăioasă spre partea care rămâne pe plantă.",
+   "Taie înclinat, puțin deasupra unui mugure care privește în afară.",
+   "Dacă trebuie să răsucești, creanga e prea groasă. Ia ferăstrăul."
+  ],
+  "tipuri": [
+   [
+    "Cu lame care trec una pe lângă alta",
+    "Pentru lemn verde."
+   ],
+   [
+    "Cu nicovală",
+    "Pentru crengi uscate."
+   ],
+   [
+    "Cu mânere lungi",
+    "Crengi de până la 4 cm."
+   ]
+  ],
+  "greseli": [
+   "Treci de la un pom bolnav la unul sănătos fără să cureți lama."
+  ],
+  "intretinere": "Șterge seva, dezinfectează cu alcool, ascute lama și pune o picătură de ulei.",
+  "protectie": [
+   "Mănuși",
+   "Ochelari când tai deasupra capului"
+  ],
+  "ghiduri": [
+   "cum-tai-si-altoiesti-pomii"
+  ],
+  "surse": [
+   {
+    "nume": "Universitatea Illinois – Întreținerea uneltelor de grădină",
+    "url": "https://extension.illinois.edu/sites/default/files/garden_tool_maintenance.pdf",
+    "limba": "en"
+   }
+  ]
+ },
+ {
+  "slug": "motocoasa",
+  "nume": "Motocoasă și trimmer",
+  "grup": "Grădină",
+  "icon": "motocoasa",
+  "ce": "Un motor pe o tijă, cu fir de nailon sau cu disc. Taie iarba unde nu ajunge mașina de tuns.",
+  "folos": [
+   "Cosești margini, pante și iarbă înaltă"
+  ],
+  "cum": [
+   "Citește manualul, montează apărătoarea și curelele.",
+   "Strânge pietrele, sârma și sticlele de pe teren.",
+   "Ține pe oricine la cel puțin 15 metri. Oprește motorul dacă se apropie cineva.",
+   "Ține capul aproape de sol și mișcă-l dintr-o parte în alta. Oprește-l înainte să cureți iarba din el."
+  ],
+  "tipuri": [
+   [
+    "Cu fir",
+    "Iarbă. Pentru majoritatea grădinilor."
+   ],
+   [
+    "Cu disc",
+    "Lăstari și mărăcini. Poate sări brusc dacă lovește ceva tare."
+   ],
+   [
+    "Cu acumulator",
+    "Mai silențioasă, pentru curți mici."
+   ]
+  ],
+  "greseli": [
+   "Lucrezi fără apărătoare.",
+   "Alimentezi cu motorul cald sau fumând."
+  ],
+  "intretinere": "Curăță iarba de sub apărătoare. Golește benzina dacă nu o folosești o lună.",
+  "protectie": [
+   "Ochelari și vizieră, nu doar vizieră",
+   "Căști antifonice",
+   "Bocanci",
+   "Pantaloni lungi"
+  ],
+  "ghiduri": [],
+  "surse": [
+   {
+    "nume": "STIHL – Siguranța la motocoasă",
+    "url": "https://www.stihl.co.uk/en/garden-ideas-and-advice/power-tool-maintenance/grass-trimmer-tips/grass-trimmer-safety",
+    "limba": "en"
+   }
+  ]
+ }
+]

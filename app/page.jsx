@@ -1,71 +1,55 @@
 import Link from 'next/link';
-import { Printer, QrCode, ShieldCheck } from 'lucide-react';
+import { CloudDownload, Phone } from 'lucide-react';
+import { CALCULE, CONVERTOR } from '@/lib/calcule';
 import { catalog } from '@/lib/date';
+import { domenii } from '@/lib/domenii';
 import Cautare from '@/components/Cautare';
+import Descopera from '@/components/Descopera';
 import Glob from '@/components/Glob';
 import Icon from '@/components/Icon';
-import Lista from '@/components/Lista';
-import lat from './_img/lat.webp';
-import mic from './_img/mic.webp';
 
-// pozitiile pictogramelor din imagini, in procente: x, y, latime pe ecran lat; x, y, latime pe telefon
-const SCENA = [
-  ['Supraviețuire', 'supravietuire', 12.5, 25.5, 13, 13.75, 21.5, 24],
-  ['Orientare', 'orientare-si-navigatie', 28.75, 36.5, 11.5],
-  ['Scule și bricolaj', 'scule-si-bricolaj', 13.75, 72.5, 14.5, 13.75, 77, 24],
-  ['Grădinărit', 'gradinarit-si-agricultura', 87.5, 25.5, 13, 86.25, 21.5, 24],
-  ['Casă și instalații', 'casa-si-instalatii', 71.25, 36.5, 11.5],
-  ['Auto și mecanică', 'auto-si-mecanica', 86.25, 73.5, 15, 86.25, 77, 24],
-];
+// domeniile din jurul globului: x, y in procente din patratul globului
+const ORBITA = { natura: [13, 16], atelier: [2, 47], energie: [14, 79], mecanica: [86, 79], gradina: [98, 47], bucatarie: [87, 16] };
+const SCURT = { natura: 'Supraviețuire', atelier: 'Casă și atelier', energie: 'Energie', mecanica: 'Auto', gradina: 'Grădină', bucatarie: 'Bucătărie' };
+const INTREBARI = [['Curge robinetul', 'cum-schimbi-un-robinet'], ['Nu pornește mașina', 'cum-pornesti-masina-cu-cabluri'], ['Fac pâine', 'paine-simpla-cu-drojdie'], ['S-a oprit curentul', 'ce-faci-o-saptamana-fara-curent-apa-sau-gaz'], ['Plec pe munte', 'cum-alegi-echipamentul-pentru-drumetie']];
+export const metadata = { alternates: { canonical: '/' } };
 
 export default async function Acasa() {
-  const { categorii, ghiduri } = await catalog();
+  const { categorii, ghiduri } = await catalog(), dom = domenii(categorii), gata = ghiduri.filter((g) => g.gata);
   const nume = Object.fromEntries(categorii.map((c) => [c.slug, c.nume]));
-  const lansare = ghiduri.filter((g, i, t) => g.gata && t.findIndex((x) => x.gata && x.categorie === g.categorie) === i).slice(0, 12);
   return (
     <>
       <section className="erou">
-        <div className="scena">
-          <picture>
-            <source media="(max-width: 700px)" srcSet={mic.src} width={mic.width} height={mic.height} />
-            <img src={lat.src} width={lat.width} height={lat.height} alt="" fetchPriority="high" />
-          </picture>
+        <div className="text-erou">
+          <h1>Tot ce ai nevoie să știi.</h1>
+          <p className="intro">{gata.length} de ghiduri practice, pas cu pas. Le citești, le printezi sau le iei cu tine fără internet.</p>
+          <Cautare ghiduri={ghiduri} categorii={categorii} mare />
+          <ul className="intrebari" aria-label="Căutări dese">{INTREBARI.filter(([, s]) => gata.some((g) => g.slug === s)).map(([t, s]) => <li key={s}><Link href={'/ghid/' + s}>{t}</Link></li>)}</ul>
+        </div>
+        <div className="lume">
           <Glob />
-          {SCENA.map(([t, u, x, y, l, mx, my, ml]) => (
-            <Link key={u} href={'/categorii/' + u} className={'punct' + (mx ? '' : ' doarlat')} style={{ '--x': x + '%', '--y': y + '%', '--l': l + '%', '--mx': mx + '%', '--my': my + '%', '--ml': ml + '%' }}><span>{t}</span></Link>
-          ))}
+          <nav aria-label="Domenii în jurul globului">{dom.filter((d) => ORBITA[d.slug]).map((d) => <a key={d.slug} href={'#' + d.slug} className={'nod ' + d.slug} style={{ left: ORBITA[d.slug][0] + '%', top: ORBITA[d.slug][1] + '%' }}><i className={'sem ' + d.slug}><Icon name={d.icon} size={26} /></i>{SCURT[d.slug]}</a>)}</nav>
         </div>
-        <h1>Tot ce ai nevoie să știi.</h1>
-        <p className="deviza">Cunoaște. Învață. Aplică.</p>
-        <Cautare ghiduri={ghiduri} categorii={categorii} mare />
-        <nav className="sase" aria-label="Domenii principale">
-          {[['Reparații', 'casa-si-instalatii', 'wrench'], ['Supraviețuire', 'supravietuire', 'flame'], ['Grădinărit', 'gradinarit-si-agricultura', 'sprout'], ['Electronică și IT', 'electronica-si-it', 'cpu'], ['Orientare', 'orientare-si-navigatie', 'compass'], ['Mecanică', 'auto-si-mecanica', 'car']].map(([t, u, i]) => (
-            <Link key={u} href={'/categorii/' + u}><Icon name={i} size={34} />{t}</Link>
-          ))}
-        </nav>
       </section>
-      <section className="banda">
-        <h2>Începe cu unul dintre ele</h2>
-        <Lista ghiduri={lansare} nume={nume} />
-        <p className="nota"><Link className="btn" href="/cauta">Toate cele {ghiduri.filter((g) => g.gata).length} de ghiduri</Link></p>
-      </section>
+      <section className="banda" id="descopera"><Descopera ghiduri={gata.map((g) => ({ slug: g.slug, titlu: g.titlu, categorie: g.categorie, dificultate: g.dificultate, numeCat: nume[g.categorie] }))} domenii={dom.map((d) => ({ slug: d.slug, nume: d.nume, categorii: d.categorii.map((c) => c.slug) }))} /></section>
+      <section className="banda module" aria-label="Unelte OMNIS">{[['/academia', 'academia', 'Academia', 'Trasee de învățare, de la primul ghid la test.', 'atelier'], ['/scule', 'scule', 'Enciclopedia sculelor', 'Ce e fiecare sculă și cum o ții în mână.', 'mecanica'], ['/gradina', 'calendar', 'Calendarul grădinii', 'Ce semeni și ce culegi luna asta.', 'gradina'], ['/navigator', 'navigator', 'Navigator', 'Busolă, coordonate, ora apusului.', 'energie']].map(([u, i, t, d, c]) => <Link key={u} href={u}><i className={'sem ' + c}><Icon name={i} size={28} /></i><strong>{t}</strong><span>{d}</span></Link>)}</section>
       <section className="banda" id="categorii">
-        <h2>Toate domeniile</h2>
-        <div className="carduri">
-          {[...categorii].sort((a, b) => (b.gata > 0) - (a.gata > 0)).map((c) => (
-            <Link key={c.slug} href={'/categorii/' + c.slug} className="card">
-              <i><Icon name={c.icon} size={28} /></i>
-              <strong>{c.nume}</strong>
-              <span>{c.descriere}</span>
-              <small>{c.gata ? (c.gata === 1 ? '1 ghid gata' : c.gata + ' ghiduri gata') + ' din ' + c.total : 'În lucru'}</small>
-            </Link>
-          ))}
-        </div>
+        <h2>Biblioteca, pe domenii</h2>
+        <div className="domenii">{dom.map((d) => (
+          <article key={d.slug} id={d.slug}>
+            <i className={'sem ' + d.slug}><Icon name={d.icon} size={28} /></i>
+            <h3>{d.nume}</h3><p>{d.descriere}</p>
+            <ul>{d.categorii.map((c) => <li key={c.slug}><Link href={'/categorii/' + c.slug}>{c.nume}<span>{c.gata}</span></Link></li>)}</ul>
+          </article>
+        ))}</div>
       </section>
-      <section className="banda trei">
-        <div><Printer aria-hidden="true" /><h3>Se printează curat</h3><p>Fiecare ghid iese pe A4, alb-negru sau color, fără meniuri și fundaluri.</p></div>
-        <div><QrCode aria-hidden="true" /><h3>Cod QR pe foaie</h3><p>De pe hârtie ajungi înapoi la ghid sau la filmul care îți arată mișcările.</p></div>
-        <div><ShieldCheck aria-hidden="true" /><h3>Știi pe ce te bazezi</h3><p>Pericolele sunt primele, iar sursele și starea verificării apar la fiecare ghid.</p></div>
+      <section className="banda calcule">
+        <div><h2>Calculează înainte să cumperi</h2><p>Câți saci de ciment, câte cutii de gresie, cât ține bateria. Vezi și formula, nu doar rezultatul.</p><Link className="btn" href="/calculatoare">Toate calculatoarele</Link></div>
+        <ul className="sculeti">{[...CALCULE.filter((c) => ['beton', 'vopsea', 'gresie-si-faianta', 'sistem-fotovoltaic', 'rezervor'].includes(c.slug)), CONVERTOR].map((c) => <li key={c.slug}><Link href={'/calculatoare/' + c.slug}><Icon name={c.icon} size={26} /><span><strong>{c.nume}</strong>{c.scurt}</span></Link></li>)}</ul>
+      </section>
+      <section className="banda pereche">
+        <Link href="/offline" className="fara"><CloudDownload size={40} strokeWidth={1.5} aria-hidden="true" /><span><strong>Merge și fără internet</strong>Descarci un PDF cu toate ghidurile dintr-un domeniu și îl ai la tine oriunde.</span></Link>
+        <Link href="/urgente" className="acum"><Phone size={40} strokeWidth={1.5} aria-hidden="true" /><span><strong>E o urgență?</strong>Sună la 112, apoi vezi ce faci în primele minute.</span></Link>
       </section>
     </>
   );

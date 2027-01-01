@@ -34,13 +34,13 @@
    "slug": "scule-si-bricolaj",
    "nume": "Scule și bricolaj",
    "icon": "drill",
-   "descriere": "Bormașină, șuruburi, lemn, sudură."
+   "descriere": "Bormașină, șuruburi, ascuțit, măsurat."
   },
   {
    "slug": "casa-si-instalatii",
-   "nume": "Casă și instalații",
+   "nume": "Casă și întreținere",
    "icon": "house",
-   "descriere": "Apă, curent, încălzire, reparații."
+   "descriere": "Uși, dulapuri, mucegai, robinetele generale."
   },
   {
    "slug": "energie",
@@ -134,9 +134,51 @@
   },
   {
    "slug": "geografie",
-   "nume": "Geografie",
-   "icon": "globe",
-   "descriere": "Hărți, vreme, fenomene."
+   "nume": "Cer și vreme",
+   "icon": "vreme",
+   "descriere": "Nori, prognoză, ceas solar."
+  },
+  {
+   "slug": "instalatii-sanitare",
+   "nume": "Instalații sanitare",
+   "icon": "dus",
+   "descriere": "Robinete, chiuvete, țevi, desfundat."
+  },
+  {
+   "slug": "electricitate-in-casa",
+   "nume": "Electricitate în casă",
+   "icon": "priza",
+   "descriere": "Becuri, prize, dulii, tablou."
+  },
+  {
+   "slug": "incalzire-si-climatizare",
+   "nume": "Încălzire și climatizare",
+   "icon": "termometru",
+   "descriere": "Sobă, radiator, răcire, aer curat."
+  },
+  {
+   "slug": "electrocasnice",
+   "nume": "Electrocasnice",
+   "icon": "spalat",
+   "descriere": "Montaj și reparații la mașina de spălat și frigider."
+  },
+  {
+   "slug": "constructii",
+   "nume": "Construcții",
+   "icon": "zid",
+   "descriere": "Acoperiș și cărămidă."
+  },
+  {
+   "slug": "tamplarie",
+   "nume": "Tâmplărie",
+   "icon": "lemn",
+   "descriere": "Cutii, paturi, mobilă simplă."
+  },
+  {
+   "slug": "metal-si-sudura",
+   "nume": "Metal și sudură",
+   "icon": "scanteie",
+   "descriere": "Lipit, sudat, cuțit și topor."
   }
  ],
  "ghiduri": [
@@ -279,7 +321,7 @@
   {
    "slug": "cum-faci-un-ceas-solar",
    "titlu": "Cum faci un ceas solar",
-   "categorie": "orientare-si-navigatie",
+   "categorie": "geografie",
    "dificultate": "Mediu",
    "risc": "Scăzut",
    "lansare": false
@@ -487,7 +529,7 @@
   {
    "slug": "cum-faci-un-cutit",
    "titlu": "Cum faci un cuțit",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "metal-si-sudura",
    "dificultate": "Greu",
    "risc": "Mediu",
    "lansare": false
@@ -495,7 +537,7 @@
   {
    "slug": "cum-faci-un-topor",
    "titlu": "Cum faci un topor",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "metal-si-sudura",
    "dificultate": "Greu",
    "risc": "Mediu",
    "lansare": false
@@ -511,7 +553,7 @@
   {
    "slug": "cum-lipesti-cu-letcon-sau-pistol-de-lipit",
    "titlu": "Cum lipești cu letcon sau pistol de lipit",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "metal-si-sudura",
    "dificultate": "Mediu",
    "risc": "Mediu",
    "lansare": false
@@ -519,7 +561,7 @@
   {
    "slug": "cum-sudezi-cu-un-aparat-standard-electrod",
    "titlu": "Cum sudezi cu un aparat standard (electrod)",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "metal-si-sudura",
    "dificultate": "Greu",
    "risc": "Ridicat",
    "lansare": false
@@ -535,7 +577,7 @@
   {
    "slug": "cum-faci-o-cutie-din-lemn",
    "titlu": "Cum faci o cutie din lemn",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "tamplarie",
    "dificultate": "Mediu",
    "risc": "Mediu",
    "lansare": false
@@ -543,7 +585,7 @@
   {
    "slug": "cum-faci-o-mobila-simpla",
    "titlu": "Cum faci o mobilă simplă",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "tamplarie",
    "dificultate": "Greu",
    "risc": "Mediu",
    "lansare": false
@@ -551,7 +593,7 @@
   {
    "slug": "cum-faci-un-pat",
    "titlu": "Cum faci un pat",
-   "categorie": "scule-si-bricolaj",
+   "categorie": "tamplarie",
    "dificultate": "Greu",
    "risc": "Mediu",
    "lansare": false
@@ -575,7 +617,7 @@
   {
    "slug": "cum-schimbi-un-bec",
    "titlu": "Cum schimbi un bec",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electricitate-in-casa",
    "dificultate": "Ușor",
    "risc": "Mediu",
    "lansare": false
@@ -583,7 +625,7 @@
   {
    "slug": "cum-schimbi-o-priza",
    "titlu": "Cum schimbi o priză",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electricitate-in-casa",
    "dificultate": "Mediu",
    "risc": "Ridicat",
    "lansare": false
@@ -591,7 +633,7 @@
   {
    "slug": "cum-montezi-o-dulie",
    "titlu": "Cum montezi o dulie",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electricitate-in-casa",
    "dificultate": "Mediu",
    "risc": "Ridicat",
    "lansare": false
@@ -599,7 +641,7 @@
   {
    "slug": "cum-e-facuta-instalatia-electrica-a-unei-case",
    "titlu": "Cum e făcută instalația electrică a unei case",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electricitate-in-casa",
    "dificultate": "Greu",
    "risc": "Ridicat",
    "lansare": false
@@ -607,7 +649,7 @@
   {
    "slug": "cum-schimbi-un-robinet",
    "titlu": "Cum schimbi un robinet",
-   "categorie": "casa-si-instalatii",
+   "categorie": "instalatii-sanitare",
    "dificultate": "Mediu",
    "risc": "Scăzut",
    "lansare": false
@@ -615,7 +657,7 @@
   {
    "slug": "cum-montezi-o-chiuveta",
    "titlu": "Cum montezi o chiuvetă",
-   "categorie": "casa-si-instalatii",
+   "categorie": "instalatii-sanitare",
    "dificultate": "Mediu",
    "risc": "Scăzut",
    "lansare": false
@@ -623,7 +665,7 @@
   {
    "slug": "cum-schimbi-un-furtun-de-dus",
    "titlu": "Cum schimbi un furtun de duș",
-   "categorie": "casa-si-instalatii",
+   "categorie": "instalatii-sanitare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
    "lansare": false
@@ -631,7 +673,7 @@
   {
    "slug": "cum-montezi-un-frigider",
    "titlu": "Cum montezi un frigider",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electrocasnice",
    "dificultate": "Ușor",
    "risc": "Scăzut",
    "lansare": false
@@ -639,7 +681,7 @@
   {
    "slug": "cum-montezi-o-masina-de-spalat",
    "titlu": "Cum montezi o mașină de spălat",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electrocasnice",
    "dificultate": "Mediu",
    "risc": "Scăzut",
    "lansare": false
@@ -647,7 +689,7 @@
   {
    "slug": "curge-apa-de-la-masina-de-spalat",
    "titlu": "Curge apă de la mașina de spălat",
-   "categorie": "casa-si-instalatii",
+   "categorie": "electrocasnice",
    "dificultate": "Mediu",
    "risc": "Mediu",
    "lansare": false
@@ -679,7 +721,7 @@
   {
    "slug": "cum-faci-focul-in-soba",
    "titlu": "Cum faci focul în sobă",
-   "categorie": "casa-si-instalatii",
+   "categorie": "incalzire-si-climatizare",
    "dificultate": "Ușor",
    "risc": "Ridicat",
    "lansare": false
@@ -687,7 +729,7 @@
   {
    "slug": "cum-faci-un-acoperis",
    "titlu": "Cum faci un acoperiș",
-   "categorie": "casa-si-instalatii",
+   "categorie": "constructii",
    "dificultate": "Greu",
    "risc": "Ridicat",
    "lansare": false
@@ -695,7 +737,7 @@
   {
    "slug": "cum-faci-caramida-din-pamant",
    "titlu": "Cum faci cărămidă din pământ",
-   "categorie": "casa-si-instalatii",
+   "categorie": "constructii",
    "dificultate": "Mediu",
    "risc": "Scăzut",
    "lansare": false
@@ -703,7 +745,7 @@
   {
    "slug": "cum-faci-un-filtru-de-aer",
    "titlu": "Cum faci un filtru de aer",
-   "categorie": "casa-si-instalatii",
+   "categorie": "incalzire-si-climatizare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
    "lansare": false
@@ -711,7 +753,7 @@
   {
    "slug": "racitor-de-aer-facut-acasa",
    "titlu": "Răcitor de aer făcut acasă",
-   "categorie": "casa-si-instalatii",
+   "categorie": "incalzire-si-climatizare",
    "dificultate": "Mediu",
    "risc": "Mediu",
    "lansare": false
@@ -719,7 +761,7 @@
   {
    "slug": "radiator-electric-cum-functioneaza-si-cum-il-repari",
    "titlu": "Radiator electric: cum funcționează și cum îl repari",
-   "categorie": "casa-si-instalatii",
+   "categorie": "incalzire-si-climatizare",
    "dificultate": "Greu",
    "risc": "Ridicat",
    "lansare": false
@@ -735,7 +777,7 @@
   {
    "slug": "cum-desfunzi-o-chiuveta-sau-un-wc",
    "titlu": "Cum desfunzi o chiuvetă sau un WC",
-   "categorie": "casa-si-instalatii",
+   "categorie": "instalatii-sanitare",
    "dificultate": "Ușor",
    "risc": "Mediu",
    "lansare": false
@@ -743,7 +785,7 @@
   {
    "slug": "teava-sparta-primele-10-minute",
    "titlu": "Țeavă spartă: primele 10 minute",
-   "categorie": "casa-si-instalatii",
+   "categorie": "instalatii-sanitare",
    "dificultate": "Ușor",
    "risc": "Mediu",
    "lansare": false

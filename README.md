@@ -29,6 +29,16 @@ docker compose --profile arhive up -d
 
 Arhivele stau în `../arhive`, în afara proiectului. Lista lor este în `content/arhive.tsv`. Portul 3401 este doar pentru rețeaua locală: unele colecții și filme nu au licența verificată pentru publicare.
 
+## Modulele
+
+- `lib/domenii.js`: cele 7 domenii de pe prima pagină, care sunt și pachetele offline.
+- `lib/calcule.js`: calculatoarele. Adaugi unul nou în listă și apare singur pe site.
+- `public/sw.js` și `lib/pachete.js`: citirea fără internet. Merge doar pe HTTPS.
+- `content/pachete/`: PDF-urile de pe pagina „Fără internet”, generate din ghiduri. Nu se schimbă singure când modifici un ghid.
+- `content/scule.json`, `content/trasee.json`, `content/calendar.json`: enciclopedia sculelor, Academia și calendarul grădinii.
+- `lib/geo.js`: coordonate, UTM, distanțe și poziția soarelui pentru Navigator.
+- `lib/colectie.js`: favorite și pași bifați, doar în browser.
+
 ## Asistentul de căutare
 
 Pornește dacă `OLLAMA_URL` este completat în `.env`. Traduce întrebarea în cuvinte de căutare, caută în ghiduri și în Kiwix, apoi rezumă ce a găsit, cu surse. Răspunde doar în rețeaua locală.

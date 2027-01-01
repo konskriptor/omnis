@@ -22,6 +22,9 @@ export default function Confidentialitate() {
       <p>Asistentul funcționează doar în rețeaua locală. Întrebările merg la serverul nostru de AI, iar OMNIS nu le salvează.</p>
       <h2>Cookie-uri</h2>
       <p>OMNIS nu pune cookie-uri. Fonturile și imaginile se încarcă de pe serverul nostru. Cloudflare poate folosi un cookie strict necesar pentru securitate, iar biblioteca offline, disponibilă doar în rețeaua locală, ține minte limba aleasă.</p>
+      <h2>Ce rămâne pe dispozitivul tău</h2>
+      <p>Poziția, busola și locurile salvate din Navigator sunt folosite doar pe dispozitivul tău, după ce îți dai acordul în browser. Dacă apeși „Vezi pe hartă” sau trimiți un SMS, coordonatele ajung la OpenStreetMap sau la cel căruia îi scrii.</p>
+      <p>Ghidurile salvate, pașii bifați, testele și proiectele terminate se păstrează doar în browserul tău. La fel și paginile vizitate sau pachetele descărcate pentru citit fără internet. Nu ajung la noi. Le ștergi din Colecția mea, din pagina Fără internet sau ștergând datele site-ului din browser.</p>
       <h2>Linkuri și coduri QR</h2>
       <p>Unele duc spre alte site-uri, de exemplu YouTube. Acolo se aplică regulile lor.</p>
       <p>Linkurile „Tradu în română” și cele de limbă din subsol deschid Google Traducere. Google primește adresa paginii și datele tehnice ale vizitei tale abia după ce apeși pe ele.</p>
@@ -30,7 +33,7 @@ export default function Confidentialitate() {
       <p>Poți depune și o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal: B-dul G-ral Gheorghe Magheru 28-30, Sector 1, 010336 București, <a href="https://www.dataprotection.ro">dataprotection.ro</a>, anspdcp@dataprotection.ro.</p>
       <h2>Copii</h2>
       <p>Site-ul poate fi citit de oricine. Dacă ai sub 16 ani, nu lăsa adresa de email fără acordul unui părinte.</p>
-      <p className="nota">Ultima actualizare: 31 decembrie 2026</p>
+      <p className="nota">Ultima actualizare: 1 ianuarie 2027</p>
     </article>
   );
 }
