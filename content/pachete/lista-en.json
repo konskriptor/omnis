@@ -1,0 +1,66 @@
+[
+ {
+  "id": "natura",
+  "fisier": "OMNIS-EN-Survival-and-outdoors.pdf",
+  "ghiduri": 39,
+  "pagini": 80,
+  "octeti": 1571278,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "atelier",
+  "fisier": "OMNIS-EN-Home-and-workshop.pdf",
+  "ghiduri": 46,
+  "pagini": 90,
+  "octeti": 1673922,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "energie",
+  "fisier": "OMNIS-EN-Energy-and-technology.pdf",
+  "ghiduri": 23,
+  "pagini": 48,
+  "octeti": 971899,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "mecanica",
+  "fisier": "OMNIS-EN-Car-and-bicycle.pdf",
+  "ghiduri": 13,
+  "pagini": 26,
+  "octeti": 700103,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "gradina",
+  "fisier": "OMNIS-EN-Garden-and-animals.pdf",
+  "ghiduri": 15,
+  "pagini": 30,
+  "octeti": 712273,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "bucatarie",
+  "fisier": "OMNIS-EN-Kitchen-and-pantry.pdf",
+  "ghiduri": 24,
+  "pagini": 49,
+  "octeti": 1050269,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "viata",
+  "fisier": "OMNIS-EN-Life-science-culture.pdf",
+  "ghiduri": 6,
+  "pagini": 14,
+  "octeti": 458566,
+  "data": "1 January 2027"
+ },
+ {
+  "id": "tot",
+  "fisier": "OMNIS-EN-complete.pdf",
+  "ghiduri": 166,
+  "pagini": 329,
+  "octeti": 5401634,
+  "data": "1 January 2027"
+ }
+]

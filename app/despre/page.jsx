@@ -22,7 +22,7 @@ export default async function Despre() {
       <h2>Ce nu este OMNIS</h2>
       <p>Nu înlocuiește un medic, un electrician autorizat sau alt specialist. La urgențe sună la <a href="tel:112">112</a>.</p>
       <h2>Cine îl face</h2>
-      <p>Site-ul este construit de Aurelian (Bobi). Ai o idee sau ai găsit o greșeală? <Link href="/contact">Scrie-ne</Link>.</p>
+      <p>Site-ul este construit de Aurelian Dică (Bobi aka Neuron). Ai o idee sau ai găsit o greșeală? <Link href="/contact">Scrie-ne</Link>.</p>
     </article>
   );
 }

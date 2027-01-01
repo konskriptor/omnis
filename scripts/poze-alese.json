@@ -336,5 +336,280 @@
   "titlu": "File:Heating the Canning Jars (862679556).jpg",
   "ro": "Borcane încălzite în apă, înainte de umplere",
   "en": "Jars being heated in water before filling"
+ },
+ "scule/ruleta": {
+  "titlu": "File:Tape Measure 25' Klein Tools.jpg",
+  "ro": "Ruletă cu banda scoasă",
+  "en": "Tape measure with the blade out"
+ },
+ "scule/nivela": {
+  "titlu": "File:Waterpass.jpg",
+  "ro": "Nivele cu bulă",
+  "en": "Spirit levels"
+ },
+ "scule/subler": {
+  "titlu": "File:Vernier caliper 2016.jpg",
+  "ro": "Șubler cu cursor",
+  "en": "Vernier calliper"
+ },
+ "scule/surubelnita": {
+  "titlu": "File:2023 Wkrętak z bitami.jpg",
+  "ro": "Șurubelniță cu clichet și vârfuri de schimb",
+  "en": "Ratchet screwdriver with interchangeable bits"
+ },
+ "scule/chei-fixe-si-inelare": {
+  "titlu": "File:Blackhawk satin-finish wrench set.jpg",
+  "ro": "Set de chei combinate: fixe la un capăt, inelare la celălalt",
+  "en": "Set of combination spanners: open at one end, ring at the other",
+  "autor": "J.C. Fields"
+ },
+ "scule/dalta": {
+  "titlu": "File:Chisel wood 24mm.jpg",
+  "ro": "Daltă pentru lemn",
+  "en": "Wood chisel"
+ },
+ "scule/ferastrau-de-mana": {
+  "titlu": "File:Wood & steel hand saw (1900-1940). There was a carpenter’s shop at Hampton during the historic era. Numerous woodworking and (97a61514-4e47-47e9-9271-c7cf0ac8a63b).JPG",
+  "ro": "Ferăstrău de mână vechi",
+  "en": "Old hand saw"
+ },
+ "scule/bormasina": {
+  "titlu": "File:Electric drill.j white.jpg",
+  "ro": "Bormașină cu mâner lateral",
+  "en": "Drill with a side handle",
+  "autor": "Ssawka, prelucrare Westbahnhof"
+ },
+ "scule/ferastrau-pendular": {
+  "titlu": "File:Makita DJV181.jpg",
+  "ro": "Ferăstrău pendular cu acumulator",
+  "en": "Cordless jigsaw"
+ },
+ "scule/letcon": {
+  "titlu": "File:Soldering iron (UK Plug).jpg",
+  "ro": "Letcon",
+  "en": "Soldering iron",
+  "autor": "oomlout, prelucrare Bomazi"
+ },
+ "scule/scara": {
+  "titlu": "File:Just a stepladder standing at a street corner.jpg",
+  "ro": "Scară dublă deschisă",
+  "en": "Open stepladder"
+ },
+ "scule/motocoasa": {
+  "titlu": "File:Brushcutter and line trimmer.jpg",
+  "ro": "Două trimmere: cu benzină și cu acumulator",
+  "en": "Two trimmers: petrol and cordless"
+ },
+ "ghid/cum-faci-un-topor-fara-fier": {
+  "titlu": "File:Neolithic cultivation tool reconstitution Bali.jpg",
+  "ro": "Topor de piatră legat de o coadă de lemn",
+  "en": "Stone axe bound to a wooden handle"
+ },
+ "ghid/cum-alegi-echipamentul-pentru-drumetie": {
+  "titlu": "File:Hiking shoes Lowa.jpg",
+  "ro": "Bocanci de drumeție",
+  "en": "Hiking boots"
+ },
+ "ghid/semnale-de-salvare-si-cum-chemi-salvamont": {
+  "titlu": "File:Helicopter rescue on Dog Mountain (29942070966).jpg",
+  "ro": "Elicopter la o intervenție pe munte",
+  "en": "Helicopter at work in the mountains"
+ },
+ "ghid/cum-pescuiesti-incepator": {
+  "titlu": "File:Luderick fishing from a wharf on the Hastings River, Port Macquarie, New South Wales, Australia 01.jpg",
+  "ro": "Pescari pe un ponton",
+  "en": "Anglers on a jetty"
+ },
+ "ghid/cum-citesti-vremea-dupa-nori#1": {
+  "titlu": "File:Cirrus uncinus clouds in the morning sky.jpg",
+  "ro": "Nori Cirrus, subțiri ca niște fire",
+  "en": "Cirrus clouds, thin as threads"
+ },
+ "ghid/cum-citesti-vremea-dupa-nori#4": {
+  "titlu": "File:Cumulonimbus Anvil Top.jpg",
+  "ro": "Cumulonimbus: turn înalt de nor, cu vârful întins",
+  "en": "Cumulonimbus: a tall cloud tower with a spreading top"
+ },
+ "ghid/cum-citesti-vremea-dupa-nori#5": {
+  "titlu": "File:Stratus-Opacus-Uniformis.jpg",
+  "ro": "Strat gri și uniform de nori Stratus",
+  "en": "Grey, even layer of Stratus cloud"
+ },
+ "ghid/marcajele-turistice-din-muntii-romaniei": {
+  "titlu": "File:Marcaj-turistic-2.jpg",
+  "ro": "Marcaje turistice pe un copac",
+  "en": "Trail markings on a tree"
+ },
+ "ghid/cum-schimbi-un-bec": {
+  "titlu": "File:LED-E27-Light-Bulb-1134-cropped.jpg",
+  "ro": "Bec LED cu soclu E27",
+  "en": "LED bulb with an E27 base"
+ },
+ "ghid/cum-schimbi-o-priza": {
+  "titlu": "File:Small-outline Schuko socket module 01(DXO).jpg",
+  "ro": "Priză Schuko, cu împământare",
+  "en": "Schuko socket, with earthing"
+ },
+ "ghid/cum-e-facuta-instalatia-electrica-a-unei-case": {
+  "titlu": "File:Moeller Xpole PXF-40-4-003-A-2288.jpg",
+  "ro": "Întrerupător diferențial cu buton de test",
+  "en": "Residual current device with a test button"
+ },
+ "ghid/cum-faci-focul-in-soba": {
+  "titlu": "File:Wood-burning stove at The Black Horse Inn, Nuthurst, West Sussex.jpg",
+  "ro": "Sobă cu foc aprins",
+  "en": "Stove with a lit fire"
+ },
+ "ghid/cum-faci-un-acoperis": {
+  "titlu": "File:Unfertige Dinge 003 2022 10 26.jpg",
+  "ro": "Șipci și țigle pe un acoperiș în lucru",
+  "en": "Battens and tiles on a roof in progress"
+ },
+ "ghid/cum-faci-caramida-din-pamant": {
+  "titlu": "File:Adobe brick.jpg",
+  "ro": "Cărămizi din pământ puse la uscat",
+  "en": "Earth bricks laid out to dry",
+  "autor": "Michi2~commonswiki (presupus)"
+ },
+ "ghid/tipuri-de-suruburi-capete-si-dibluri#7": {
+  "titlu": "File:Дюбель-гвоздь (дюбель и гвоздь).JPG",
+  "ro": "Diblu de plastic și șurubul lui",
+  "en": "Plastic wall plug and its screw"
+ },
+ "ghid/cum-ascuti-un-cutit": {
+  "titlu": "File:Whetstone Knife Sharpening, 2015-(01).jpg",
+  "ro": "Cuțit ascuțit pe piatră",
+  "en": "Knife being sharpened on a stone"
+ },
+ "ghid/cum-faci-o-cutie-din-lemn": {
+  "titlu": "File:Ca 1950s wooden crate for margarine brand Vera by Gothenburg Sweden company Pellerins margarinfabrik.jpg",
+  "ro": "Ladă veche din scânduri",
+  "en": "Old crate made of boards"
+ },
+ "ghid/cum-faci-un-pat": {
+  "titlu": "File:Handmade wooden bed in a hotel. (51527464492).jpg",
+  "ro": "Pat din lemn cu tăblie",
+  "en": "Wooden bed with a headboard"
+ },
+ "ghid/cum-faci-o-lumanare": {
+  "titlu": "File:Wax candles lit.jpg",
+  "ro": "Lumânare din ceară de albine, aprinsă",
+  "en": "Lit beeswax candle"
+ },
+ "ghid/cum-faci-hartie": {
+  "titlu": "File:Papiermuseum Basel 2008 (38).jpg",
+  "ro": "Hârtie făcută manual cu o ramă cu sită",
+  "en": "Paper made by hand with a mould and deckle"
+ },
+ "ghid/cum-schimbi-placutele-de-frana": {
+  "titlu": "File:Alarm bells! (25681917701).jpg",
+  "ro": "Disc și etrier de frână, cu roata scoasă",
+  "en": "Brake disc and calliper with the wheel off"
+ },
+ "ghid/cum-schimbi-bateria-la-masina": {
+  "titlu": "File:Batterie TUNDRA EFB.jpg",
+  "ro": "Baterie auto",
+  "en": "Car battery"
+ },
+ "ghid/cum-umfli-o-roata-de-masina": {
+  "titlu": "File:Porsche Tire Pressure Gauge (9207945919).jpg",
+  "ro": "Manometru pentru anvelope, gradat în bar",
+  "en": "Tyre pressure gauge marked in bar"
+ },
+ "ghid/cum-schimbi-si-reglezi-franele": {
+  "titlu": "File:Linear pull bicycle brake highlighted.jpg",
+  "ro": "Frână V-brake de bicicletă",
+  "en": "Bicycle V-brake",
+  "autor": "ArnoldReinhold, Visor, prelucrare Keithonearth"
+ },
+ "ghid/cum-reglezi-spitele": {
+  "titlu": "File:Bicycle wheel truing stand.jpg",
+  "ro": "Roată de bicicletă pe un suport de centrat",
+  "en": "Bicycle wheel on a truing stand"
+ },
+ "ghid/pompa-fara-curent-manuala-si-berbec-hidraulic#1": {
+  "titlu": "File:Hand Water Pump.jpg",
+  "ro": "Pompă de mână veche",
+  "en": "Old hand pump"
+ },
+ "ghid/cum-asamblezi-un-pc": {
+  "titlu": "File:G31MXP-BIOS (18185045400).jpg",
+  "ro": "Placă de bază, văzută de aproape",
+  "en": "Motherboard, seen up close"
+ },
+ "ghid/cum-schimbi-bateria-la-un-laptop": {
+  "titlu": "File:Dell Li-Ion Battery YRDD6-1339.jpg",
+  "ro": "Baterie internă de laptop",
+  "en": "Internal laptop battery"
+ },
+ "ghid/cum-repari-un-telefon-ecran-baterie-mufa": {
+  "titlu": "File:SHIFT6mq Repair.jpg",
+  "ro": "Telefon desfăcut, cu bateria scoasă",
+  "en": "Disassembled phone with the battery out"
+ },
+ "ghid/cum-faci-un-solar": {
+  "titlu": "File:Shetland Style Polytunnel at Levenwick - geograph.org.uk - 6736623.jpg",
+  "ro": "Solar cu arcade și folie",
+  "en": "Polytunnel with hoops and film"
+ },
+ "ghid/cum-semeni-castraveti-rosii-vinete-ardei": {
+  "titlu": "File:Tomato seedlings (464355129).jpg",
+  "ro": "Răsaduri mutate în tăvi",
+  "en": "Seedlings moved into trays"
+ },
+ "ghid/cum-ingrijesti-plantele-din-solar": {
+  "titlu": "File:Watering small tomato plants in a greenhouse.jpg",
+  "ro": "Udat la rădăcină, în solar",
+  "en": "Watering at the roots, in a polytunnel"
+ },
+ "ghid/compost": {
+  "titlu": "File:Compost bin made of wood.jpg",
+  "ro": "Ladă de compost din scânduri",
+  "en": "Compost bin made of boards"
+ },
+ "ghid/cum-faci-un-stup": {
+  "titlu": "File:Imkerei THWZ 0000.jpg",
+  "ro": "Stupi din lemn într-o grădină",
+  "en": "Wooden beehives in a garden"
+ },
+ "ghid/paine-simpla-cu-drojdie": {
+  "titlu": "File:Honey milk bread.jpg",
+  "ro": "Pâine de casă coaptă în tavă",
+  "en": "Home-made bread baked in a tin"
+ },
+ "ghid/paine-cu-maia": {
+  "titlu": "File:Home made sour dough bread.jpg",
+  "ro": "Pâini cu maia, cu coaja crestată",
+  "en": "Sourdough loaves with a scored crust"
+ },
+ "ghid/ciorba-de-legume": {
+  "titlu": "File:Traditional Vegetable Soup from Argentina.jpg",
+  "ro": "Supă de legume în castron",
+  "en": "Bowl of vegetable soup"
+ },
+ "ghid/ciorba-de-fasole-boabe": {
+  "titlu": "File:Senate bean soup, United States Capitol Visitor Center, April 2019.jpg",
+  "ro": "Supă de fasole boabe",
+  "en": "Bean soup"
+ },
+ "ghid/oua-ochiuri-omleta-si-oua-fierte": {
+  "titlu": "File:Two fried eggs.jpg",
+  "ro": "Ouă ochiuri în tigaie",
+  "en": "Fried eggs in a pan"
+ },
+ "ghid/piure-de-cartofi": {
+  "titlu": "File:Sous vide mashed potatoes.jpg",
+  "ro": "Piure de cartofi",
+  "en": "Mashed potatoes"
+ },
+ "ghid/paste-cu-sos-de-rosii": {
+  "titlu": "File:Pasta, Tomato Sauce, Parmesan (4365946820).jpg",
+  "ro": "Paste cu sos de roșii și brânză",
+  "en": "Pasta with tomato sauce and cheese"
+ },
+ "ghid/cum-pastrezi-fructe-si-legume-iarna": {
+  "titlu": "File:LipetskOblast Yagodnoe 10.jpg",
+  "ro": "Pivniță de piatră, îngropată în deal",
+  "en": "Stone cellar dug into a hillside"
  }
 }

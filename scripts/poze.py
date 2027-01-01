@@ -6,7 +6,7 @@ from PIL import Image, ImageOps
 API = os.environ.get('COMMONS', 'https://commons.wikimedia.org/w/api.php')
 UA = 'OMNIS-photos/1.0 (https://omnis.neuronul.ro; https://omnis.neuronul.ro/contact)'
 S = os.environ.get('SITE', os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); C = S + '/content'; D = C + '/media/poze'; MELE = os.environ.get('ALE_MELE', S + '/../poze/ale-mele')
-AUTOR = os.environ.get('AUTOR', 'Aurelian (Bobi)'); PAUZA = float(os.environ.get('PAUZA', '1')); LAT = 1280
+AUTOR = os.environ.get('AUTOR', 'Aurelian Dică (Bobi aka Neuron)'); PAUZA = float(os.environ.get('PAUZA', '1')); LAT = 1280
 LIBER = re.compile(r'^(cc0|public domain|pd\b|cc[ -]by(-sa)? [1-4]\.[05])', re.I); os.makedirs(D, exist_ok=True)
 curat = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s or ''))).strip()
 citeste = lambda f, x: json.load(open(f, encoding='utf8')) if os.path.exists(f) else x

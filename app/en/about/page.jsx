@@ -11,7 +11,7 @@ export default async function About() {
       <h2>Why it exists</h2>
       <p>Because the internet should be a library and a workshop, not a billboard. The information is already out there, but it is scattered and full of ads.</p>
       <h2>Where we are now</h2>
-      <p>OMNIS is written in Romanian first, where {din} guides are ready. {n < din ? n + ' of them are in English so far, and more are on the way.' : 'All of them are in English too, along with the tool encyclopedia and the Academy.'} The <a href="/" hrefLang="ro">Romanian version</a> also has calculators, a garden calendar and a navigator.</p>
+      <p>OMNIS is written in Romanian first, where {din} guides are ready. {n < din ? n + ' of them are in English so far, and more are on the way.' : 'All of them are in English too, along with the tools, the Academy, the calculators, the garden calendar and the Navigator.'} You can switch to the <a href="/" hrefLang="ro">Romanian version</a> at any time.</p>
       <p>The guides are written and translated with the help of AI, and not all of them have been tried out in practice. That is why each one shows its status and its sources.</p>
       <h2>How we work</h2>
       <ul>
@@ -25,7 +25,7 @@ export default async function About() {
       <h2>What OMNIS is not</h2>
       <p>It does not replace a doctor, a licensed electrician or any other specialist. In an emergency, call <a href="tel:112">112</a> or your local number.</p>
       <h2>Who makes it</h2>
-      <p>The site is built by Aurelian (Bobi). Have an idea, or found a mistake? <Link href="/en/contact">Write to us</Link>.</p>
+      <p>The site is built by Aurelian Dică (Bobi aka Neuron). Have an idea, or found a mistake? <Link href="/en/contact">Write to us</Link>.</p>
     </article>
   );
 }

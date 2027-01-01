@@ -36,7 +36,8 @@ Arhivele stau în `../arhive`, în afara proiectului. Lista lor este în `conten
 - `public/sw.js` și `lib/pachete.js`: citirea fără internet. Merge doar pe HTTPS.
 - `content/pachete/`: PDF-urile de pe pagina „Fără internet”, generate din ghiduri. Nu se schimbă singure când modifici un ghid.
 - `content/scule.json`, `content/trasee.json`, `content/calendar.json`: enciclopedia sculelor, Academia și calendarul grădinii.
-- `content/en/`: ghidurile traduse (`ghiduri/<slug romanesc>.yaml`), titlurile și adresele lor (`ghiduri.json`), categoriile, sculele (`scule.json`) și traseele Academiei (`trasee.json`). Sursele, imaginile și filmele vin din ghidul românesc. Dacă schimbi un ghid românesc, schimbă și traducerea.
+- `lib/identifica.js`: recunoașterea sculelor și a pieselor din poze, doar în rețeaua locală. Plantele, ciupercile, medicamentele și muniția primesc un text fix, nu un răspuns de la AI.
+- `content/en/`: ghidurile traduse (`ghiduri/<slug romanesc>.yaml`), titlurile și adresele lor (`ghiduri.json`), categoriile, sculele (`scule.json`), traseele Academiei (`trasee.json`), plantele din calendar, resursele și numele surselor. Textele interfeței și ale calculatoarelor sunt în `lib/texte/en.json`. Sursele, imaginile și filmele vin din ghidul românesc. Dacă schimbi un ghid românesc, schimbă și traducerea.
 - `lib/texte/en.json`, `lib/limba.js`, `proxy.js`: textele interfeței și adresele fiecărei limbi. Paginile comune sunt în `components/pagini/`.
 - `scripts/poze.py`, `scripts/poze-alese.json`: pozele de pe Wikimedia Commons și cele proprii. Scriptul scrie `content/poze.json` (autor, licență) și `content/media/poze/`.
 - `lib/geo.js`: coordonate, UTM, distanțe și poziția soarelui pentru Navigator.

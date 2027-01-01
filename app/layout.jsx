@@ -27,7 +27,7 @@ export const dynamic = 'force-dynamic';
 
 export default async function Layout({ children }) {
   // asistentul si biblioteca exista doar in reteaua locala, deci nu le aratam pe internet
-  const h = await headers(), l = await limba(), t = T(l), ro = l === 'ro', local = ro && !h.get('cf-connecting-ip') && adresaLocala(h.get('host'));
+  const h = await headers(), l = await limba(), t = T(l), ro = l === 'ro', local = !h.get('cf-connecting-ip') && adresaLocala(h.get('host'));
   return (
     <html lang={l}>
       <body>
@@ -62,11 +62,11 @@ export default async function Layout({ children }) {
               <Link href="/resurse">Resurse în alte limbi</Link>
               <Link href="/contact">Contact / Propune un subiect</Link>
               <Link href="/confidentialitate">Politica de confidențialitate</Link>
-              {local && <><Link href="/biblioteca">Biblioteca offline</Link><Link href="/asistent">Asistent de căutare</Link></>}
-              </> : ['despre', 'cauta', 'academia', 'scule', 'urgente', 'colectia', 'fotografii', 'contact', 'confidentialitate'].map((k) => <Link key={k} href={cale(l, k)}>{t('subsol:' + k)}</Link>)}
+              {local && <><Link href="/identifica">Identifică o piesă</Link><Link href="/biblioteca">Biblioteca offline</Link><Link href="/asistent">Asistent de căutare</Link></>}
+              </> : ['despre', 'academia', 'scule', 'calculatoare', 'gradina', 'navigator', 'offline', 'colectia', 'fotografii', 'resurse', 'contact', 'confidentialitate', ...(local ? ['identifica'] : [])].map((k) => <Link key={k} href={cale(l, k)}>{t('subsol:' + k)}</Link>)}
             </nav>
           </div>
-          <p className="copy"><span>© 2026-2027 Omnis • {t('Fără reclame, mereu.')}</span><span>{t('Construit de Aurelian (Bobi).')}</span></p>
+          <p className="copy"><span>© 2026-2027 Omnis • {t('Fără reclame, mereu.')}</span><span>{t('Construit de Aurelian Dică (Bobi aka Neuron).')}</span></p>
           <p className="copy limbi">{t('Citește OMNIS în')}: {ro ? <a lang="en" hrefLang="en" href="/en">English</a> : <a lang="ro" hrefLang="ro" href="/">Română</a>}<span>{t('tradus automat')}:</span>{[['fr', 'Français'], ['de', 'Deutsch'], ['es', 'Español'], ['it', 'Italiano'], ['hu', 'Magyar']].map(([k, n]) => <a key={k} lang={k} rel="noreferrer" href={'https://translate.google.com/translate?sl=ro&tl=' + k + '&u=' + encodeURIComponent(SITE_URL() + '/')}>{n}</a>)}</p>
           <p className="copy">{t('Ghidurile sunt orientative. La lucrări cu risc ridicat, cheamă un specialist.')}</p>
         </footer>

@@ -24,7 +24,8 @@ export default function Privacy() {
       <p>OMNIS sets no cookies. Fonts and images load from our server. Cloudflare may use a cookie that is strictly necessary for security.</p>
       <h2>What stays on your device</h2>
       <p>Saved guides, ticked steps and finished projects are kept only in your browser, and so are the pages you have visited, so that you can read them offline. They never reach us. You can remove them from My collection or by clearing the site's data in your browser.</p>
-      <p>The navigator in the Romanian version uses your position only on your device, after you allow it in the browser. If you open the map or send a text message, the coordinates go to OpenStreetMap or to the person you write to.</p>
+      <p>The Navigator uses your position only on your device, after you allow it in the browser. If you open the map or send a text message, the coordinates go to OpenStreetMap or to the person you write to.</p>
+      <p>Identify works only on the local network. Photos are made smaller on your device, without their GPS location, read by our AI server and then forgotten.</p>
       <h2>Links and QR codes</h2>
       <p>Some lead to other sites, such as YouTube. Their own rules apply there.</p>
       <p>The “Translate to English” links and the machine-translated languages in the footer open Google Translate. Google receives the page address and the technical data of your visit only after you press them.</p>

@@ -11,12 +11,14 @@ services:
       # adresa scrisa in codurile QR
       SITE_URL: ${SITE_URL:-https://omnis.neuronul.ro}
       # cine raspunde de date si unde i se scrie; se completeaza in fisierul .env
-      OPERATOR: ${OPERATOR:-Aurelian (Bobi)}
+      OPERATOR: ${OPERATOR:-Aurelian Dică (Bobi aka Neuron)}
       CONTACT_EMAIL: ${CONTACT_EMAIL:-}
       TZ: Europe/Bucharest
       # asistentul de cautare; fara OLLAMA_URL ramane oprit
       OLLAMA_URL: ${OLLAMA_URL:-}
       OMNIS_MODEL: ${OMNIS_MODEL:-gemma4:e4b-it-qat}
+      # modelul care citeste poze pentru pagina Identifica; gol = acelasi ca la asistent
+      OMNIS_VISION_MODEL: ${OMNIS_VISION_MODEL:-}
       KIWIX_URL: http://kiwix:8080
     volumes:
       # ghidurile stau in afara containerului: le modifici fara sa reconstruiesti site-ul

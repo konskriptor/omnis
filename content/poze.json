@@ -936,5 +936,761 @@
    "ro": "Borcane încălzite în apă, înainte de umplere",
    "en": "Jars being heated in water before filling"
   }
+ },
+ "scule/ruleta": {
+  "f": "poze/scule-ruleta.webp",
+  "w": 1000,
+  "h": 1000,
+  "titlu": "File:Tape Measure 25' Klein Tools.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tape_Measure_25%27_Klein_Tools.jpg",
+  "autor": "Klein Tools",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Ruletă cu banda scoasă",
+   "en": "Tape measure with the blade out"
+  }
+ },
+ "scule/nivela": {
+  "f": "poze/scule-nivela.webp",
+  "w": 1280,
+  "h": 853,
+  "titlu": "File:Waterpass.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Waterpass.jpg",
+  "autor": "Dmitry Makeev",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Nivele cu bulă",
+   "en": "Spirit levels"
+  }
+ },
+ "scule/subler": {
+  "f": "poze/scule-subler.webp",
+  "w": 1280,
+  "h": 720,
+  "titlu": "File:Vernier caliper 2016.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vernier_caliper_2016.jpg",
+  "autor": "Santeri Viinamäki",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Șubler cu cursor",
+   "en": "Vernier calliper"
+  }
+ },
+ "scule/surubelnita": {
+  "f": "poze/scule-surubelnita.webp",
+  "w": 1280,
+  "h": 986,
+  "titlu": "File:2023 Wkrętak z bitami.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2023_Wkr%C4%99tak_z_bitami.jpg",
+  "autor": "Jacek Halicki",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Șurubelniță cu clichet și vârfuri de schimb",
+   "en": "Ratchet screwdriver with interchangeable bits"
+  }
+ },
+ "scule/chei-fixe-si-inelare": {
+  "f": "poze/scule-chei-fixe-si-inelare.webp",
+  "w": 1280,
+  "h": 960,
+  "titlu": "File:Blackhawk satin-finish wrench set.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Blackhawk_satin-finish_wrench_set.jpg",
+  "autor": "J.C. Fields",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "alt": {
+   "ro": "Set de chei combinate: fixe la un capăt, inelare la celălalt",
+   "en": "Set of combination spanners: open at one end, ring at the other"
+  }
+ },
+ "scule/dalta": {
+  "f": "poze/scule-dalta.webp",
+  "w": 1023,
+  "h": 720,
+  "titlu": "File:Chisel wood 24mm.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chisel_wood_24mm.jpg",
+  "autor": "Za",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "alt": {
+   "ro": "Daltă pentru lemn",
+   "en": "Wood chisel"
+  }
+ },
+ "scule/ferastrau-de-mana": {
+  "f": "poze/scule-ferastrau-de-mana.webp",
+  "w": 1034,
+  "h": 1400,
+  "titlu": "File:Wood & steel hand saw (1900-1940). There was a carpenter’s shop at Hampton during the historic era. Numerous woodworking and (97a61514-4e47-47e9-9271-c7cf0ac8a63b).JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Wood_%26_steel_hand_saw_(1900-1940)._There_was_a_carpenter%E2%80%99s_shop_at_Hampton_during_the_historic_era._Numerous_woodworking_and_(97a61514-4e47-47e9-9271-c7cf0ac8a63b).JPG",
+  "autor": "NPS",
+  "licenta": "Public domain",
+  "licentaUrl": "",
+  "alt": {
+   "ro": "Ferăstrău de mână vechi",
+   "en": "Old hand saw"
+  }
+ },
+ "scule/bormasina": {
+  "f": "poze/scule-bormasina.webp",
+  "w": 1280,
+  "h": 1072,
+  "titlu": "File:Electric drill.j white.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Electric_drill.j_white.jpg",
+  "autor": "Ssawka, prelucrare Westbahnhof",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "alt": {
+   "ro": "Bormașină cu mâner lateral",
+   "en": "Drill with a side handle"
+  }
+ },
+ "scule/ferastrau-pendular": {
+  "f": "poze/scule-ferastrau-pendular.webp",
+  "w": 1280,
+  "h": 960,
+  "titlu": "File:Makita DJV181.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Makita_DJV181.jpg",
+  "autor": "Widar23",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Ferăstrău pendular cu acumulator",
+   "en": "Cordless jigsaw"
+  }
+ },
+ "scule/letcon": {
+  "f": "poze/scule-letcon.webp",
+  "w": 1280,
+  "h": 919,
+  "titlu": "File:Soldering iron (UK Plug).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Soldering_iron_(UK_Plug).jpg",
+  "autor": "oomlout, prelucrare Bomazi",
+  "licenta": "CC BY-SA 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "alt": {
+   "ro": "Letcon",
+   "en": "Soldering iron"
+  }
+ },
+ "scule/scara": {
+  "f": "poze/scule-scara.webp",
+  "w": 1050,
+  "h": 1400,
+  "titlu": "File:Just a stepladder standing at a street corner.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Just_a_stepladder_standing_at_a_street_corner.jpg",
+  "autor": "Ser Amantio di Nicolao",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Scară dublă deschisă",
+   "en": "Open stepladder"
+  }
+ },
+ "scule/motocoasa": {
+  "f": "poze/scule-motocoasa.webp",
+  "w": 1280,
+  "h": 956,
+  "titlu": "File:Brushcutter and line trimmer.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Brushcutter_and_line_trimmer.jpg",
+  "autor": "Andrewa",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Două trimmere: cu benzină și cu acumulator",
+   "en": "Two trimmers: petrol and cordless"
+  }
+ },
+ "ghid/cum-faci-un-topor-fara-fier": {
+  "f": "poze/ghid-cum-faci-un-topor-fara-fier.webp",
+  "w": 1091,
+  "h": 884,
+  "titlu": "File:Neolithic cultivation tool reconstitution Bali.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Neolithic_cultivation_tool_reconstitution_Bali.jpg",
+  "autor": "PHGCOM",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "alt": {
+   "ro": "Topor de piatră legat de o coadă de lemn",
+   "en": "Stone axe bound to a wooden handle"
+  }
+ },
+ "ghid/cum-alegi-echipamentul-pentru-drumetie": {
+  "f": "poze/ghid-cum-alegi-echipamentul-pentru-drumetie.webp",
+  "w": 1280,
+  "h": 1095,
+  "titlu": "File:Hiking shoes Lowa.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hiking_shoes_Lowa.jpg",
+  "autor": "DocteurCosmos",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "alt": {
+   "ro": "Bocanci de drumeție",
+   "en": "Hiking boots"
+  }
+ },
+ "ghid/semnale-de-salvare-si-cum-chemi-salvamont": {
+  "f": "poze/ghid-semnale-de-salvare-si-cum-chemi-salvamont.webp",
+  "w": 1280,
+  "h": 854,
+  "titlu": "File:Helicopter rescue on Dog Mountain (29942070966).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Helicopter_rescue_on_Dog_Mountain_(29942070966).jpg",
+  "autor": "David Abercrombie",
+  "licenta": "CC BY-SA 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "alt": {
+   "ro": "Elicopter la o intervenție pe munte",
+   "en": "Helicopter at work in the mountains"
+  }
+ },
+ "ghid/cum-pescuiesti-incepator": {
+  "f": "poze/ghid-cum-pescuiesti-incepator.webp",
+  "w": 1280,
+  "h": 853,
+  "titlu": "File:Luderick fishing from a wharf on the Hastings River, Port Macquarie, New South Wales, Australia 01.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Luderick_fishing_from_a_wharf_on_the_Hastings_River,_Port_Macquarie,_New_South_Wales,_Australia_01.jpg",
+  "autor": "Cabrils",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Pescari pe un ponton",
+   "en": "Anglers on a jetty"
+  }
+ },
+ "ghid/cum-citesti-vremea-dupa-nori#1": {
+  "f": "poze/ghid-cum-citesti-vremea-dupa-nori-1.webp",
+  "w": 1280,
+  "h": 855,
+  "titlu": "File:Cirrus uncinus clouds in the morning sky.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg",
+  "autor": "ADARSHluck",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Nori Cirrus, subțiri ca niște fire",
+   "en": "Cirrus clouds, thin as threads"
+  }
+ },
+ "ghid/cum-citesti-vremea-dupa-nori#4": {
+  "f": "poze/ghid-cum-citesti-vremea-dupa-nori-4.webp",
+  "w": 1280,
+  "h": 890,
+  "titlu": "File:Cumulonimbus Anvil Top.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_Anvil_Top.jpg",
+  "autor": "Couch-scratching-cats",
+  "licenta": "Public domain",
+  "licentaUrl": "",
+  "alt": {
+   "ro": "Cumulonimbus: turn înalt de nor, cu vârful întins",
+   "en": "Cumulonimbus: a tall cloud tower with a spreading top"
+  }
+ },
+ "ghid/cum-citesti-vremea-dupa-nori#5": {
+  "f": "poze/ghid-cum-citesti-vremea-dupa-nori-5.webp",
+  "w": 1280,
+  "h": 889,
+  "titlu": "File:Stratus-Opacus-Uniformis.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stratus-Opacus-Uniformis.jpg",
+  "autor": "PiccoloNamek",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "alt": {
+   "ro": "Strat gri și uniform de nori Stratus",
+   "en": "Grey, even layer of Stratus cloud"
+  }
+ },
+ "ghid/marcajele-turistice-din-muntii-romaniei": {
+  "f": "poze/ghid-marcajele-turistice-din-muntii-romaniei.webp",
+  "w": 1050,
+  "h": 1400,
+  "titlu": "File:Marcaj-turistic-2.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marcaj-turistic-2.jpg",
+  "autor": "Whitepixels",
+  "licenta": "CC0",
+  "licentaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "alt": {
+   "ro": "Marcaje turistice pe un copac",
+   "en": "Trail markings on a tree"
+  }
+ },
+ "ghid/cum-schimbi-un-bec": {
+  "f": "poze/ghid-cum-schimbi-un-bec.webp",
+  "w": 1280,
+  "h": 1163,
+  "titlu": "File:LED-E27-Light-Bulb-1134-cropped.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:LED-E27-Light-Bulb-1134-cropped.jpg",
+  "autor": "User:Loadmaster , User:Bech",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Bec LED cu soclu E27",
+   "en": "LED bulb with an E27 base"
+  }
+ },
+ "ghid/cum-schimbi-o-priza": {
+  "f": "poze/ghid-cum-schimbi-o-priza.webp",
+  "w": 1280,
+  "h": 1280,
+  "titlu": "File:Small-outline Schuko socket module 01(DXO).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Small-outline_Schuko_socket_module_01(DXO).jpg",
+  "autor": "Retired electrician",
+  "licenta": "CC0",
+  "licentaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "alt": {
+   "ro": "Priză Schuko, cu împământare",
+   "en": "Schuko socket, with earthing"
+  }
+ },
+ "ghid/cum-e-facuta-instalatia-electrica-a-unei-case": {
+  "f": "poze/ghid-cum-e-facuta-instalatia-electrica-a-unei-case.webp",
+  "w": 1280,
+  "h": 1280,
+  "titlu": "File:Moeller Xpole PXF-40-4-003-A-2288.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Moeller_Xpole_PXF-40-4-003-A-2288.jpg",
+  "autor": "Raimond Spekking",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Întrerupător diferențial cu buton de test",
+   "en": "Residual current device with a test button"
+  }
+ },
+ "ghid/cum-faci-focul-in-soba": {
+  "f": "poze/ghid-cum-faci-focul-in-soba.webp",
+  "w": 1280,
+  "h": 853,
+  "titlu": "File:Wood-burning stove at The Black Horse Inn, Nuthurst, West Sussex.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Wood-burning_stove_at_The_Black_Horse_Inn,_Nuthurst,_West_Sussex.jpg",
+  "autor": "Acabashi",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Sobă cu foc aprins",
+   "en": "Stove with a lit fire"
+  }
+ },
+ "ghid/cum-faci-un-acoperis": {
+  "f": "poze/ghid-cum-faci-un-acoperis.webp",
+  "w": 1280,
+  "h": 947,
+  "titlu": "File:Unfertige Dinge 003 2022 10 26.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Unfertige_Dinge_003_2022_10_26.jpg",
+  "autor": "Friedrich Haag",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Șipci și țigle pe un acoperiș în lucru",
+   "en": "Battens and tiles on a roof in progress"
+  }
+ },
+ "ghid/cum-faci-caramida-din-pamant": {
+  "f": "poze/ghid-cum-faci-caramida-din-pamant.webp",
+  "w": 1024,
+  "h": 683,
+  "titlu": "File:Adobe brick.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Adobe_brick.jpg",
+  "autor": "Michi2~commonswiki (presupus)",
+  "licenta": "Public domain",
+  "licentaUrl": "",
+  "alt": {
+   "ro": "Cărămizi din pământ puse la uscat",
+   "en": "Earth bricks laid out to dry"
+  }
+ },
+ "ghid/tipuri-de-suruburi-capete-si-dibluri#7": {
+  "f": "poze/ghid-tipuri-de-suruburi-capete-si-dibluri-7.webp",
+  "w": 1280,
+  "h": 960,
+  "titlu": "File:Дюбель-гвоздь (дюбель и гвоздь).JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D0%94%D1%8E%D0%B1%D0%B5%D0%BB%D1%8C-%D0%B3%D0%B2%D0%BE%D0%B7%D0%B4%D1%8C_(%D0%B4%D1%8E%D0%B1%D0%B5%D0%BB%D1%8C_%D0%B8_%D0%B3%D0%B2%D0%BE%D0%B7%D0%B4%D1%8C).JPG",
+  "autor": "Bronzaclose",
+  "licenta": "CC0",
+  "licentaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "alt": {
+   "ro": "Diblu de plastic și șurubul lui",
+   "en": "Plastic wall plug and its screw"
+  }
+ },
+ "ghid/cum-ascuti-un-cutit": {
+  "f": "poze/ghid-cum-ascuti-un-cutit.webp",
+  "w": 1280,
+  "h": 853,
+  "titlu": "File:Whetstone Knife Sharpening, 2015-(01).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Whetstone_Knife_Sharpening,_2015-(01).jpg",
+  "autor": "Didriks",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Cuțit ascuțit pe piatră",
+   "en": "Knife being sharpened on a stone"
+  }
+ },
+ "ghid/cum-faci-o-cutie-din-lemn": {
+  "f": "poze/ghid-cum-faci-o-cutie-din-lemn.webp",
+  "w": 1280,
+  "h": 741,
+  "titlu": "File:Ca 1950s wooden crate for margarine brand Vera by Gothenburg Sweden company Pellerins margarinfabrik.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ca_1950s_wooden_crate_for_margarine_brand_Vera_by_Gothenburg_Sweden_company_Pellerins_margarinfabrik.jpg",
+  "autor": "R. Henrik Nilsson",
+  "licenta": "CC BY 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "alt": {
+   "ro": "Ladă veche din scânduri",
+   "en": "Old crate made of boards"
+  }
+ },
+ "ghid/cum-faci-un-pat": {
+  "f": "poze/ghid-cum-faci-un-pat.webp",
+  "w": 1280,
+  "h": 854,
+  "titlu": "File:Handmade wooden bed in a hotel. (51527464492).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Handmade_wooden_bed_in_a_hotel._(51527464492).jpg",
+  "autor": "Nenad Stojkovic",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Pat din lemn cu tăblie",
+   "en": "Wooden bed with a headboard"
+  }
+ },
+ "ghid/cum-faci-o-lumanare": {
+  "f": "poze/ghid-cum-faci-o-lumanare.webp",
+  "w": 1280,
+  "h": 945,
+  "titlu": "File:Wax candles lit.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Wax_candles_lit.jpg",
+  "autor": "Titus Tscharntke",
+  "licenta": "Public domain",
+  "licentaUrl": "",
+  "alt": {
+   "ro": "Lumânare din ceară de albine, aprinsă",
+   "en": "Lit beeswax candle"
+  }
+ },
+ "ghid/cum-faci-hartie": {
+  "f": "poze/ghid-cum-faci-hartie.webp",
+  "w": 1050,
+  "h": 1400,
+  "titlu": "File:Papiermuseum Basel 2008 (38).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Papiermuseum_Basel_2008_(38).jpg",
+  "autor": "Gryffindor",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Hârtie făcută manual cu o ramă cu sită",
+   "en": "Paper made by hand with a mould and deckle"
+  }
+ },
+ "ghid/cum-schimbi-placutele-de-frana": {
+  "f": "poze/ghid-cum-schimbi-placutele-de-frana.webp",
+  "w": 1280,
+  "h": 960,
+  "titlu": "File:Alarm bells! (25681917701).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alarm_bells!_(25681917701).jpg",
+  "autor": "Riley from Christchurch, New Zealand",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Disc și etrier de frână, cu roata scoasă",
+   "en": "Brake disc and calliper with the wheel off"
+  }
+ },
+ "ghid/cum-schimbi-bateria-la-masina": {
+  "f": "poze/ghid-cum-schimbi-bateria-la-masina.webp",
+  "w": 922,
+  "h": 775,
+  "titlu": "File:Batterie TUNDRA EFB.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Batterie_TUNDRA_EFB.jpg",
+  "autor": "Rombat france",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Baterie auto",
+   "en": "Car battery"
+  }
+ },
+ "ghid/cum-umfli-o-roata-de-masina": {
+  "f": "poze/ghid-cum-umfli-o-roata-de-masina.webp",
+  "w": 1280,
+  "h": 853,
+  "titlu": "File:Porsche Tire Pressure Gauge (9207945919).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Porsche_Tire_Pressure_Gauge_(9207945919).jpg",
+  "autor": "Antti",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Manometru pentru anvelope, gradat în bar",
+   "en": "Tyre pressure gauge marked in bar"
+  }
+ },
+ "ghid/cum-schimbi-si-reglezi-franele": {
+  "f": "poze/ghid-cum-schimbi-si-reglezi-franele.webp",
+  "w": 938,
+  "h": 1076,
+  "titlu": "File:Linear pull bicycle brake highlighted.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Linear_pull_bicycle_brake_highlighted.jpg",
+  "autor": "ArnoldReinhold, Visor, prelucrare Keithonearth",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "alt": {
+   "ro": "Frână V-brake de bicicletă",
+   "en": "Bicycle V-brake"
+  }
+ },
+ "ghid/cum-reglezi-spitele": {
+  "f": "poze/ghid-cum-reglezi-spitele.webp",
+  "w": 1280,
+  "h": 851,
+  "titlu": "File:Bicycle wheel truing stand.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bicycle_wheel_truing_stand.jpg",
+  "autor": "Foxtod",
+  "licenta": "CC0",
+  "licentaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "alt": {
+   "ro": "Roată de bicicletă pe un suport de centrat",
+   "en": "Bicycle wheel on a truing stand"
+  }
+ },
+ "ghid/pompa-fara-curent-manuala-si-berbec-hidraulic#1": {
+  "f": "poze/ghid-pompa-fara-curent-manuala-si-berbec-hidraulic-1.webp",
+  "w": 1280,
+  "h": 960,
+  "titlu": "File:Hand Water Pump.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hand_Water_Pump.jpg",
+  "autor": "TurkishTravels",
+  "licenta": "CC0",
+  "licentaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "alt": {
+   "ro": "Pompă de mână veche",
+   "en": "Old hand pump"
+  }
+ },
+ "ghid/cum-asamblezi-un-pc": {
+  "f": "poze/ghid-cum-asamblezi-un-pc.webp",
+  "w": 1280,
+  "h": 850,
+  "titlu": "File:G31MXP-BIOS (18185045400).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:G31MXP-BIOS_(18185045400).jpg",
+  "autor": "Dilshan Jayakody from Maharagama, Sri Lanka",
+  "licenta": "CC BY-SA 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "alt": {
+   "ro": "Placă de bază, văzută de aproape",
+   "en": "Motherboard, seen up close"
+  }
+ },
+ "ghid/cum-schimbi-bateria-la-un-laptop": {
+  "f": "poze/ghid-cum-schimbi-bateria-la-un-laptop.webp",
+  "w": 1280,
+  "h": 693,
+  "titlu": "File:Dell Li-Ion Battery YRDD6-1339.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dell_Li-Ion_Battery_YRDD6-1339.jpg",
+  "autor": "Raimond Spekking",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Baterie internă de laptop",
+   "en": "Internal laptop battery"
+  }
+ },
+ "ghid/cum-repari-un-telefon-ecran-baterie-mufa": {
+  "f": "poze/ghid-cum-repari-un-telefon-ecran-baterie-mufa.webp",
+  "w": 1280,
+  "h": 852,
+  "titlu": "File:SHIFT6mq Repair.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:SHIFT6mq_Repair.jpg",
+  "autor": "Triskal",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Telefon desfăcut, cu bateria scoasă",
+   "en": "Disassembled phone with the battery out"
+  }
+ },
+ "ghid/cum-faci-un-solar": {
+  "f": "poze/ghid-cum-faci-un-solar.webp",
+  "w": 1280,
+  "h": 720,
+  "titlu": "File:Shetland Style Polytunnel at Levenwick - geograph.org.uk - 6736623.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Shetland_Style_Polytunnel_at_Levenwick_-_geograph.org.uk_-_6736623.jpg",
+  "autor": "Sandy Gerrard",
+  "licenta": "CC BY-SA 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "alt": {
+   "ro": "Solar cu arcade și folie",
+   "en": "Polytunnel with hoops and film"
+  }
+ },
+ "ghid/cum-semeni-castraveti-rosii-vinete-ardei": {
+  "f": "poze/ghid-cum-semeni-castraveti-rosii-vinete-ardei.webp",
+  "w": 1280,
+  "h": 857,
+  "titlu": "File:Tomato seedlings (464355129).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tomato_seedlings_(464355129).jpg",
+  "autor": "Dwight Sipler from Stow, MA, USA",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Răsaduri mutate în tăvi",
+   "en": "Seedlings moved into trays"
+  }
+ },
+ "ghid/cum-ingrijesti-plantele-din-solar": {
+  "f": "poze/ghid-cum-ingrijesti-plantele-din-solar.webp",
+  "w": 1280,
+  "h": 853,
+  "titlu": "File:Watering small tomato plants in a greenhouse.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Watering_small_tomato_plants_in_a_greenhouse.jpg",
+  "autor": "Shixart1985",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Udat la rădăcină, în solar",
+   "en": "Watering at the roots, in a polytunnel"
+  }
+ },
+ "ghid/compost": {
+  "f": "poze/ghid-compost.webp",
+  "w": 1024,
+  "h": 768,
+  "titlu": "File:Compost bin made of wood.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Compost_bin_made_of_wood.jpg",
+  "autor": "Joe Hoover",
+  "licenta": "CC BY 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "alt": {
+   "ro": "Ladă de compost din scânduri",
+   "en": "Compost bin made of boards"
+  }
+ },
+ "ghid/cum-faci-un-stup": {
+  "f": "poze/ghid-cum-faci-un-stup.webp",
+  "w": 1280,
+  "h": 851,
+  "titlu": "File:Imkerei THWZ 0000.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Imkerei_THWZ_0000.jpg",
+  "autor": "Thomas Zimmermann ( THWZ )",
+  "licenta": "CC BY-SA 3.0 de",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "alt": {
+   "ro": "Stupi din lemn într-o grădină",
+   "en": "Wooden beehives in a garden"
+  }
+ },
+ "ghid/paine-simpla-cu-drojdie": {
+  "f": "poze/ghid-paine-simpla-cu-drojdie.webp",
+  "w": 1280,
+  "h": 1249,
+  "titlu": "File:Honey milk bread.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Honey_milk_bread.jpg",
+  "autor": "Fæ",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Pâine de casă coaptă în tavă",
+   "en": "Home-made bread baked in a tin"
+  }
+ },
+ "ghid/paine-cu-maia": {
+  "f": "poze/ghid-paine-cu-maia.webp",
+  "w": 1280,
+  "h": 826,
+  "titlu": "File:Home made sour dough bread.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Home_made_sour_dough_bread.jpg",
+  "autor": "Tomascastelazo",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Pâini cu maia, cu coaja crestată",
+   "en": "Sourdough loaves with a scored crust"
+  }
+ },
+ "ghid/ciorba-de-legume": {
+  "f": "poze/ghid-ciorba-de-legume.webp",
+  "w": 1280,
+  "h": 927,
+  "titlu": "File:Traditional Vegetable Soup from Argentina.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Traditional_Vegetable_Soup_from_Argentina.jpg",
+  "autor": "Horacio Cambeiro",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "alt": {
+   "ro": "Supă de legume în castron",
+   "en": "Bowl of vegetable soup"
+  }
+ },
+ "ghid/ciorba-de-fasole-boabe": {
+  "f": "poze/ghid-ciorba-de-fasole-boabe.webp",
+  "w": 1280,
+  "h": 960,
+  "titlu": "File:Senate bean soup, United States Capitol Visitor Center, April 2019.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Senate_bean_soup,_United_States_Capitol_Visitor_Center,_April_2019.jpg",
+  "autor": "Thomson200",
+  "licenta": "CC0",
+  "licentaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "alt": {
+   "ro": "Supă de fasole boabe",
+   "en": "Bean soup"
+  }
+ },
+ "ghid/oua-ochiuri-omleta-si-oua-fierte": {
+  "f": "poze/ghid-oua-ochiuri-omleta-si-oua-fierte.webp",
+  "w": 1280,
+  "h": 982,
+  "titlu": "File:Two fried eggs.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Two_fried_eggs.jpg",
+  "autor": "Balise42",
+  "licenta": "CC BY-SA 4.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "alt": {
+   "ro": "Ouă ochiuri în tigaie",
+   "en": "Fried eggs in a pan"
+  }
+ },
+ "ghid/piure-de-cartofi": {
+  "f": "poze/ghid-piure-de-cartofi.webp",
+  "w": 1000,
+  "h": 600,
+  "titlu": "File:Sous vide mashed potatoes.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sous_vide_mashed_potatoes.jpg",
+  "autor": "sousvideguy",
+  "licenta": "CC BY 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "alt": {
+   "ro": "Piure de cartofi",
+   "en": "Mashed potatoes"
+  }
+ },
+ "ghid/paste-cu-sos-de-rosii": {
+  "f": "poze/ghid-paste-cu-sos-de-rosii.webp",
+  "w": 1280,
+  "h": 855,
+  "titlu": "File:Pasta, Tomato Sauce, Parmesan (4365946820).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pasta,_Tomato_Sauce,_Parmesan_(4365946820).jpg",
+  "autor": "Katrin Gilger",
+  "licenta": "CC BY-SA 2.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "alt": {
+   "ro": "Paste cu sos de roșii și brânză",
+   "en": "Pasta with tomato sauce and cheese"
+  }
+ },
+ "ghid/cum-pastrezi-fructe-si-legume-iarna": {
+  "f": "poze/ghid-cum-pastrezi-fructe-si-legume-iarna.webp",
+  "w": 1280,
+  "h": 876,
+  "titlu": "File:LipetskOblast Yagodnoe 10.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:LipetskOblast_Yagodnoe_10.jpg",
+  "autor": "A.Savin",
+  "licenta": "CC BY-SA 3.0",
+  "licentaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "alt": {
+   "ro": "Pivniță de piatră, îngropată în deal",
+   "en": "Stone cellar dug into a hillside"
+  }
  }
 }

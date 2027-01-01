@@ -1,12 +1,12 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { limbaDin } from '@/lib/limba';
+import { cale, limbaDin, T } from '@/lib/limba';
 import Link from 'next/link';
 import { improspateaza } from '@/lib/pachete';
 import { WifiOff } from 'lucide-react';
 export default function Aplicatie({ versiune }) {
-  const en = limbaDin(usePathname()) === 'en';
+  const l = limbaDin(usePathname()), t = T(l);
   const [fara, setFara] = useState(false);
   useEffect(() => {
     if (window.isSecureContext && 'serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
@@ -15,5 +15,5 @@ export default function Aplicatie({ versiune }) {
     const t = setTimeout(() => improspateaza(versiune).catch(() => {}), 3000);
     return () => { clearTimeout(t); removeEventListener('online', r); removeEventListener('offline', r); removeEventListener('beforeinstallprompt', i); };
   }, [versiune]);
-  return fara ? en ? <p className="faranet noprint" role="status"><WifiOff size={18} aria-hidden="true" />You are offline. Pages you have already opened still work.</p> : <p className="faranet noprint" role="status"><WifiOff size={18} aria-hidden="true" />Ești fără internet. <Link href="/offline#aplicatie">Vezi ghidurile descărcate</Link></p> : null;
+  return fara ? <p className="faranet noprint" role="status"><WifiOff size={18} aria-hidden="true" />{t('Ești fără internet.')} <Link href={cale(l, 'offline', '#aplicatie')}>{t('Vezi ghidurile descărcate')}</Link></p> : null;
 }

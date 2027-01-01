@@ -1,0 +1,104 @@
+{
+ "https://fiipregatit.ro/": {
+  "titlu": "Fii pregătit",
+  "descriere": "Romania's national platform for emergency preparedness."
+ },
+ "https://www.bbk.bund.de/": {
+  "titlu": "BBK, German civil protection",
+  "descriere": "Supply lists and advice for power cuts, fires and floods."
+ },
+ "https://www.ready.gov/": {
+  "descriere": "Plans and lists for every type of emergency."
+ },
+ "https://www.animatedknots.com/": {
+  "descriere": "Knots shown in motion, step by step."
+ },
+ "https://www.salvamontromania.ro/": {
+  "titlu": "Salvamont Romania",
+  "descriere": "Mountain safety advice and trail conditions in Romania."
+ },
+ "https://www.resus.org.uk/": {
+  "descriere": "Current resuscitation and first aid guidelines."
+ },
+ "https://www.croix-rouge.fr/": {
+  "descriere": "First aid explained by the French Red Cross."
+ },
+ "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/": {
+  "titlu": "German Red Cross",
+  "descriere": "First aid, from burns to resuscitation."
+ },
+ "https://www.ifixit.com/Guide": {
+  "descriere": "Thousands of repairs with photos, CC BY-NC-SA 3.0 licence. Choose the language on the site."
+ },
+ "https://www.repaircafe.org/en/": {
+  "descriere": "Places where you repair together with volunteers, and repair guides."
+ },
+ "https://www.commentreparer.com/": {
+  "descriere": "Forum and guides for repairing household appliances."
+ },
+ "https://www.bricoleurdudimanche.com/": {
+  "descriere": "Practical DIY sheets with photos."
+ },
+ "https://www.diybook.at/": {
+  "descriere": "Step-by-step instructions for home, wood and plumbing."
+ },
+ "https://www.selbermachen.de/": {
+  "descriere": "Workshop, furniture and renovation projects."
+ },
+ "https://wiki.lowtechlab.org/": {
+  "descriere": "Tutorials for wind turbines, stoves and solar hot water. Each article states its licence."
+ },
+ "https://solar.lowtechmagazine.com/": {
+  "descriere": "Articles about simple technology. The site runs on a solar panel."
+ },
+ "https://re.jrc.ec.europa.eu/pvg_tools/en/": {
+  "titlu": "PVGIS, European Commission",
+  "descriere": "Calculates how much a solar panel produces where you live."
+ },
+ "https://www.appropedia.org/": {
+  "descriere": "An encyclopedia of practical solutions with few resources."
+ },
+ "https://www.home-assistant.io/docs/": {
+  "descriere": "The official documentation."
+ },
+ "https://www.parktool.com/en-us/blog/repair-help": {
+  "descriere": "Bicycle repairs with photos and videos."
+ },
+ "https://www.rhs.org.uk/advice": {
+  "descriere": "Growing advice for every plant."
+ },
+ "https://www.mein-schoener-garten.de/": {
+  "descriere": "Garden, fruit trees and vegetables, for a Central European climate."
+ },
+ "https://www.gerbeaud.com/": {
+  "descriere": "Garden calendar and plant sheets."
+ },
+ "https://www.rustica.fr/": {
+  "descriere": "Garden, orchard, hens and bees."
+ },
+ "https://www.latelierpaysan.org/": {
+  "descriere": "Plans for farm tools built by farmers."
+ },
+ "https://nchfp.uga.edu/": {
+  "descriere": "Canning, pickling, drying and freezing, with tested recipes."
+ },
+ "https://www.foodsafety.gov/": {
+  "descriere": "How long each food keeps and what temperature to cook it to."
+ },
+ "https://openprinting.github.io/printers/": {
+  "descriere": "Which printers work with Linux."
+ },
+ "https://www.dnsc.ro/": {
+  "descriere": "Warnings about online fraud from Romania's cyber security authority."
+ },
+ "https://hub.mai.gov.ro/": {
+  "descriere": "Appointments for Romanian identity cards and passports."
+ },
+ "https://www.meteoromania.ro/": {
+  "titlu": "Meteo Romania",
+  "descriere": "Forecasts and warnings from Romania's weather service."
+ },
+ "https://www.exploratorium.edu/snacks": {
+  "descriere": "Simple experiments with explanations."
+ }
+}

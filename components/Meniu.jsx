@@ -11,13 +11,14 @@ const MENIU = {
   ro: {
     fata: [['/cauta', 'Ghiduri'], ['/academia', 'Academia', 'academia'], ['/scule', 'Scule', 'scule'], ['/calculatoare', 'Calculatoare', 'calcul'], ['/urgente', 'Urgențe']],
     rest: [['/gradina', 'Calendarul grădinii', 'calendar'], ['/navigator', 'Navigator', 'navigator'], ['/offline', 'Fără internet', 'offline'], ['/colectia-mea', 'Colecția mea', 'stea'], ['/resurse', 'Resurse', 'resurse']],
-    local: [['/asistent', 'Asistent', 'asistent'], ['/biblioteca', 'Biblioteca', 'biblioteca']],
+    local: [['/identifica', 'Identifică', 'identifica'], ['/asistent', 'Asistent', 'asistent'], ['/biblioteca', 'Biblioteca', 'biblioteca']],
     jos: [['/', 'Acasă', House], ['/cauta', 'Ghiduri', BookOpen], ['/urgente', 'Urgențe', Siren], ['/colectia-mea', 'Colecția', Star]],
     t: { principal: 'Principal', multe: 'Mai multe', meniu: 'Meniu', rapid: 'Meniu rapid', inchide: 'Închide meniul' },
   },
   en: {
-    fata: [['/en/guides', 'Guides'], ['/en/academy', 'Academy', 'academia'], ['/en/tools', 'Tools', 'scule'], ['/en/emergency', 'Emergencies']],
-    rest: [['/en/my-collection', 'My collection', 'stea'], ['/en/photos', 'Photo credits', 'foto'], ['/en/about', 'About OMNIS', 'resurse']],
+    fata: [['/en/guides', 'Guides'], ['/en/academy', 'Academy', 'academia'], ['/en/tools', 'Tools', 'scule'], ['/en/calculators', 'Calculators', 'calcul'], ['/en/emergency', 'Emergencies']],
+    rest: [['/en/garden-calendar', 'Garden calendar', 'calendar'], ['/en/navigator', 'Navigator', 'navigator'], ['/en/offline', 'Offline', 'offline'], ['/en/my-collection', 'My collection', 'stea'], ['/en/resources', 'Resources', 'resurse']],
+    local: [['/en/identify', 'Identify', 'identifica']],
     jos: [['/en', 'Home', House], ['/en/guides', 'Guides', BookOpen], ['/en/emergency', 'Emergencies', Siren], ['/en/my-collection', 'Collection', Star]],
     t: { principal: 'Main', multe: 'More', meniu: 'Menu', rapid: 'Quick menu', inchide: 'Close menu' },
   },
