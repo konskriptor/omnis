@@ -1,0 +1,28 @@
+baza: '9950926159'
+rezumat: Take off minus first, then plus. Connect plus first, then minus.
+timp: 20 minutes
+pericole:
+- Don't touch the plus terminal and the bodywork with the spanner at the same time. No cigarettes near the battery.
+- The battery weighs 15-25 kg and contains acid. Keep it upright and wear gloves.
+materiale:
+- 'A battery of the same size, capacity and type: standard, EFB or AGM'
+- 10 and 13 spanners, a terminal brush
+pasi:
+- titlu: Note down
+  text: The radio code and the time. Some cars forget them.
+- titlu: Switch everything off
+  text: Ignition off, key well away, doors closed. Wait 10 minutes.
+- titlu: Remove the minus
+  text: First, and move it aside. Then the plus.
+- titlu: Remove the clamp
+  text: The bolt at the base. Lift the battery straight up.
+- titlu: Clean
+  text: The terminals and the tray.
+- titlu: Fit it
+  text: Clamp the battery, connect the plus, then the minus. Tighten without overdoing it.
+- titlu: Check
+  text: Start the car, look at the warning lights, set the clock and the windows.
+greseli:
+- Fitting an ordinary battery in a car with Start-Stop.
+- Swapping the terminals. You burn out the electronics.
+planb: A newer car with battery management? The battery must be registered with a diagnostic tool. Many shops fit it for free.

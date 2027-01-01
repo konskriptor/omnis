@@ -1,0 +1,26 @@
+baza: b60ee5ca07
+rezumat: Install Ollama, download a model that fits in your memory and talk to it without internet.
+timp: 30 minutes
+pericole:
+- Models make things up. Check any advice about health, money, electricity or the law.
+- Don't expose port 11434 to the internet. It has no password.
+materiale:
+- A PC with 16 GB of RAM; a graphics card helps a lot
+- 5-20 GB of free disk space
+pasi:
+- titlu: Install
+  text: From ollama.com, for Windows, Mac or Linux.
+- titlu: Choose the size
+  text: The model file must fit in the graphics card's memory, or in RAM, with a few GB to spare.
+- titlu: Download and start
+  text: Type ollama run and the name of the model from their library.
+- titlu: Check the speed
+  text: ollama ps shows whether it runs on the graphics card or the processor.
+- titlu: Add an interface
+  text: Open WebUI gives you a chat-like page, with users and documents.
+- titlu: Give it sources
+  text: It answers more accurately when you give it the text to answer from than from “memory”.
+greseli:
+- Choosing a model bigger than your memory, so it writes one word per second.
+- Trusting an answer because it sounds confident.
+planb: Weak computer? A model with 1-4 billion parameters runs on the processor too, for summaries and search.

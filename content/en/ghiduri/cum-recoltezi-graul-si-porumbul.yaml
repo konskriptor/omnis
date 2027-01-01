@@ -1,0 +1,25 @@
+baza: b2f726caee
+rezumat: Hard, dry grain keeps. Damp grain goes mouldy and becomes toxic.
+timp: 1 day
+pericole:
+- Mould in cereals makes toxins that cooking does not remove. Don't feed it to animals either.
+- Don't step into a silo or hopper of grain. It swallows you like quicksand.
+pasi:
+- titlu: Wheat is ripe
+  text: The straw is yellow, a fingernail no longer marks the grain, and it cracks between your teeth.
+- titlu: Cut it
+  text: With a sickle or scythe, in dry weather. Tie sheaves and leave them standing for a few days.
+- titlu: Thresh
+  text: On a tarp, beat the ears with a stick or rub them. Winnow the grain between two containers, in the wind.
+- titlu: Maize is ripe
+  text: The husk is dry, and a black dot appears at the base of the kernel.
+- titlu: Pick it
+  text: Snap the cob downwards and twist. Peel off the husks.
+- titlu: Dry
+  text: Cobs in an airy crib. Store kernels at no more than 13% moisture.
+- titlu: Store
+  text: Somewhere cool and dry, in closed containers or sacks on pallets, safe from mice. Check every month.
+greseli:
+- Putting damp grain in plastic bags.
+- Leaving ripe wheat in the rain. It sprouts in the ear.
+planb: 'A simple moisture test: put grain and dry salt in a closed jar for a few hours. If the salt sticks to the glass, the grain is too damp.'

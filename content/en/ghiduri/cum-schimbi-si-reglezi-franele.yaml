@@ -1,0 +1,26 @@
+baza: 9c6d12f5c5
+rezumat: You can adjust rim pads and the cable at home. On hydraulic brakes you do the pads, and a workshop does the rest.
+timp: 45 minutes
+pericole:
+- Test the brakes on level ground, at low speed, before you ride in traffic.
+- 'Nothing greasy on the rim, disc or pads. Don''t touch the disc: it is sharp, and hot after a ride.'
+materiale:
+- Brake blocks or pads for your model
+- Hex keys, a new cable, isopropyl alcohol
+pasi:
+- titlu: Check the wear
+  text: Brake blocks have grooves. If you can no longer see them, replace them. Disc pads under 1 mm need replacing.
+- titlu: Brake blocks
+  text: Set them on the rim, not on the tyre, with the front edge slightly closer. Tighten.
+- titlu: The cable
+  text: Pull it until 2-3 mm remain between block and rim, then tighten the bolt.
+- titlu: Fine adjustment
+  text: 'The barrel at the lever: turned outwards, the brake bites sooner.'
+- titlu: Disc brake rubbing
+  text: Loosen the two calliper bolts, squeeze the lever and, while holding it, tighten the bolts in turn.
+- titlu: New disc pads
+  text: Push the pistons back with a plastic lever. Then brake gently 20 times to bed them in.
+greseli:
+- Putting chain oil near the disc.
+- Riding with a lever that reaches the handlebar.
+planb: Is a hydraulic lever spongy? Air has got in. It is removed with a special kit, at a workshop.

@@ -1,0 +1,30 @@
+baza: 6ebc72ea9f
+rezumat: Check compatibility, fit the processor and memory on the table, then put everything in the case.
+timp: 2-3 hours
+pericole:
+- Never open the power supply.
+- Touch the metal of the case before you handle the parts, to discharge static electricity.
+materiale:
+- Processor, motherboard, memory, SSD, power supply, case, cooler
+- PH2 screwdriver, cable ties, thermal paste
+pasi:
+- titlu: Check that everything fits
+  text: The processor socket, DDR4 or DDR5 memory, the length of the graphics card and the power of the supply.
+- titlu: The processor
+  text: Lift the lever, match the triangle in the corner, let it drop into place by itself. No pressing.
+- titlu: Memory and SSD
+  text: The modules go in until they click, usually in slots 2 and 4. The SSD goes in at an angle and is held by a screw.
+- titlu: The cooler
+  text: A pea-sized drop of thermal paste. Tighten the screws crosswise. Peel the film off the base.
+- titlu: Board into the case
+  text: First fit the standoffs and the rear plate.
+- titlu: The cables
+  text: The big 24-pin one, the processor's, the graphics card's, then the small case wires, following the manual.
+- titlu: First start
+  text: The monitor connects to the graphics card, not to the motherboard. Enter the BIOS and check memory and temperature.
+- titlu: Install the system
+  text: From a USB stick made from the official site.
+greseli:
+- Forgetting the processor's power cable.
+- Pushing the memory only halfway in.
+planb: Won't start? Take out everything except the processor, cooler and one memory module. Then add the parts one at a time.

@@ -1,0 +1,25 @@
+baza: 6a615eb1a0
+rezumat: 'Contour lines show you the terrain: close together means steep, far apart means gentle.'
+timp: 30 minutes
+pericole:
+- The map doesn't show snow, avalanches or broken bridges. Ask mountain rescue (Salvamont in Romania) before you go.
+materiale:
+- A map of the area, 1:25,000 or 1:50,000
+- Compass, pencil, ruler
+pasi:
+- titlu: Read the scale
+  text: At 1:50,000, one centimetre on the map is 500 metres on the ground. At 1:25,000, 250 metres.
+- titlu: Learn the legend
+  text: Blue is water, green is forest, brown is relief, black is roads and houses.
+- titlu: Read the contour lines
+  text: Each line joins points at the same height. The difference between two lines is given in the legend, usually 10 or 20 metres.
+- titlu: Recognise the shapes
+  text: 'Closed circles: a summit. V-shaped lines pointing towards higher ground: a valley. Pointing towards lower ground: a ridge.'
+- titlu: Orient the map
+  text: Put the compass on it and turn them until the map's north matches the needle.
+- titlu: Work out the time
+  text: About an hour for 4 km on the flat, plus an hour for every 400-500 metres of climb.
+greseli:
+- Counting only kilometres and forgetting the climb.
+- Looking at the map only once you are lost.
+planb: 'Lost your place on the map? Go back to the last point you are sure of: a junction, a bridge, a trail marker.'

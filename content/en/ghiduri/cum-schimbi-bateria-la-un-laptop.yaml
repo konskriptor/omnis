@@ -1,0 +1,28 @@
+baza: a9d291706e
+rezumat: Buy the battery by the code on the old one, disconnect, swap, calibrate.
+timp: 30-60 minutes
+pericole:
+- 'Swollen battery: switch the laptop off, stop charging it, and work very carefully or take it to a repair shop.'
+- Don't pierce or bend the battery. Don't use a screwdriver as a lever.
+materiale:
+- A new battery with the same code
+- Small screwdrivers, a plastic pick
+pasi:
+- titlu: Check its condition
+  text: In Windows, open PowerShell and type powercfg /batteryreport. Compare the design capacity with the current one.
+- titlu: Find the code
+  text: It is written on the old battery. The name of the laptop isn't enough.
+- titlu: Switch off completely
+  text: Shut down, remove the charger and hold the power button for 10 seconds.
+- titlu: Open the cover
+  text: Take out all the screws, including those under the rubber feet. Release the edges with the pick.
+- titlu: Disconnect the battery plug first
+  text: Pull on the plug, not on the wires.
+- titlu: Swap and close
+  text: Same screws, same places.
+- titlu: Calibrate
+  text: Charge to 100%, use it until it shuts down, then charge it fully again.
+greseli:
+- Buying the cheapest unbranded battery.
+- Throwing the old battery in the bin. It goes to a collection point.
+planb: Does the laptop run from the mains with the battery removed? On many models, yes. It is a good temporary solution.

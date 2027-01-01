@@ -1,0 +1,27 @@
+baza: aed26cf512
+rezumat: A Raspberry Pi or an old PC with Linux and CUPS turns a USB printer into a network printer.
+timp: 1 hour
+pericole:
+- Don't expose the server to the internet. Keep it on your local network only.
+materiale:
+- A Raspberry Pi or a PC with Debian or Ubuntu
+- A USB printer supported by Linux
+pasi:
+- titlu: Check support
+  text: Look up the printer model on OpenPrinting before you start.
+- titlu: Install
+  text: sudo apt update, then sudo apt install cups avahi-daemon printer-driver-all.
+- titlu: Give yourself rights
+  text: sudo usermod -aG lpadmin followed by your user name. Log out and back in.
+- titlu: Allow the network
+  text: sudo cupsctl --share-printers --remote-admin.
+- titlu: Add the printer
+  text: In a browser, open the server's address with port 631, Administration, Add Printer. Tick Share This Printer.
+- titlu: Connect the computers
+  text: Phones and Macs find it by themselves through AirPrint. In Windows, add it by its IPP address.
+- titlu: Fix the address
+  text: Reserve the server's IP in the router.
+greseli:
+- Forgetting to open port 631 in the server's firewall, for the local network only.
+- Using a long, poor USB cable.
+planb: Does the printer already have a network connection? You don't need a server. Reserve its IP and add it directly on each computer.

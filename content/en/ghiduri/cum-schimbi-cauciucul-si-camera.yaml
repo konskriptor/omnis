@@ -1,0 +1,25 @@
+baza: 1e9616daf5
+rezumat: Take off the wheel, lift the tyre off with plastic levers, find the cause, fit the new tube.
+timp: 30 minutes
+materiale:
+- An inner tube of the size written on the tyre
+- Two plastic tyre levers, a pump, patches
+pasi:
+- titlu: Take off the wheel
+  text: For the rear one, first put the chain on the smallest sprocket.
+- titlu: Deflate it fully
+  text: Undo the valve nut.
+- titlu: Lift off the tyre
+  text: Push a lever under the edge, hook it to a spoke, put the second one 10 cm away, then slide it along. Take off one side only.
+- titlu: Find the cause
+  text: Run your fingers slowly round the inside. A piece of glass left there will puncture the new tube too.
+- titlu: Fit the tube
+  text: Inflate it slightly, put the valve in first, then the rest.
+- titlu: Close the tyre
+  text: With your thumbs, finishing at the valve. Check that the tube isn't pinched.
+- titlu: Inflate
+  text: The pressure is written on the sidewall. Check that the tyre sits evenly, then refit the wheel.
+greseli:
+- Using a screwdriver as a lever and piercing the tube.
+- Fitting the tyre the wrong way round. The arrow shows the direction of travel.
+planb: 'On the road without a spare tube: find the hole, clean it, stick on the patch. If you have nothing, tie the tube in a tight knot at the hole and ride slowly.'

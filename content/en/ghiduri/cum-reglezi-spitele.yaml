@@ -1,0 +1,25 @@
+baza: 69981a3313
+rezumat: The rim moves towards the spoke you tighten. Work in quarter turns.
+timp: 1 hour
+pericole:
+- You can't true a wheel with broken spokes or a cracked rim. Don't ride on it.
+materiale:
+- A spoke key that fits
+- The bike upside down, two plastic cable ties
+pasi:
+- titlu: Prepare
+  text: Put a cable tie on each side of the fork, with its end one millimetre from the rim.
+- titlu: Find the wobble
+  text: Spin the wheel and see where it touches the tie.
+- titlu: Correct it
+  text: If the rim runs to the left, tighten the right-hand spoke at that spot and loosen the neighbouring left-hand one, a quarter turn each.
+- titlu: Remember the direction
+  text: Seen from the tyre side, the nipple tightens clockwise, like a screw.
+- titlu: Repeat
+  text: Spin after every correction. Work on the biggest wobble first.
+- titlu: Check the tension
+  text: Pluck the spokes in pairs. On the same side they should sound alike.
+greseli:
+- Making full turns and ruining the wheel completely.
+- Only tightening, never loosening. The rim becomes oval.
+planb: On the road, loosen the brake so that it doesn't touch the rim and ride slowly to a workshop.

@@ -1,0 +1,28 @@
+baza: b661637d8e
+rezumat: Safe shelter at night, clean water, complete feed and somewhere to scratch.
+timp: 1 day to prepare, then daily
+pericole:
+- 'Wash your hands after handling them. Small children shouldn''t kiss them: they carry salmonella.'
+- Check the rules of your council and the veterinary authority (DSV in Romania). During bird flu outbreaks, birds are kept indoors.
+materiale:
+- 'Coop: about 4 hens per square metre, plus a run of at least 4 square metres each'
+- Nest boxes, perches, drinker, feeder
+pasi:
+- titlu: Build the coop
+  text: Dry, ventilated at the top, no draughts. Fine mesh, buried 30 cm, against foxes and polecats.
+- titlu: Inside
+  text: Thick perches, 20 cm per hen, and one nest box for every 4-5 hens. Straw or wood shavings.
+- titlu: Choose the birds
+  text: 4-6 vaccinated pullets, 16-20 weeks old. You don't need a cockerel for eggs.
+- titlu: Feed
+  text: About 120 g of layer feed a day, greens and crushed shell for eggshells. Water at all times.
+- titlu: Every day
+  text: Water, food, eggs collected, the door shut in the evening.
+- titlu: Every week
+  text: Clean the bedding and check for lice, or for red mites under the perches, at night.
+- titlu: In winter
+  text: Water that doesn't freeze, and light for up to 14 hours a day, if you want eggs.
+greseli:
+- Feeding them only maize. They weaken and lay little.
+- Using a heat lamp near straw. It catches fire.
+planb: Stopped laying? Check age, moulting, light, water and mites, in that order.

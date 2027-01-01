@@ -1,0 +1,27 @@
+baza: c8869930e4
+rezumat: 3 copies of your data, on 2 kinds of media, 1 in another location. An untested copy is not a copy.
+timp: 1 hour
+pericole:
+- Syncing is not a backup. If you delete a file or it gets encrypted, it disappears everywhere.
+materiale:
+- An external disk or NAS
+- 'A second place: encrypted cloud or a disk at a relative''s home'
+pasi:
+- titlu: Choose what matters
+  text: Photos, documents, passwords, accounts. Programs can be reinstalled.
+- titlu: The first copy
+  text: The original, on your computer.
+- titlu: The second copy
+  text: Automatic, daily, on an external disk or NAS. In Windows, File History. On a Mac, Time Machine.
+- titlu: The third copy
+  text: 'In another building: encrypted cloud or a disk swapped every month.'
+- titlu: Keep versions
+  text: At least 30 days back, so that you can return to before the virus.
+- titlu: Disconnect one
+  text: A copy that isn't permanently connected can't be encrypted by a virus.
+- titlu: Test
+  text: Every three months, restore a few files and open them.
+greseli:
+- Keeping the backup disk next to the computer. A theft or a fire takes both.
+- Losing the password of the encrypted backup.
+planb: 'Start today with your photos: copy them to an external disk and give it to a family member.'

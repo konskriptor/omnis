@@ -1,0 +1,25 @@
+baza: e019e469d8
+rezumat: A hand pump lifts water with your arm. A hydraulic ram lifts part of the water using the fall of a stream.
+timp: 15 minutes
+pericole:
+- Stream water is not drinkable without treatment.
+- For work on a watercourse you need approval from the water authority (Apele Române in Romania).
+pasi:
+- titlu: Surface hand pump
+  text: It draws from up to 7-8 metres. It goes on a borehole or a covered well. The leather seal is replaced every few years.
+- titlu: Deep-well pump
+  text: The piston sits down in the water and pushes. It works even at 30 metres, but needs rods and effort.
+- titlu: How the ram works
+  text: Water runs down a pipe and slams a valve shut. The shock pushes a little water up through another valve. Then it repeats, dozens of times a minute.
+- titlu: What you need
+  text: A fall of at least 1 metre, a constant flow and a rigid supply pipe.
+- titlu: How high it lifts
+  text: About one tenth of the water reaches the top. With a fall of 2 metres, it can lift it to 15-20 metres.
+- titlu: The parts
+  text: Waste valve, check valve and an air chamber that smooths the flow.
+- titlu: Maintenance
+  text: Clean leaves off the strainer and let air into the chamber now and then. Drain it in winter.
+greseli:
+- Using a soft hose for the supply. It absorbs the shock and doesn't pump.
+- Leaving the chamber without air, so it hammers until it breaks.
+planb: No falling water? A small solar pump does the same job with one panel.

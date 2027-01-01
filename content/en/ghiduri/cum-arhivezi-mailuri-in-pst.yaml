@@ -1,0 +1,26 @@
+baza: 09970b35c0
+rezumat: Classic Outlook exports emails to a PST file that you can keep and open at any time.
+timp: 20 minutes
+pericole:
+- A PST opened from two places or kept in a synced folder can get corrupted. Copy it with Outlook closed.
+- It contains everything, including passwords received by email. Protect it.
+materiale:
+- Classic Outlook for Windows
+- Space on an external disk or NAS
+pasi:
+- titlu: Choose what to archive
+  text: 'In classic Outlook: File, Open & Export, Import/Export. In the new Outlook: Settings, Files, Export.'
+- titlu: Export
+  text: Export to a file, Outlook Data File (.pst). Choose the folder and tick include subfolders.
+- titlu: Choose the location
+  text: A local folder, with a clear name, for example Archive-2026.pst. A password is optional, but don't lose it.
+- titlu: Check
+  text: File, Open, Open Outlook Data File. Look for a few old emails and open attachments.
+- titlu: Copy
+  text: Close Outlook and copy the file to an external disk and to one more place.
+- titlu: Only then delete
+  text: If you want to free up the account, delete after you have checked the copy.
+greseli:
+- Deleting the emails before you have checked the archive.
+- Letting the PST grow beyond 20-30 GB. Make one per year.
+planb: Corrupted file? Close Outlook, make a copy and run SCANPST.EXE, from the Office installation folder. The new Outlook has limited PST support, so use the classic one.

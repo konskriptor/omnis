@@ -1,0 +1,27 @@
+baza: 695381da3d
+rezumat: Track one month, split it into three groups, automate savings and check weekly.
+timp: 1 hour, then 10 minutes a week
+pericole:
+- General information, not financial advice. If you can no longer pay your instalments, talk to the lender early.
+materiale:
+- Your statements for the last 3 months
+- A sheet of paper or a spreadsheet
+pasi:
+- titlu: Write down what comes in
+  text: Reliable net income, per month. Bonuses separately.
+- titlu: Write down what goes out
+  text: 'Essential: rent or mortgage, utilities, food, transport. Variable: clothes, going out. Once a year: insurance, taxes, servicing, divided by 12.'
+- titlu: Compare
+  text: If you are in the red, cut unused subscriptions and fees first.
+- titlu: Split
+  text: 'A starting point: 50% needs, 30% wants, 20% savings and debt. It is a guide, not an obligation: on low incomes, needs take more.'
+- titlu: Emergency fund
+  text: First one month of expenses, then 3-6, in a separate account.
+- titlu: Automate
+  text: The transfer to savings leaves on payday.
+- titlu: Check weekly
+  text: 10 minutes, together. No blame, just numbers.
+greseli:
+- Making a perfect, unrealistic budget.
+- Forgetting once-a-year expenses.
+planb: 'Don''t like spreadsheets? The envelope method: withdraw the money for food and going out and split it into envelopes by week.'

@@ -1,0 +1,31 @@
+baza: 029d1a82ef
+rezumat: You work wheel by wheel, always both on the same axle. The first time, only next to someone with experience.
+timp: 2 hours
+pericole:
+- A mistake leaves you without brakes. If you have any doubt, go to a garage.
+- 'The car sits on axle stands, not on a jack. Don''t blow the brake dust: it is toxic.'
+- With an electric parking brake, the piston goes back only with a diagnostic tool. Forced, it breaks.
+materiale:
+- Pads for the exact model, brake cleaner spray
+- Piston tool, spanners, torque wrench, axle stands
+pasi:
+- titlu: Check
+  text: Less than 3 mm of material or a metallic squeal means replace. Check the disc thickness too; the minimum is written on it.
+- titlu: Raise and secure
+  text: Loosen the wheel bolts, lift, place the stand, take off the wheel.
+- titlu: Undo the calliper
+  text: Usually one bolt at the bottom, another at the top. Hang it up with wire. Don't let it dangle from the hose.
+- titlu: Change the pads
+  text: Take a photo first. Clean the slots. Nothing greasy on the pads or the disc.
+- titlu: Push back the piston
+  text: Slowly, with the tool. Watch the fluid reservoir so that it doesn't overflow.
+- titlu: Refit
+  text: Bolts to the torque in the manual. Wheel bolts in a star pattern.
+- titlu: Pump the pedal
+  text: Before you set off, many times, until it is firm. Otherwise you have no brakes the first time you press it.
+- titlu: Bed them in
+  text: Brake gently for the first 200 km.
+greseli:
+- Forgetting to pump the pedal.
+- Changing only one side of the axle.
+planb: You can save money by buying the parts yourself and paying only for the labour.

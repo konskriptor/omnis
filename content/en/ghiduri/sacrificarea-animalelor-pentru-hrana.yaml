@@ -1,0 +1,25 @@
+baza: ebe75fe0f7
+rezumat: 'What the rules require for a household pig: a vet, stunning, a Trichinella test, and eating it only within the family.'
+timp: 10 minutes
+pericole:
+- We don't describe the slaughter technique. It is done by a trained person, with stunning, so that the animal doesn't suffer.
+- Don't taste or share the meat until you have the Trichinella result.
+pasi:
+- titlu: Before
+  text: Call the vet. They check the animal and advise you on stunning and samples.
+- titlu: Stunning
+  text: The animal must be unconscious first. It is a welfare rule and applies at home too.
+- titlu: The sample
+  text: The vet tells you which muscle it is taken from and where to take it. The test is compulsory even for an animal that seemed healthy.
+- titlu: While you wait
+  text: Keep the meat cold and separate. If the result is positive, nothing is eaten, and the vet tells you what to do with it.
+- titlu: It can't be sold
+  text: Home-produced meat and products are for the family only. Selling them brings large fines.
+- titlu: Hygiene
+  text: Clean water, washed knives, meat cooled quickly below 4 degrees, organs kept separate.
+- titlu: Waste
+  text: Don't dump it in the forest or fields. Ask the town hall or the veterinary authority (DSV).
+greseli:
+- Believing that smoking or frost deals with trichinosis.
+- Taking meat to another county without asking. There are restrictions because of African swine fever.
+planb: 'Simpler: a licensed slaughterhouse, or meat with a veterinary health stamp.'

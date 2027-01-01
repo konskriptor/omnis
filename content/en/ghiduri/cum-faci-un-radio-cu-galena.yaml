@@ -1,0 +1,26 @@
+baza: b399891d78
+rezumat: A radio without a battery, which picks up strong AM stations using only the energy of the wave. Today we use a diode instead of a galena crystal.
+timp: 3-4 hours
+pericole:
+- Don't string the antenna near power lines, and disconnect it in a storm.
+materiale:
+- Enamelled copper wire, 0.3-0.5 mm, about 25 metres
+- A cardboard tube, 7-8 cm in diameter
+- A 1N34A germanium diode or similar
+- A crystal earphone, high impedance
+- 10-20 metres of wire for the antenna and a wire for the earth
+pasi:
+- titlu: Make the coil
+  text: Wind 80-100 tight turns, side by side, on the tube. Fix the ends.
+- titlu: Clean a strip
+  text: Scrape the enamel off along the coil, in one line, so that you can make a sliding contact.
+- titlu: Connect antenna and earth
+  text: One end of the coil goes to the antenna. The other to a metal water pipe or a stake in the ground. Never to a wall socket.
+- titlu: Connect the diode and earphone
+  text: From the antenna end, through the diode, to the earphone. The earphone's other wire goes to earth.
+- titlu: Find the station
+  text: Connect a wire from earth to a contact that slides along the cleaned strip. Move it slowly, in the evening, in silence.
+greseli:
+- Using ordinary phone headphones. You won't hear anything.
+- Using a silicon diode, which isn't sensitive enough.
+planb: Nothing at all? Lengthen the antenna and improve the earth connection. Also check whether an AM station still broadcasts in your area.

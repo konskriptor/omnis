@@ -306,5 +306,361 @@
  "cum-cosi-un-nasture-si-un-fermoar": {
   "slug": "how-to-sew-on-a-button-and-a-zip",
   "titlu": "How to sew on a button and a zip"
+ },
+ "cum-folosesti-o-busola": {
+  "slug": "how-to-use-a-compass",
+  "titlu": "How to use a compass"
+ },
+ "cum-te-orientezi-noaptea-dupa-stele": {
+  "slug": "how-to-navigate-by-the-stars",
+  "titlu": "How to find your way by the stars"
+ },
+ "cum-citesti-o-harta-topografica": {
+  "slug": "how-to-read-a-topographic-map",
+  "titlu": "How to read a topographic map"
+ },
+ "cum-folosesti-harti-offline-si-gps-pe-telefon": {
+  "slug": "how-to-use-offline-maps-and-gps",
+  "titlu": "How to use offline maps and GPS on your phone"
+ },
+ "marcajele-turistice-din-muntii-romaniei": {
+  "slug": "trail-markings-in-romanian-mountains",
+  "titlu": "Trail markings in the Romanian mountains"
+ },
+ "cum-pescuiesti-incepator": {
+  "slug": "fishing-for-beginners",
+  "titlu": "Fishing for beginners"
+ },
+ "cum-faci-un-carlig-de-pescuit": {
+  "slug": "how-to-make-a-fishing-hook",
+  "titlu": "How to make a fishing hook"
+ },
+ "cum-faci-un-ceas-solar": {
+  "slug": "how-to-make-a-sundial",
+  "titlu": "How to make a sundial"
+ },
+ "cum-citesti-vremea-dupa-nori": {
+  "slug": "how-to-read-the-weather-from-clouds",
+  "titlu": "How to read the weather from clouds"
+ },
+ "codul-morse-sunet-si-lumina": {
+  "slug": "morse-code-sound-and-light",
+  "titlu": "Morse code: sound and light"
+ },
+ "cum-faci-un-telegraf-simplu": {
+  "slug": "how-to-make-a-simple-telegraph",
+  "titlu": "How to make a simple telegraph"
+ },
+ "cum-faci-un-radio-cu-galena": {
+  "slug": "how-to-make-a-crystal-radio",
+  "titlu": "How to make a crystal radio"
+ },
+ "cum-schimbi-uleiul-de-motor": {
+  "slug": "how-to-change-engine-oil",
+  "titlu": "How to change the engine oil"
+ },
+ "cum-schimbi-antigelul": {
+  "slug": "how-to-change-coolant",
+  "titlu": "How to change the coolant"
+ },
+ "cum-schimbi-placutele-de-frana": {
+  "slug": "how-to-change-car-brake-pads",
+  "titlu": "How to change car brake pads"
+ },
+ "cum-schimbi-bateria-la-masina": {
+  "slug": "how-to-change-a-car-battery",
+  "titlu": "How to change a car battery"
+ },
+ "cum-umfli-o-roata-de-masina": {
+  "slug": "how-to-inflate-a-car-tyre",
+  "titlu": "How to inflate a car tyre"
+ },
+ "cum-alimentezi-benzina-motorina-gpl": {
+  "slug": "how-to-refuel-petrol-diesel-lpg",
+  "titlu": "How to refuel: petrol, diesel, LPG"
+ },
+ "ce-inseamna-martorii-din-bord": {
+  "slug": "dashboard-warning-lights",
+  "titlu": "What dashboard warning lights mean"
+ },
+ "cum-schimbi-cauciucul-si-camera": {
+  "slug": "how-to-change-a-bike-tyre-and-tube",
+  "titlu": "How to change a bike tyre and inner tube"
+ },
+ "cum-schimbi-lantul": {
+  "slug": "how-to-replace-a-bike-chain",
+  "titlu": "How to replace a bike chain"
+ },
+ "cum-schimbi-si-reglezi-franele": {
+  "slug": "how-to-replace-and-adjust-bike-brakes",
+  "titlu": "How to replace and adjust bike brakes"
+ },
+ "cum-reglezi-spitele": {
+  "slug": "how-to-true-a-bike-wheel",
+  "titlu": "How to true a bike wheel"
+ },
+ "cum-faci-o-lanterna": {
+  "slug": "how-to-make-a-torch",
+  "titlu": "How to make a torch"
+ },
+ "cum-faci-un-dinam": {
+  "slug": "how-to-make-a-dynamo",
+  "titlu": "How to make a dynamo"
+ },
+ "cum-faci-o-eoliana-de-12-v": {
+  "slug": "how-a-12v-wind-turbine-works",
+  "titlu": "How a 12 V wind turbine works"
+ },
+ "cum-incalzesti-apa-la-soare-panou-solar-termic": {
+  "slug": "how-to-heat-water-with-the-sun",
+  "titlu": "How to heat water with the sun"
+ },
+ "sistem-mic-panou-solar-baterie-invertor": {
+  "slug": "small-solar-system-panel-battery-inverter",
+  "titlu": "Small system: solar panel, battery, inverter"
+ },
+ "cum-faci-o-pompa-de-apa": {
+  "slug": "how-to-make-a-water-pump",
+  "titlu": "How to make a water pump"
+ },
+ "pompa-fara-curent-manuala-si-berbec-hidraulic": {
+  "slug": "water-pumps-without-electricity",
+  "titlu": "Water pumps without electricity: hand pump and hydraulic ram"
+ },
+ "cum-faci-o-fantana": {
+  "slug": "how-a-well-is-made",
+  "titlu": "How a well is made"
+ },
+ "cum-schimbi-benzile-led-la-un-televizor": {
+  "slug": "how-to-replace-tv-led-backlight-strips",
+  "titlu": "How to replace TV LED backlight strips"
+ },
+ "cum-repari-un-telefon-ecran-baterie-mufa": {
+  "slug": "how-to-repair-a-phone-screen-battery-port",
+  "titlu": "How to repair a phone: screen, battery, port"
+ },
+ "cum-schimbi-bateria-la-un-laptop": {
+  "slug": "how-to-replace-a-laptop-battery",
+  "titlu": "How to replace a laptop battery"
+ },
+ "cum-asamblezi-un-pc": {
+  "slug": "how-to-build-a-pc",
+  "titlu": "How to build a PC"
+ },
+ "cum-instalezi-o-imprimanta": {
+  "slug": "how-to-install-a-printer",
+  "titlu": "How to install a printer"
+ },
+ "cum-faci-un-server-de-imprimante": {
+  "slug": "how-to-set-up-a-print-server",
+  "titlu": "How to set up a print server"
+ },
+ "cum-arhivezi-mailuri-in-pst": {
+  "slug": "how-to-archive-emails-to-pst",
+  "titlu": "How to archive emails to PST"
+ },
+ "cum-faci-un-site-in-wordpress": {
+  "slug": "how-to-make-a-wordpress-site",
+  "titlu": "How to make a WordPress site"
+ },
+ "cum-setezi-cloudflare": {
+  "slug": "how-to-set-up-cloudflare",
+  "titlu": "How to set up Cloudflare"
+ },
+ "cum-setezi-tailscale": {
+  "slug": "how-to-set-up-tailscale",
+  "titlu": "How to set up Tailscale"
+ },
+ "cum-faci-backup-regula-3-2-1": {
+  "slug": "how-to-back-up-the-3-2-1-rule",
+  "titlu": "How to make a backup: the 3-2-1 rule"
+ },
+ "cum-recunosti-o-inselatorie-online": {
+  "slug": "how-to-spot-an-online-scam",
+  "titlu": "How to spot an online scam"
+ },
+ "cum-iti-faci-un-home-assistant": {
+  "slug": "how-to-set-up-home-assistant",
+  "titlu": "How to set up Home Assistant"
+ },
+ "cum-rulezi-un-ai-local": {
+  "slug": "how-to-run-a-local-ai",
+  "titlu": "How to run a local AI"
+ },
+ "cum-faci-un-solar": {
+  "slug": "how-to-build-a-polytunnel",
+  "titlu": "How to build a polytunnel"
+ },
+ "cum-ingrijesti-plantele-din-solar": {
+  "slug": "how-to-care-for-polytunnel-plants",
+  "titlu": "How to care for plants in a polytunnel"
+ },
+ "cum-uzi-in-solar-si-in-camp": {
+  "slug": "how-to-water-in-a-polytunnel-and-in-the-field",
+  "titlu": "How to water: in the polytunnel and in the field"
+ },
+ "cum-pregatesti-terenul-arat-sapat-prasit": {
+  "slug": "how-to-prepare-the-soil",
+  "titlu": "How to prepare the soil: ploughing, digging, hoeing"
+ },
+ "cum-semeni-castraveti-rosii-vinete-ardei": {
+  "slug": "how-to-sow-cucumbers-tomatoes-aubergines-peppers",
+  "titlu": "How to sow cucumbers, tomatoes, aubergines and peppers"
+ },
+ "cum-semeni-grau-si-porumb": {
+  "slug": "how-to-sow-wheat-and-maize",
+  "titlu": "How to sow wheat and maize"
+ },
+ "cum-recoltezi-legumele": {
+  "slug": "how-to-harvest-vegetables",
+  "titlu": "How to harvest vegetables"
+ },
+ "cum-recoltezi-graul-si-porumbul": {
+  "slug": "how-to-harvest-wheat-and-maize",
+  "titlu": "How to harvest wheat and maize"
+ },
+ "cum-plantezi-un-pom-fructifer": {
+  "slug": "how-to-plant-a-fruit-tree",
+  "titlu": "How to plant a fruit tree"
+ },
+ "calendarul-gradinii-luna-de-luna": {
+  "slug": "garden-calendar-month-by-month",
+  "titlu": "Garden calendar, month by month"
+ },
+ "compost": {
+  "slug": "how-to-make-compost",
+  "titlu": "How to make compost"
+ },
+ "cum-tai-si-altoiesti-pomii": {
+  "slug": "how-to-prune-and-graft-fruit-trees",
+  "titlu": "How to prune and graft fruit trees"
+ },
+ "cum-faci-un-stup": {
+  "slug": "how-to-build-a-beehive",
+  "titlu": "How to build a beehive"
+ },
+ "cum-recoltezi-mierea-si-ceara": {
+  "slug": "how-to-harvest-honey-and-wax",
+  "titlu": "How to harvest honey and wax"
+ },
+ "cum-cresti-gaini": {
+  "slug": "how-to-keep-chickens",
+  "titlu": "How to keep chickens"
+ },
+ "ciorba-de-legume": {
+  "slug": "romanian-sour-vegetable-soup",
+  "titlu": "Romanian sour vegetable soup (ciorbă de legume)"
+ },
+ "ciorba-de-cartofi": {
+  "slug": "romanian-sour-potato-soup",
+  "titlu": "Romanian sour potato soup (ciorbă de cartofi)"
+ },
+ "ciorba-de-fasole-boabe": {
+  "slug": "romanian-bean-soup",
+  "titlu": "Romanian bean soup (ciorbă de fasole)"
+ },
+ "supa-de-pui-cu-taitei-sau-galuste": {
+  "slug": "chicken-soup-with-noodles-or-dumplings",
+  "titlu": "Chicken soup with noodles or dumplings"
+ },
+ "oua-ochiuri-omleta-si-oua-fierte": {
+  "slug": "fried-eggs-omelette-and-boiled-eggs",
+  "titlu": "Fried eggs, omelette and boiled eggs"
+ },
+ "cartofi-prajiti": {
+  "slug": "how-to-make-chips",
+  "titlu": "How to make chips (French fries)"
+ },
+ "piure-de-cartofi": {
+  "slug": "mashed-potatoes",
+  "titlu": "Mashed potatoes"
+ },
+ "mamaliga": {
+  "slug": "romanian-polenta-mamaliga",
+  "titlu": "Romanian polenta (mămăligă)"
+ },
+ "clatite": {
+  "slug": "romanian-crepes",
+  "titlu": "Romanian crêpes (clătite)"
+ },
+ "orez-si-pilaf": {
+  "slug": "boiled-rice-and-pilaf",
+  "titlu": "Boiled rice and pilaf"
+ },
+ "paste-cu-sos-de-rosii": {
+  "slug": "pasta-with-tomato-sauce",
+  "titlu": "Pasta with tomato sauce"
+ },
+ "faina-de-porumb-si-de-grau": {
+  "slug": "how-to-mill-wheat-and-corn-flour",
+  "titlu": "How to mill wheat and corn flour"
+ },
+ "muraturi": {
+  "slug": "fermented-pickles",
+  "titlu": "Fermented pickles"
+ },
+ "varza-murata": {
+  "slug": "how-to-make-sauerkraut",
+  "titlu": "How to make sauerkraut, shredded or whole"
+ },
+ "cum-pastrezi-fructe-si-legume-iarna": {
+  "slug": "how-to-store-fruit-and-vegetables-in-winter",
+  "titlu": "How to store fruit and vegetables in winter"
+ },
+ "cum-pastrezi-carnea-la-frigider-si-congelator": {
+  "slug": "how-to-store-meat-in-fridge-and-freezer",
+  "titlu": "How to store meat in the fridge and freezer"
+ },
+ "cum-pastrezi-carnea-fara-curent-sarare-afumare-uscare": {
+  "slug": "how-to-preserve-meat-without-electricity",
+  "titlu": "How to preserve meat without electricity: salting, smoking, drying"
+ },
+ "sacrificarea-animalelor-pentru-hrana": {
+  "slug": "home-slaughter-rules-in-romania",
+  "titlu": "Home slaughter: the rules in Romania"
+ },
+ "cum-transezi-porc-vita-pui-curcan-rata-gasca": {
+  "slug": "how-to-butcher-pork-beef-and-poultry",
+  "titlu": "How to cut up pork, beef and poultry"
+ },
+ "zahar-si-sirop-din-sfecla": {
+  "slug": "sugar-beet-syrup",
+  "titlu": "Sugar and syrup from sugar beet"
+ },
+ "ceaiuri-tei-musetel-menta": {
+  "slug": "herbal-teas-lime-blossom-chamomile-mint",
+  "titlu": "Herbal teas: lime blossom, chamomile, mint"
+ },
+ "paine-cu-maia": {
+  "slug": "sourdough-bread",
+  "titlu": "Sourdough bread"
+ },
+ "conserve-la-borcan-fara-risc": {
+  "slug": "safe-home-canning",
+  "titlu": "Safe home canning"
+ },
+ "buget-de-familie": {
+  "slug": "family-budget",
+  "titlu": "Family budget"
+ },
+ "cum-citesti-o-oferta-de-credit-dae-ircc": {
+  "slug": "how-to-read-a-loan-offer-in-romania",
+  "titlu": "How to read a loan offer in Romania: APR (DAE) and IRCC"
+ },
+ "cum-scoti-petele": {
+  "slug": "how-to-remove-stains",
+  "titlu": "How to remove stains"
+ },
+ "ce-acte-iti-trebuie-si-unde-buletin-pasaport": {
+  "slug": "romanian-id-card-and-passport-documents",
+  "titlu": "Romanian ID card and passport: documents and where to go"
+ },
+ "experimente-sigure-cu-copiii": {
+  "slug": "safe-science-experiments-for-children",
+  "titlu": "Safe science experiments for children"
+ },
+ "mestesuguri-romanesti-pe-cale-de-disparitie": {
+  "slug": "vanishing-romanian-crafts",
+  "titlu": "Vanishing Romanian crafts"
  }
 }

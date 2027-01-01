@@ -1,0 +1,23 @@
+baza: e09da43576
+rezumat: Engine off, the right fuel, no cigarettes. If you used the wrong fuel, don't start the engine.
+timp: 5 minutes
+pericole:
+- No cigarettes, no flames and no getting back into the car while refuelling. Static electricity can ignite the vapours.
+- 'Wear gloves for LPG: escaping gas causes frostbite. If there is a strong smell, move away and tell the staff.'
+pasi:
+- titlu: Check what it needs
+  text: It is written on the flap. E5 and E10 are petrol, B7 is diesel, LPG is autogas.
+- titlu: Refuel
+  text: Engine off, touch the bodywork before you pick up the nozzle. When it stops by itself, don't force in more.
+- titlu: Close up
+  text: Turn the cap until it clicks. Remember the pump number.
+- titlu: LPG
+  text: Use the right adapter, screw it in, attach the nozzle and keep the button pressed. It stops at about 80%, which is normal.
+- titlu: AdBlue
+  text: It has a separate, blue filler. It does not go into the diesel tank.
+- titlu: Wrong fuel
+  text: Don't start the engine and don't put the key in the ignition. Push the car and call for assistance. Draining the tank is much cheaper than an engine.
+greseli:
+- Talking on the phone and driving off with the hose in the car.
+- Starting the engine “just to move it” after using the wrong fuel.
+planb: Run out of diesel? On some cars the air must be bled from the fuel system. Check the manual before you keep cranking.

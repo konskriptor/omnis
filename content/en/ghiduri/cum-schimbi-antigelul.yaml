@@ -1,0 +1,26 @@
+baza: '8038052500'
+rezumat: With a cold engine, you drain, flush, fill with the type given in the manual and bleed out the air.
+timp: 1-2 hours
+pericole:
+- Don't open the expansion tank on a hot engine. The liquid spurts out and scalds.
+- Coolant is poisonous and sweet. Animals and children drink it. Wash away every drop and hand the old one in at a collection point.
+materiale:
+- Coolant with the specification from the manual, demineralised water
+- Tray, hose clamp pliers, funnel, gloves
+pasi:
+- titlu: Check the manual
+  text: The specification matters, not the colour. Note the amount.
+- titlu: Drain
+  text: Cold engine, tray underneath. Open the tank cap, then the radiator drain plug or the lower hose.
+- titlu: Flush
+  text: Close it, fill with demineralised water, run the engine for a few minutes, let it cool and drain.
+- titlu: Mix
+  text: Usually half concentrate, half demineralised water. It protects down to about -37 degrees. Ready-mixed coolant goes in as it is.
+- titlu: Fill and bleed
+  text: Pour slowly, cabin heating at maximum, engine running with the cap open until no more bubbles come out.
+- titlu: Check
+  text: Once cool, top up to between MIN and MAX. Look again the next day.
+greseli:
+- Mixing different types. They can turn to gel and block the radiator.
+- Using tap water. It leaves limescale.
+planb: Some cars need special equipment to bleed the air. If the manual says so, go to a garage.

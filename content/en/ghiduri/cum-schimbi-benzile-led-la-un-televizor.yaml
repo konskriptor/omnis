@@ -1,0 +1,30 @@
+baza: 321f42f4d4
+rezumat: 'Black screen, but there is sound: often the backlight has burnt out. You replace the strips, taking the screen out very carefully.'
+timp: 2-3 hours
+pericole:
+- Unplug the TV before you open it. Capacitors on the power board can stay charged, and no waiting time guarantees that they have discharged.
+- Don't touch the power board, and don't take measurements with the TV open and plugged in.
+- The screen cracks under any pressure. Work in pairs.
+materiale:
+- A set of LED strips with the exact code for the model
+- Screwdrivers, suction cups for the screen, clean gloves
+- A large table with a blanket
+pasi:
+- titlu: Confirm the fault
+  text: Switch the TV on in the dark and shine a torch on the screen. If you see a faint picture, the backlight is faulty.
+- titlu: Order the parts
+  text: By the model on the back and the code written on the strips. Replace them all at once.
+- titlu: Open the back
+  text: TV face down on the blanket. Take photos at every step and keep the screws in groups.
+- titlu: Take out the panel
+  text: Carefully release the flat cables. Two people lift the panel straight up and put it on something soft.
+- titlu: Remove the sheets
+  text: The white sheets behind go back in the same order and the same way up.
+- titlu: Replace the strips
+  text: Peel them off, clean, stick the new ones in exactly the same place. Check the polarity.
+- titlu: Reassemble and test
+  text: Put the back on before you plug it in.
+greseli:
+- Ordering by screen size instead of by code.
+- Leaving dust or fingerprints between the sheets. They show on the screen.
+planb: A repair shop often costs about as much as the parts plus the risk to the screen. Ask for a price first.

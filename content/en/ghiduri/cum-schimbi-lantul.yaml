@@ -1,0 +1,23 @@
+baza: 5fae5501de
+rezumat: Measure the wear, take off the old chain, shorten the new one to match and close it with the quick link.
+timp: 30 minutes
+materiale:
+- A chain for your number of speeds, a quick link
+- Chain tool, ruler or wear gauge
+pasi:
+- titlu: Measure the wear
+  text: 12 full links should be 304.8 mm. At 306-307 mm, replace it.
+- titlu: Open it
+  text: With the chain tool or by undoing the quick link. Take a photo of its path through the derailleur.
+- titlu: Cut the new one
+  text: 'Lay them side by side and count the links, don''t compare the length: the old one has stretched.'
+- titlu: Thread it through the derailleur
+  text: As in the photo. Check whether it has a mounting direction.
+- titlu: Close the quick link
+  text: Join the two halves, pull tight, then push the pedal hard with the brake on until it clicks.
+- titlu: Test
+  text: Go through all the gears. Lubricate and wipe off the excess.
+greseli:
+- Replacing the chain too late, so it skips on worn sprockets. Then you have to change the cassette too.
+- Reusing an old pin on modern chains.
+planb: Chain broken on the road? Remove the damaged link with the chain tool and close it shorter. Avoid combining the big chainring with the big sprocket.

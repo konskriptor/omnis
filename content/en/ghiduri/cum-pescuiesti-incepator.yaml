@@ -1,0 +1,28 @@
+baza: 78c25e96e0
+rezumat: A light rod, a float and a worm are enough to catch your first fish.
+timp: half a day
+pericole:
+- You need a fishing permit and sometimes the water owner's authorisation. Check the minimum sizes too.
+- During the closed season you don't fish at all. In Romania in 2026 it was 9 April - 7 June, and some species have their own periods. Check every year at anpa.ro, or with your own country's authority.
+- Don't fish under power lines. Carbon rods conduct electricity.
+materiale:
+- A 3-4 metre rod with a reel and 0.18-0.20 line
+- A float, small weights, hooks size 10-14
+- Worms or sweetcorn, a landing net, a hook remover
+pasi:
+- titlu: Choose the spot
+  text: Calm water, next to reeds, fallen trees or in the shade. Mornings and evenings are best.
+- titlu: Set up the line
+  text: The float on the line, the weights below it, the hook at the end.
+- titlu: Set the depth
+  text: The bait should sit a hand's width above the bottom. The float stands upright with its tip out of the water.
+- titlu: Cast short
+  text: Look behind you, then cast gently. Put a little groundbait in the same place.
+- titlu: Strike
+  text: When the float goes under or runs, lift the rod tip with a short movement, don't jerk.
+- titlu: Land the fish
+  text: Tire it out, use the landing net and wet your hands. If it is small or protected, release it quickly.
+greseli:
+- Making noise and casting a shadow from the bank.
+- Using a hook that is too big.
+planb: No bites for an hour? Change the depth, then the bait, then the spot.

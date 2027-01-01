@@ -1,0 +1,33 @@
+baza: 79fcfe9c95
+rezumat: Soak the beans overnight, throw away the water, boil hard for 30 minutes in clean water, then simmer until tender.
+timp: 2 hours, plus a night of soaking
+pericole:
+- Raw or undercooked beans make you ill. With red kidney beans, 4-5 are enough to cause severe vomiting.
+- Don't cook dried beans straight in a slow cooker. It doesn't get hot enough.
+materiale:
+- 500 g dried beans
+- 1 smoked ham hock or 500 g ribs, optional
+- 2 carrots, 1 large onion, 1 parsley root
+- 1 tablespoon tomato paste, bay leaves, tarragon or thyme
+pasi:
+- titlu: Soak
+  text: Sort the beans, wash them and leave them in plenty of cold water overnight, at least 5 hours.
+- titlu: Throw away the water
+  text: Drain and rinse. Don't cook in the water they soaked in.
+- titlu: Boil hard
+  text: In clean water, 30 minutes at a real boil. Drain again.
+- titlu: Simmer
+  text: Add hot water and the smoked meat. Low heat, 1-2 hours, until a bean crushes between your fingers.
+- titlu: Add the vegetables
+  text: Chopped carrot, onion and parsley root, with the bay, when the beans are almost tender. Another 20-30 minutes.
+- titlu: Finish
+  text: Tomato paste and salt last. Tarragon in the final 5-10 minutes. Taste first, smoked meat is salty.
+greseli:
+- Adding tomatoes or vinegar at the start. The beans stay hard.
+- Rushing and leaving them hard in the middle. Simmer until all are tender.
+intrebari:
+- i: Can I use tinned beans?
+  r: Yes, they are already cooked. Rinse them and add them in the last 10-15 minutes.
+- i: Why won't they soften?
+  r: Usually they are very old or the water is hard.
+planb: No time to soak overnight? Boil the beans for 2 minutes, turn off the heat, leave them covered for an hour, then follow the steps from “Throw away the water”.

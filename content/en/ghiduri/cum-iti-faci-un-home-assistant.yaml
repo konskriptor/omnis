@@ -1,0 +1,28 @@
+baza: c47fb88537
+rezumat: A mini PC or a Raspberry Pi, the official image and a local account. Then you add devices one at a time.
+timp: 1-2 hours
+pericole:
+- Relays and switches on 230 V are fitted by an electrician.
+- Don't open port 8123 to the internet. Use Tailscale, a tunnel or the official service.
+materiale:
+- A mini PC, a Raspberry Pi 4 or 5, or a virtual machine
+- SSD, network cable
+pasi:
+- titlu: Choose the version
+  text: 'Home Assistant OS is the simplest: updates, add-ons and backups are included.'
+- titlu: Write the image
+  text: With Raspberry Pi Imager or Balena Etcher, to an SSD or card.
+- titlu: Start it
+  text: Connect it by cable and wait up to 20 minutes. Open homeassistant.local:8123.
+- titlu: Create the account
+  text: User, location, units. The account is local.
+- titlu: Add devices
+  text: Settings, Devices & services. Many are found automatically. For cheap sensors, a Zigbee stick.
+- titlu: First automation
+  text: 'A useful, risk-free one: the hallway light at sunset.'
+- titlu: Backups
+  text: Automatic, sent to a NAS or somewhere else.
+greseli:
+- Running it from a cheap SD card. It dies after months of writing.
+- Buying devices that work only through the manufacturer's cloud.
+planb: Just want to try it? Run it in a virtual machine and move it later with a backup.

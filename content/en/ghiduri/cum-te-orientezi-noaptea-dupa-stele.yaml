@@ -1,0 +1,26 @@
+baza: 81d5632998
+rezumat: In the northern hemisphere, the North Star shows north all night, all year round. You find it starting from the Plough (the Big Dipper).
+timp: 10 minutes
+pericole:
+- Don't walk in the mountains at night guided only by the stars. If you are lost, stop, protect yourself from the cold and call 112.
+materiale:
+- A clear sky and little light around you
+- Ten minutes for your eyes to get used to the dark
+pasi:
+- titlu: Find the Plough
+  text: Look for seven bright stars shaped like a saucepan with a handle. In the evening it is high in the sky in spring and low, near the horizon, in autumn.
+- titlu: Pick the two front stars
+  text: They are on the edge of the pan, on the side away from the handle.
+- titlu: Extend the line five times
+  text: Draw a line from the lower star through the upper one and continue for five times the distance between them. That is the North Star. It isn't the brightest, but it stands quite alone.
+- titlu: Drop down to the horizon
+  text: From the North Star go straight down to the horizon. That is north. Facing it, east is on your right, west on your left and south behind you.
+- titlu: Choose a landmark
+  text: Remember a peak, a tree or a light in that direction, so that you don't have to keep looking up.
+greseli:
+- Believing that the North Star is the brightest in the sky.
+- Mistaking a planet or a plane for a star.
+imagine:
+  alt: The Plough, the line through two of its stars and the North Star, with Cassiopeia on the other side
+  text: Extend the line five times and you reach the North Star.
+planb: If you can't see the Plough, look for Cassiopeia, five stars in the shape of a W or an M, on the other side of the North Star. The stars in its middle point roughly towards it.

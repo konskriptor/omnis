@@ -1,0 +1,33 @@
+baza: 3e8688cec7
+rezumat: 'Chicken in cold water, low heat and frequent skimming. That''s how it comes out clear. Dumplings: for one egg, the same weight of semolina.'
+timp: 1 and a half hours
+pericole:
+- Don't wash the chicken in the sink. Splashes carry germs around the kitchen. Wash your hands and the chopping board after handling it.
+- Chicken is done at 74 degrees in the thickest part, with no pink meat.
+materiale:
+- 1 kg chicken on the bone (legs, wings, back)
+- 2.5 litres of water, 2 carrots, 1 onion, 1 parsnip, a slice of celeriac
+- 100 g noodles or, for dumplings, 1 egg and about 70 g semolina
+- Salt, parsley
+pasi:
+- titlu: Start cold
+  text: The chicken in cold water, with a teaspoon of salt. Set it on low heat.
+- titlu: Skim
+  text: Every time foam gathers. Don't let it boil hard, it turns cloudy.
+- titlu: Add the vegetables
+  text: Whole or in large pieces. Simmer for about an hour, until the meat comes off the bone.
+- titlu: Strain
+  text: Take out the meat and vegetables, strain the broth and put it back on the heat.
+- titlu: With noodles
+  text: Cook them in the soup for as long as the packet says. Homemade ones are ready in a few minutes.
+- titlu: Or with dumplings
+  text: Beat the egg with salt, add the semolina gradually, rest for 10 minutes. Scoop with a wet spoon and drop into barely simmering soup. 10 minutes, then turn off the heat and leave covered for 10 minutes.
+- titlu: Finish
+  text: Put the meat and carrots back, with chopped parsley.
+greseli:
+- Too much semolina. The dumplings come out hard as stone.
+- Cooking the noodles in all the soup and storing it. By the next day they have drunk the broth. Cook them separately.
+intrebari:
+- i: How long does it keep?
+  r: 3-4 days in the fridge or 3-4 months in the freezer, without noodles. Reheat until it boils.
+planb: If you aren't sure how much semolina to use, try one dumpling first. If it falls apart, add a little more semolina.

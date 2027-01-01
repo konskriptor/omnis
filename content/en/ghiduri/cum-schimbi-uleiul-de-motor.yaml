@@ -1,0 +1,34 @@
+baza: 789ec88731
+rezumat: Drain the old oil, replace the filter and the drain plug washer, then add exactly the amount given in the car's manual.
+timp: 1 hour
+pericole:
+- Never get under a car held up only by a jack. Use axle stands or ramps, on firm, level ground.
+- The oil and exhaust can be hot. The engine should be warm, not scorching.
+- Used oil doesn't go down the drain, on the ground or in the bin.
+materiale:
+- Oil with the specification from the manual and a new filter
+- A new drain plug washer
+- Axle stands or ramps, jack, wheel chocks
+- Spanners, filter wrench, a 6-8 litre tray, funnel, gloves
+pasi:
+- titlu: Read the manual
+  text: Note the oil type, the amount including the filter, and the drain plug torque.
+- titlu: Warm the engine slightly
+  text: Drive for a few minutes, then stop and wait 10-15 minutes. Warm oil flows better.
+- titlu: Raise the car safely
+  text: Pull the handbrake, chock the rear wheels, lift at the points in the manual and set it on the stands. Push against it before you get underneath.
+- titlu: Drain the oil
+  text: Open the filler cap on top. Place the tray, loosen the drain plug and take it out by hand. Let it run until it only drips.
+- titlu: Refit the plug
+  text: Wipe it, fit the new washer, start the thread by hand and tighten to the torque in the manual.
+- titlu: Change the filter
+  text: Remove the old one and check that its seal hasn't stayed on the engine. Oil the new seal and tighten the filter as written on it, usually only by hand.
+- titlu: Add the new oil
+  text: Pour in about half a litre less than stated. Run the engine for a minute, look for leaks, stop, wait 5 minutes and top up to between the marks on the dipstick.
+- titlu: Note it and hand in the old oil
+  text: Write down the date and mileage, reset the dashboard reminder. Take the oil and filter to a garage or a collection point.
+greseli:
+- The old seal stays on the engine and oil sprays out at start-up.
+- Adding too much oil. That damages the engine too.
+- Tightening the plug with all your strength and stripping the sump thread.
+planb: No stands or ramps? Don't improvise with bricks or wood. Buy the oil and filter and pay a garage only for the labour.

@@ -1,0 +1,27 @@
+baza: 8617426c51
+rezumat: Move the domain's DNS to Cloudflare, check the records, especially the email ones, then turn on HTTPS.
+timp: 1 hour
+pericole:
+- A forgotten MX record stops your email. Save all the DNS records first.
+materiale:
+- Access to the account where you have the domain
+- The list of current DNS records
+pasi:
+- titlu: Add the domain
+  text: Free account, Add a domain, Free plan. Cloudflare reads some of the records by itself.
+- titlu: Compare
+  text: 'Check A, CNAME, MX and TXT line by line against your list. Add what is missing: SPF, DKIM, DMARC.'
+- titlu: Choose the cloud
+  text: Orange for the website. Grey for email, FTP and anything that isn't web.
+- titlu: Change the nameservers
+  text: At your domain registrar, enter the two given by Cloudflare. First disable DNSSEC, if it is on.
+- titlu: Set HTTPS
+  text: SSL/TLS to Full (strict), with a valid certificate on the server. Turn on Always Use HTTPS.
+- titlu: Protect the account
+  text: Two-factor authentication.
+- titlu: Test
+  text: The website, and sending and receiving an email.
+greseli:
+- Choosing Flexible for SSL and getting redirect loops.
+- Putting an orange cloud on the mail server's address.
+planb: 'Want to publish a home server without open ports? Use Cloudflare Tunnel: a program on the server that connects out to Cloudflare.'

@@ -1,0 +1,26 @@
+baza: 5288e8693f
+rezumat: Letters made of short and long signals, sent with a whistle, a torch or by tapping. SOS is three short, three long, three short.
+timp: 30 minutes
+pericole:
+- Don't send SOS as a game. You could set off a real search.
+materiale:
+- A torch or whistle
+- The table below, printed
+pasi:
+- titlu: Learn the rhythm
+  text: A dash lasts as long as three dots. Between the signs of a letter you pause for one dot, between letters three, between words seven.
+- titlu: Start with a few letters
+  text: E, T, A, N, S, O. With them you can already write SOS and short words.
+- titlu: Learn by sound
+  text: 'Say “di” and “dah”: A is “di-dah”, N is “dah-di”. Don''t count the dots.'
+- titlu: Send with light
+  text: Cover and uncover the torch with your hand. It is faster than the button.
+- titlu: Send SOS
+  text: Three short, three long, three short, without pausing between letters. Wait a minute and repeat.
+greseli:
+- Making dashes and dots almost the same length.
+- Leaving no pause between letters.
+imagine:
+  alt: The Morse alphabet, letters and digits in dots and dashes
+  text: The dot is the short signal, the dash the long one.
+planb: Can't remember the code? In the mountains, six signals a minute, with a one-minute break, ask for help anywhere.

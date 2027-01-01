@@ -1,0 +1,24 @@
+baza: 3ff105e990
+rezumat: With cold tyres, to the pressure on the door label, not the one written on the tyre.
+timp: 10 minutes
+pericole:
+- 'Don''t exceed the maximum pressure written on the tyre. One with a bulge in the sidewall can burst: don''t inflate it.'
+materiale:
+- A compressor with a gauge, at a petrol station or a 12 V one
+pasi:
+- titlu: Find the pressure
+  text: The label is on the driver's door pillar or the fuel flap. It differs for front, rear and a loaded car.
+- titlu: Check when cold
+  text: After no more than 2-3 km. Warm tyres read higher.
+- titlu: Attach the hose
+  text: Take off the cap and press straight onto the valve until the hissing stops.
+- titlu: Inflate in turn
+  text: A few seconds, then read. If you put in too much, press the valve pin.
+- titlu: Cap back on
+  text: And the spare wheel, which needs checking too.
+- titlu: Reset the warning light
+  text: From the car's menu, if it has a pressure sensor.
+greseli:
+- Inflating by eye.
+- Letting air out of warm tyres on the motorway.
+planb: Does a tyre lose air within a few days? It has a nail or a faulty valve. Apply soapy water, look for bubbles and go to a tyre shop.

@@ -1,0 +1,30 @@
+baza: b84619e2f4
+rezumat: Fruit and vinegar pickles can go in a boiling water bath. Plain vegetables and meat need a special pressure canner.
+timp: 1-2 hours
+pericole:
+- Beans, peas, mushrooms, meat and vegetable spreads (zacuscă) processed only in boiling water can cause botulism. The toxin can't be seen and can kill.
+- 'Bulging lid, liquid that spurts or a strange smell: don''t taste. Throw it all away, sealed in a bag.'
+- 'Double vision, slurred speech or weakness after eating preserves: call 112 at once.'
+materiale:
+- Jars without chips, new lids
+- A tall pot with a rack at the bottom
+- A tested recipe, for your quantity
+pasi:
+- titlu: Check the acidity
+  text: 'Acidic, with a pH below 4.6: fruit, jam, vinegar pickles. Low-acid: all plain vegetables, mushrooms, meat, fish.'
+- titlu: Tomatoes
+  text: They are borderline. Add 2 tablespoons of lemon juice or half a teaspoon of citric acid per litre.
+- titlu: Prepare
+  text: Wash the jars and keep them hot. Fill them, leaving 1-2 cm free. Wipe the rim.
+- titlu: Boil in water, acidic ones only
+  text: Jars covered by 2-3 cm of water, for as long as the recipe says, counted from when it boils. Longer at altitude.
+- titlu: Low-acid ones
+  text: Only in a pressure canner, at about 116-121 degrees. A pressure cooker for everyday cooking is not the same thing.
+- titlu: Check
+  text: The next day the lid is sucked down and doesn't click. If not, keep the jar in the fridge and eat it soon.
+- titlu: Store
+  text: Dark, cool, labelled, one year.
+greseli:
+- Relying on aspirin, steaming under blankets or old recipes.
+- Reducing the vinegar in a recipe.
+planb: No pressure canner? Freeze the beans, mushrooms and vegetable spreads. It is the safest option.

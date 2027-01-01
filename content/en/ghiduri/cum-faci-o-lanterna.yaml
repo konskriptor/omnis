@@ -1,0 +1,27 @@
+baza: 56347100f7
+rezumat: 'Three parts: battery, LED and switch. Children can make it too, with an adult beside them.'
+timp: 30 minutes
+pericole:
+- Don't use lithium batteries taken out of devices. If short-circuited, they catch fire.
+- Keep small button batteries away from children. Swallowed, they can kill. If you suspect a child has swallowed one, call 112 at once, don't wait for symptoms.
+materiale:
+- A holder with two AA batteries, 3 V
+- A white 5 mm LED and a 22-47 ohm resistor
+- A small switch, wires, a cardboard tube, aluminium foil
+pasi:
+- titlu: Know your LED
+  text: The long leg is plus.
+- titlu: Connect
+  text: Battery plus to the switch, switch to the resistor, resistor to the long leg. Short leg to minus.
+- titlu: Test
+  text: If it doesn't light, turn the LED round.
+- titlu: Make the reflector
+  text: A cardboard cone lined with foil, with the LED at the tip.
+- titlu: Insulate
+  text: Tape over every joint. The foil must not touch the wires.
+- titlu: Assemble
+  text: Everything in the tube, the switch on the side.
+greseli:
+- Fitting the LED backwards.
+- Leaving out the resistor with stronger batteries and burning the LED.
+planb: 'The one-minute version: the LED taped directly to a 3 V button battery. Only under adult supervision.'

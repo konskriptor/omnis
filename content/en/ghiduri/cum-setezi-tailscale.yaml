@@ -1,0 +1,25 @@
+baza: 843412f6df
+rezumat: Install it, sign in with the same account on every device, and they see each other as if on the same network.
+timp: 15 minutes
+pericole:
+- Anyone who takes over your account gets into your network. Turn on two-factor authentication.
+materiale:
+- A Google, Microsoft or GitHub account
+- Two devices, for example a PC and a phone
+pasi:
+- titlu: Install on the first device
+  text: From tailscale.com. On Linux, the official install command is on the download page, then sudo tailscale up.
+- titlu: Install on the second
+  text: The same account. Both appear in the admin console.
+- titlu: Connect
+  text: Use the 100.x.x.x address or the device's name.
+- titlu: For servers
+  text: Disable key expiry, otherwise you lose access after a few months.
+- titlu: Your whole home network
+  text: 'Turn a Linux machine at home into a subnet router: advertise the network, for example 192.168.0.0/24, and approve it in the console.'
+- titlu: Limit access
+  text: In the access rules, say who can reach what, if you have several users.
+greseli:
+- Forgetting to enable IP forwarding on the server that acts as subnet router.
+- Two networks with the same addresses, for example 192.168.1.x, get in each other's way.
+planb: Slow? Check with tailscale status whether it says “relay”. Then the connection isn't direct, usually because of the firewall.

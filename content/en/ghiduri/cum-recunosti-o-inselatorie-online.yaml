@@ -1,0 +1,27 @@
+baza: 7f98041916
+rezumat: Urgency, fear or easy money, plus a link or a code they ask for. Hang up and call the official number yourself.
+timp: 10 minutes
+pericole:
+- No bank, police force or company asks for your password, the code from a text message, or for money to be moved to a “safe account”.
+- Don't install AnyDesk or TeamViewer because someone who called you asks for it.
+pasi:
+- titlu: Recognise the rush
+  text: “We'll block your account within 24 hours”, “last parcel”, “you are under criminal investigation”. The rush is the trick.
+- titlu: Look at the address
+  text: Read the domain from right to left, before the first slash. posta-romana.something.top is not the Romanian Post.
+- titlu: Check another way
+  text: Hang up and call the number on your card or on the site you typed in yourself.
+- titlu: Selling online
+  text: To receive money you never enter your full card details and the CVV code.
+- titlu: Investments and celebrities
+  text: Adverts with politicians or doctors promising sure profit are fake, videos included. Voices and faces are easy to imitate.
+- titlu: Relatives in trouble
+  text: A message from a new number asking for money? Call the old number. Agree on a secret word in the family.
+- titlu: Already given your card details?
+  text: Call the bank at once and block the card. Keep the messages and screenshots and report it to the police. In Romania, also tell DNSC, the cyber security authority, on 1911.
+- titlu: Protect yourself
+  text: Two-factor authentication, different passwords, low limits on your online card.
+greseli:
+- Clicking the link “just to see”.
+- Feeling ashamed and telling nobody.
+planb: Have you given away your details? Call the bank at once to block the card, change the password, keep the evidence and report it to the police. For cyber incidents in Romania there is the DNSC number, 1911.

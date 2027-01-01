@@ -1,0 +1,25 @@
+baza: 65c109ed6a
+rezumat: Red means stop. Yellow means check soon. Green or blue means something is switched on.
+timp: 10 minutes
+pericole:
+- For a red oil or temperature light, stop as soon as it is safe and switch off the engine. A few minutes can destroy it.
+- Don't open the coolant tank while the engine is hot. The liquid spurts out and burns.
+pasi:
+- titlu: 'Red oil can: oil pressure'
+  text: Stop and switch off the engine. Check the level with the dipstick after a few minutes. If the level is fine and the light stays on, call a recovery truck.
+- titlu: 'Red thermometer: engine overheating'
+  text: Stop and let the engine cool for at least 30 minutes. Only then check the coolant.
+- titlu: 'Red battery: not charging'
+  text: The car runs only as long as the battery lasts. Switch off what you don't need and go straight to a garage. If the steering gets heavy or the temperature rises, stop.
+- titlu: 'Red circle with an exclamation mark: brakes'
+  text: Check the handbrake first. If it is released, stop and don't drive on until the car has been checked.
+- titlu: Yellow engine
+  text: 'If it stays on, get a diagnostic check soon. If it flashes, slow down, don''t accelerate hard and stop as soon as you can: you may destroy the catalytic converter.'
+- titlu: 'Yellow horseshoe with an exclamation mark: tyres'
+  text: One tyre has low pressure. Check them all at the first petrol station.
+- titlu: Yellow ABS circle
+  text: The normal brakes usually work, but the wheels can lock. Drive more slowly and book a check.
+greseli:
+- Driving on “just to get home” with a red light.
+- Putting tape over the light.
+planb: Don't recognise the symbol? Take a photo and look it up in the car's manual, in the dashboard section. The colour tells you how urgent it is.

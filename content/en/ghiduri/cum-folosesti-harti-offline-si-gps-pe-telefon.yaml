@@ -1,0 +1,23 @@
+baza: dae4107822
+rezumat: GPS works without signal too, but you must download the map before you leave.
+timp: 15 minutes
+pericole:
+- Don't rely on the phone alone. Cold drains the battery within hours. Take a paper map as well.
+materiale:
+- Phone and power bank
+- 'An app with offline maps: OsmAnd, Organic Maps, Mapy.com'
+pasi:
+- titlu: Download the area
+  text: At home, on Wi-Fi, download the whole region, with trails and contour lines.
+- titlu: Test it in flight mode
+  text: Turn on flight mode and open the map. If you can see it, you are ready.
+- titlu: Add the route
+  text: Load the route as a GPX file, or mark the start, the hut and the emergency exits.
+- titlu: Save the battery
+  text: Flight mode with location switched on, a dim screen and the phone kept warm in an inside pocket.
+- titlu: Note the coordinates
+  text: Press and hold on your position to see the coordinates. Read them out to 112 if you need to.
+greseli:
+- Downloading only the route and not the area around it.
+- Setting off with a 40% battery.
+planb: Without a downloaded map, compass and coordinate apps still show your position. Give it to the rescuers over the phone.

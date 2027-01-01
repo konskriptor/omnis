@@ -1,0 +1,26 @@
+baza: 7d7e5326c5
+rezumat: How a well is made, what paperwork it needs and why you never go down into one alone.
+timp: 10 minutes
+pericole:
+- Don't go down into a well. Odourless gases leave you without air in seconds and also kill the person who comes after you.
+- Digging without lining rings collapses. Only a company with proper equipment should do it.
+- If someone has passed out in a well, don't go down after them. Call 112.
+pasi:
+- titlu: Paperwork
+  text: For your own household in Romania, the water authority (Apele Române) says you can take up to 0.2 litres per second without a permit. For deeper boreholes or other uses, the press mentions different approvals and thresholds, so ask the town hall and Apele Române in writing before you start. In other countries, ask the local authority.
+- titlu: The place
+  text: As far from and as high above the septic tank, stable and rubbish as possible. The Romanian press cites a legal minimum of 10 metres from a septic tank, from Order 119/2014. Further is safer. Confirm with the public health authority.
+- titlu: Borehole or dug well
+  text: A borehole is safer, faster and cleaner. A wide well holds reserve water.
+- titlu: How it is dug
+  text: Concrete rings sink as the soil is taken out. The air is checked before and during the work.
+- titlu: The bottom and the rim
+  text: Gravel at the bottom, watertight rings at the top, a locked cover and a concrete slope around it to keep out rainwater.
+- titlu: The first water
+  text: It is all pumped out, the well is disinfected with chlorine, then pumped out again.
+- titlu: Testing
+  text: 'Take a sample to the public health authority or a laboratory: nitrates and bacteria. Repeat every year.'
+greseli:
+- Drinking the water because it is clear. Nitrates can't be seen and are dangerous for babies.
+- Leaving the well uncovered.
+planb: Does the water contain nitrates? Boiling doesn't help, it concentrates them. Use bottled water for children.

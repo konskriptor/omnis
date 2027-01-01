@@ -1,0 +1,31 @@
+baza: 977b142b80
+rezumat: 'The sauce is made while the pasta cooks. The secret is the cooking water: one ladle binds it all.'
+timp: 25 minutes
+pericole:
+- The steam burns when you drain. Put the colander in the sink and pour away from you.
+materiale:
+- 400 g pasta, 4 litres of water, 2 level tablespoons of salt
+- 1 tin of tomatoes, 400 g
+- 2 cloves of garlic, 3 tablespoons olive oil, basil or oregano
+pasi:
+- titlu: Put the water on
+  text: Plenty, with a lid. Salt when it boils.
+- titlu: Start the sauce
+  text: Sliced garlic in oil, on low heat, for a minute. It should smell good, not brown.
+- titlu: Add the tomatoes
+  text: Crushed, with salt. Simmer for 15 minutes.
+- titlu: Cook the pasta
+  text: Stir during the first minute. Taste 2 minutes before the time on the packet.
+- titlu: Save the water
+  text: Scoop out a mug of pasta water before you drain.
+- titlu: Combine
+  text: The pasta in the sauce, with a ladle of water, 1-2 minutes on the heat.
+greseli:
+- Adding oil to the cooking water. It doesn't help, and the sauce slides off the pasta.
+- Rinsing the pasta. You lose the starch that binds the sauce.
+intrebari:
+- i: The sauce is too sharp.
+  r: A pinch of sugar or a small piece of butter, at the end.
+- i: How long does cooked pasta keep?
+  r: 3-4 days in the fridge, chilled within 2 hours at most.
+planb: 'From the pantry: instead of tomatoes, a tin of tuna or chickpeas, with garlic, oil and lemon.'

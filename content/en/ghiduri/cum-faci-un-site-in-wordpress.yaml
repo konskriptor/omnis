@@ -1,0 +1,28 @@
+baza: b0c2c60d22
+rezumat: Domain, hosting, WordPress, a simple theme and updates. Fewer plugins mean fewer problems.
+timp: 2-3 hours
+pericole:
+- Most hacked sites had outdated plugins. Turn on automatic updates.
+- Don't use pirated themes or plugins. They come with malware.
+materiale:
+- A domain and hosting with an HTTPS certificate
+- Your own texts and photos
+pasi:
+- titlu: Choose the domain
+  text: Short, easy to say over the phone. Buy it in your own name, not in that of whoever builds the site.
+- titlu: Install
+  text: From the hosting panel, automatic installation. The user name should not be “admin”, and the password should be long.
+- titlu: Set up the basics
+  text: The title, language, time zone, and under Permalinks choose Post name.
+- titlu: Choose a theme
+  text: 'A light one, well rated and recently updated. Start with four pages: Home, About, Services, Contact.'
+- titlu: Minimal plugins
+  text: Backup, security, form, cache.
+- titlu: Add the legal pages
+  text: Privacy policy and company details, if you have a form or sell something.
+- titlu: Backups
+  text: Automatic, weekly, kept somewhere other than the server. Try restoring one once.
+greseli:
+- Uploading 8 MB photos. Shrink them first.
+- Leaving the site without updates for a year.
+planb: Need only a page with contact details? A simple static page is faster and doesn't get hacked.

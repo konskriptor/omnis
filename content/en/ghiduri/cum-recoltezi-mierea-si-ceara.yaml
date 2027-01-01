@@ -1,0 +1,29 @@
+baza: 76efb3d6cf
+rezumat: Take only capped comb, extract quickly, strain, and leave the bees their winter reserve.
+timp: half a day
+pericole:
+- Suit, gloves, smoker. If the face swells or breathing gets difficult, call 112.
+- 'Never give honey to children under one: risk of botulism.'
+- Wax catches fire. Melt it only in a container standing in hot water, never directly over a flame.
+materiale:
+- Extractor, uncapping knife, sieve, food-grade buckets
+- A refractometer, if you have one
+pasi:
+- titlu: Check
+  text: At least three quarters of the comb is capped. Unripe honey ferments. Good moisture is below 18-20%.
+- titlu: Choose the day
+  text: Warm, no wind, at midday. Little smoke.
+- titlu: Take out the frames
+  text: Brush off the bees and put the frames in a closed box. Work quickly.
+- titlu: Uncap and spin
+  text: Slowly at first, turn the frames, then faster.
+- titlu: Strain and settle
+  text: Through a double sieve, then 2-3 days in a covered container. Skim off the foam and fill the jars.
+- titlu: Leave them food
+  text: A colony needs about 15-20 kg for winter. Ask beekeepers in your area.
+- titlu: The wax
+  text: Wash the cappings, melt them in hot water, strain through cloth and let it set.
+greseli:
+- Leaving honey uncovered near the hives. It starts robbing between colonies.
+- Heating honey above 40 degrees.
+planb: No extractor? Associations rent them out. Or sell honey in the comb.

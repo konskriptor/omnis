@@ -1,0 +1,27 @@
+baza: ce4a198430
+rezumat: A simple pump made of PVC pipe and two valves lifts water from a few metres down. Good for gardens and barrels.
+timp: 1-2 hours
+pericole:
+- The water you pump is not drinkable until you treat it.
+- Don't work alone next to an open well.
+materiale:
+- A 50 mm PVC pipe and a 32 mm one that fits inside it
+- Two check valves, a rubber seal, a handle
+- PVC glue, clamps
+pasi:
+- titlu: Understand the principle
+  text: One valve at the bottom lets water in, another on the piston lets it pass. When you pull, the water rises and can't go back.
+- titlu: Make the body
+  text: The thick pipe, with the check valve at the lower end, below water level.
+- titlu: Make the piston
+  text: The thin pipe with the second valve at the bottom and a seal that rubs against the walls of the thick one.
+- titlu: Fit the outlet and handle
+  text: The water rises through the thin pipe and comes out through an elbow at the top.
+- titlu: Prime it
+  text: Pour in a little water from the top to seal the gasket.
+- titlu: Pump
+  text: Short, steady strokes.
+greseli:
+- Fitting the valves the wrong way round. The arrow shows which way the water goes.
+- Expecting it to draw from 10 metres. By suction, a good pump reaches about 6.5-7 metres, and a homemade one less.
+planb: For a barrel, a hose filled with water, with one end lower than the level in the barrel, flows by itself.

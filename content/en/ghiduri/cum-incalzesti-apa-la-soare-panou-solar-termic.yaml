@@ -1,0 +1,29 @@
+baza: 605d4b4f44
+rezumat: A black tank or a black hose in the sun gives hot water in summer. The version for a house is fitted by a plumber.
+timp: 2-3 hours for the simple version
+pericole:
+- The water can go above 60 degrees and scald. Mix it and check before you shower.
+- Lukewarm standing water grows bacteria. Empty an outdoor shower tank every day.
+- Don't seal a water circuit in the sun without a safety valve. It explodes.
+materiale:
+- A black hose of 25-50 m or a black 100-litre barrel
+- A solid stand, a tap, a shower head
+pasi:
+- titlu: Choose the place
+  text: 'Sun between 10 and 16, facing south. The full barrel weighs over 100 kg: the stand must carry twice that.'
+- titlu: The hose version
+  text: Coil it on a black panel, laid flat. A half-inch hose holds about 0.13 litres per metre, so 50 metres is barely enough to wash your hands. For a shower, choose the barrel.
+- titlu: The barrel version
+  text: Painted matt black, high up, with a tap at the bottom and a lid with an air hole.
+- titlu: Keep the heat in
+  text: A box with glass on top and insulation underneath raises the temperature by several degrees.
+- titlu: Use it
+  text: Fill it in the morning, have hot water in the afternoon. Check the temperature with your elbow.
+- titlu: In winter
+  text: Drain everything. Frozen water bursts the pipes.
+- titlu: For a house
+  text: Vacuum tube panels, hot water tank, expansion vessel, safety valve and antifreeze. Fitted by a plumber.
+greseli:
+- Putting the tank on a roof that hasn't been checked.
+- Drinking the water from the hose.
+planb: A black 20-litre camping shower bag does the same job for a small price.

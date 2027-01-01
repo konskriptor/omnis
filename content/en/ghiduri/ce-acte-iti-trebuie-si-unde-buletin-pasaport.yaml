@@ -1,0 +1,25 @@
+baza: 9ac1e8294b
+rezumat: 'For Romanian citizens: an appointment on hub.mai.gov.ro, original documents, checked on the official site a day before.'
+timp: 10 minutes
+pericole:
+- Fees and rules change. Check hub.mai.gov.ro before you leave home.
+- The appointment is free. Beware of sites that charge for it.
+pasi:
+- titlu: Electronic identity card
+  text: Book online at hub.mai.gov.ro/cei. You go in person. From 1 August 2026, the old model is issued only in special cases.
+- titlu: What to take
+  text: The old identity card, birth certificate, marriage certificate or divorce ruling, if applicable, and proof of address.
+- titlu: Passport
+  text: Book on the same portal, at the passport office. Take your valid identity card, the old passport and proof of payment.
+- titlu: For children
+  text: Birth certificate, the parents' documents and, for an electronic passport, the child in person. Check the rule on consent from both parents.
+- titlu: Temporary passport
+  text: Faster, but valid for a short time. Some countries don't accept it.
+- titlu: Lost documents
+  text: Report the loss to the population records office. For theft, go to the police first. Abroad, to the consulate.
+- titlu: Make copies
+  text: Scan your documents and keep them encrypted, plus paper copies in your emergency bag.
+greseli:
+- Waiting until the last week before a holiday.
+- Sending a photo of your ID to strangers in a chat.
+planb: Is someone unable to travel? Call the population records office. There are mobile stations that come to your home.

@@ -1,0 +1,27 @@
+baza: ceeb7e05c5
+rezumat: Four signs and three colours, always on a white background. The shape tells you what kind of trail it is, and the colour sets it apart from those around it.
+timp: 10 minutes
+pericole:
+- The marking doesn't tell you how hard the trail is. Check the difficulty, the duration and whether it is open in winter.
+- In case of an accident, call 112 and ask for Salvamont, the mountain rescue service.
+pasi:
+- titlu: The vertical stripe
+  text: A main trail, usually along the ridge.
+- titlu: The cross
+  text: A trail that links other trails.
+- titlu: The triangle
+  text: A secondary trail.
+- titlu: The dot
+  text: Usually a circular trail. In the official standard it also appears on secondary trails, so check on the map where it leads.
+- titlu: Walk from sign to sign
+  text: The markings are 1.5-2 metres up, on trees, rocks or posts. When you reach one, look for the next.
+- titlu: If you have lost the markings
+  text: 'Stop and go back to the last sign you saw. Don''t head down a valley at random: you may reach waterfalls or cliffs.'
+greseli:
+- Following the most worn path instead of the markings.
+- Looking only at the colour. Red stripe and red triangle are different trails.
+- Setting off without a map, relying only on the signs.
+imagine:
+  alt: Stripe, cross, triangle and dot on a white background
+  text: The signs can be red, yellow or blue.
+planb: Download the map of the area to your phone before you leave, so you have it without signal, and take a paper one too. Start early enough to come down in daylight.

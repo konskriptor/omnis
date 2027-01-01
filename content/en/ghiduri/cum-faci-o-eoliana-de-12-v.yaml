@@ -1,0 +1,26 @@
+baza: 4deb0b21a0
+rezumat: The parts of a small wind turbine and how they work together, so that you can choose a good kit or start with a model.
+timp: 10 minutes
+pericole:
+- A rotor that breaks flies for tens of metres. Mounting it on a mast needs calculated anchoring.
+- Don't climb the mast and don't work in the wind. Keep away from power lines.
+- A 12 V battery gives very large currents in a short circuit. Put a fuse next to the plus.
+pasi:
+- titlu: Check the wind
+  text: Below 4 metres per second on average it isn't worth it. In a yard, houses and trees break the wind. A solar panel almost always wins.
+- titlu: The blades
+  text: Three blades, in wood or fibre, balanced to the gram. Any difference makes it vibrate and breaks the mast.
+- titlu: The generator
+  text: With permanent magnets, made for low speeds. A car alternator needs far higher speeds.
+- titlu: Rectifier and controller
+  text: Alternating current becomes direct, and the controller stops charging in time. The surplus goes into a resistor, otherwise the rotor runs out of control.
+- titlu: The brake
+  text: Every turbine needs a way to stop and a tail that turns it out of the wind in a storm.
+- titlu: Battery and fuse
+  text: A suitable battery, a fuse close to the plus terminal, thick, short cables.
+- titlu: Start small
+  text: A desktop model made from a toy motor and plastic bottle blades teaches you the whole principle, without risk.
+greseli:
+- Believing the power written on the box. That is in a storm.
+- Mounting the turbine on the roof. The vibrations enter the house.
+planb: To light a shed, a 50-100 W solar panel with a controller is cheaper and safer.

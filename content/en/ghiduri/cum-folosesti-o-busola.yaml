@@ -1,0 +1,42 @@
+baza: 97b21d7832
+rezumat: Learn to take a bearing from the map and follow it, even when you can't see your destination. You need a baseplate compass and 15 minutes of practice somewhere you know.
+timp: 15 minutes
+pericole:
+- A compass shows direction, not dangers. Go around cliffs, water and avalanche terrain, then return to your bearing.
+- In the mountains, take a map and a charged phone, and tell someone your route. In an emergency, call 112.
+materiale:
+- Baseplate compass with a rotating dial
+- Topographic or hiking map of the area
+- Pencil
+pasi:
+- titlu: Put the compass on the map
+  text: Lay the long edge of the baseplate along the line between where you are (A) and where you want to go (B). The direction-of-travel arrow must point towards B. Ignore the needle for now.
+  alt: Compass on a map, its edge along the line from A to B
+- titlu: Turn the dial to map north
+  text: Hold the baseplate still and turn only the dial until its lines are parallel to the north-south lines on the map and the letter N is towards the top. At the base of the travel arrow you read the bearing, meaning the direction in degrees.
+  alt: The dial turned with the letter N towards the top of the map
+- titlu: Correct for declination
+  text: In Romania, the needle points about 6-7 degrees east of true north (calculated for January 2027). Subtract 6 or 7 from the bearing you read, so 60 becomes about 54, and set the dial to the new value. Without the correction you drift about 110 metres off for every kilometre. If your map gives a different correction, or you are in another country, use the local value.
+- titlu: Turn your whole body
+  text: Pick the compass up and hold it level in front of you, with the travel arrow pointing ahead. Turn yourself, not the dial, until the red end of the needle sits inside the north arrow drawn in the dial.
+  alt: The red needle lying over the north arrow in the dial
+- titlu: Choose a landmark and walk to it
+  text: Look along the travel arrow and pick something fixed, such as a tree, a rock or a post. Walk to it, then repeat. It is safer than walking with your eyes on the needle.
+  alt: The direction of travel towards a tree chosen as a landmark
+greseli:
+- Holding the compass near a phone, knife, keys, magnetic case or car, which pulls the needle off.
+- Putting the tail of the needle in the arrow instead of the red end, and setting off in exactly the opposite direction.
+- Moving the dial after you have set the bearing.
+- Holding the compass tilted, so the needle sticks.
+intrebari:
+- i: Can I use the compass on my phone?
+  r: Yes, as a backup. Calibrate it first, and remember that it depends on the battery and that magnetic cases can upset it.
+- i: How do I return the same way?
+  r: Leave the dial as it is and turn until the tail of the needle, not the red end, sits in the north arrow. The travel arrow now points back.
+- i: How do I check whether the compass is good?
+  r: Compare it with another one, away from metal. If it points the wrong way or the needle moves sluggishly, don't rely on it.
+imagine:
+  alt: A baseplate compass with its parts named
+  text: The parts of a compass. The red end of the needle points to magnetic north.
+planb: Without a compass, in the northern hemisphere, the Sun is roughly south in the middle of the day, when shadows are shortest and point north. In Romania that happens around 12:00-13:00 in winter and 13:00-14:00 in summer, not exactly at noon. At night, the North Star shows north.
+video: Ordnance Survey demonstration, in English. The video is on their page.

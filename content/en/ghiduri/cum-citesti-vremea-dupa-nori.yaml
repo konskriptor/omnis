@@ -1,0 +1,25 @@
+baza: 98bedbb9ad
+rezumat: High, thin clouds announce a change a day ahead. Tower-shaped clouds announce a storm within hours.
+timp: 10 minutes
+pericole:
+- Thunder means lightning can reach you. Get into a building or a car and stay there for 30 minutes after the last thunder.
+- In the mountains, come down from the ridge when the clouds start growing upwards, usually after midday.
+pasi:
+- titlu: Cirrus, white wisps high up
+  text: Good weather now. If they thicken, rain comes in 24-36 hours.
+- titlu: A halo around the Moon or the Sun
+  text: Thin, high cloud. A change is likely in a day or two.
+- titlu: Cumulus, white puffs
+  text: 'Small and scattered: a fine day. If they grow like cauliflowers before midday, a storm follows.'
+- titlu: Cumulonimbus, a tower with a flat top
+  text: Storm, hail, wind. Take shelter.
+- titlu: Stratus, a grey ceiling
+  text: Drizzle or light rain, for hours.
+- titlu: Lens shapes over the mountain
+  text: Very strong wind high up.
+- titlu: Other signs
+  text: 'Pressure drops fast, the wind changes direction, it suddenly gets colder: the front is close.'
+greseli:
+- Sheltering under a lone tree.
+- Relying on clouds alone. Check the official forecast too (ANM in Romania).
+planb: 'Caught in a storm in the mountains: away from the ridge, lone rocks and water. Crouch on your rucksack, feet together, a few metres apart from each other.'

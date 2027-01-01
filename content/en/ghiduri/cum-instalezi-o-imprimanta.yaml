@@ -1,0 +1,25 @@
+baza: 0ddb17e076
+rezumat: Connect it to the network, let the system find it and get the driver only from the manufacturer's site.
+timp: 15 minutes
+materiale:
+- Printer, paper, cartridge or toner
+- The name and password of your Wi-Fi network
+pasi:
+- titlu: Prepare it
+  text: Remove all the protective tapes, fit the cartridge and paper, switch it on.
+- titlu: Connect it to the network
+  text: From its screen, to Wi-Fi, or with the WPS button. A network cable is the most stable.
+- titlu: Add it in Windows
+  text: Settings, Bluetooth & devices, Printers, Add device.
+- titlu: It doesn't show up
+  text: Check that it is on the same network, not the guest one. Add it manually by its IP address.
+- titlu: The driver
+  text: From the manufacturer's site, for the exact model.
+- titlu: Give it a fixed address
+  text: Reserve its IP in the router. Otherwise it “disappears” after a while.
+- titlu: Test
+  text: A test page, then a scan.
+greseli:
+- Downloading drivers from unknown sites.
+- Leaving it for months without printing, so the nozzles dry out.
+planb: Is a document stuck in the queue? Stop the “Print Spooler” service, delete the files in C:\Windows\System32\spool\PRINTERS and start it again.

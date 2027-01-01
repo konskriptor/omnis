@@ -1,0 +1,33 @@
+baza: 5f7614ef24
+rezumat: 'Add the vegetables by how long they cook: roots first, then potatoes, soft ones last. The sour liquid and herbs go in at the end.'
+timp: 1 hour
+pericole:
+- Carry a full, hot pot with two hands and oven gloves. Keep children away from the cooker.
+materiale:
+- 2 carrots, 1 large onion, 1 parsnip, a slice of celeriac, 1 pepper
+- 3-4 potatoes, 1 courgette or a handful of green beans
+- 200 ml tomato juice, 200 ml borș (fermented wheat bran juice), 2 tablespoons oil
+- 2 litres of water, salt, lovage
+pasi:
+- titlu: Chop the vegetables
+  text: Small, equal pieces, so they cook evenly. Keep them in separate piles.
+- titlu: Sweat gently
+  text: Onion, carrot, parsnip and celeriac in oil, 5 minutes on low heat, with a little salt.
+- titlu: Add the water
+  text: 2 litres of hot water. Simmer for 15 minutes.
+- titlu: Add the rest
+  text: Potatoes, pepper and courgette or green beans. Another 15-20 minutes, until a fork goes in easily.
+- titlu: Make it sour
+  text: Boil the borș separately and skim it. Add the tomato juice first, then the borș, a little at a time, and taste. Give it 10 more minutes.
+- titlu: Finish
+  text: Turn off the heat, add chopped lovage and leave covered for 10 minutes.
+greseli:
+- Adding tomatoes or borș at the start. The acid keeps the potatoes hard.
+- Boiling hard. The vegetables fall apart and the broth goes cloudy.
+- Leaving the pot on the cooker until the next day. Within 2 hours at most, put the soup in the fridge in shallow containers.
+intrebari:
+- i: How long does it keep in the fridge?
+  r: 3-4 days. When reheating, bring it back to the boil.
+- i: How do I make it with meat?
+  r: First simmer the meat by itself and skim it. Add the vegetables when the meat is almost tender.
+planb: 'No borș: sauerkraut juice, lemon juice or a little vinegar, also at the end and to taste.'

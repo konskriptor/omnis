@@ -1,0 +1,36 @@
+baza: d287d89321
+rezumat: 'Fried twice, they come out crisp: first at 150 degrees, a pause, then at 175. Never leave the oil alone, not for a moment.'
+timp: 1 hour, of which 20 minutes of work
+pericole:
+- Is the oil smoking? Turn off the heat at once. Flames come next.
+- 'It caught fire: cover it with a lid, turn off the cooker if you can reach it safely, don''t move the pot. NEVER water. Leave the lid on until it cools.'
+- 'The fire won''t go out or spreads beyond the pot: get out, close the door and call 112.'
+materiale:
+- 1 kg potatoes, sunflower oil
+- A deep pot, no more than half full
+- A lid that fits, kept within reach, a kitchen thermometer
+pasi:
+- titlu: Cut
+  text: Equal sticks, about as thick as your little finger.
+- titlu: Rinse off the starch
+  text: Keep them in cold water for at least 30 minutes.
+- titlu: Dry very well
+  text: With a clean towel. Water makes the oil spit and boil over.
+- titlu: First frying
+  text: Oil at 150 degrees, small batches, 6-7 minutes. They should be soft, not browned.
+- titlu: Pause
+  text: Take them out onto a rack or paper, 30 minutes.
+- titlu: Second frying
+  text: Oil at 175 degrees, 3-4 minutes, until golden. Not brown.
+- titlu: Salt at the end
+  text: As soon as they come out, while hot.
+greseli:
+- Adding too many at once. The oil cools and the chips come out soft and greasy.
+- Pouring old oil down the sink. It blocks the pipe. Put it, cold, in a bottle and take it to a collection point.
+- Keeping raw potatoes in the fridge. They turn sweet and blacken when fried.
+intrebari:
+- i: I don't have a thermometer.
+  r: Drop in one chip. If it makes small, calm bubbles, the oil is right for the first frying. If it smokes, it is far too hot.
+- i: How many times can I use the oil?
+  r: A few times, strained and kept cool. Throw it away if it is dark, smells or foams.
+planb: 'Safer and with less oil: in the oven, in a single layer, 2 tablespoons of oil per kilogram, 220 degrees, 35-40 minutes, turned once.'

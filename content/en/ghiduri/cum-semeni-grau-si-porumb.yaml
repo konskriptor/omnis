@@ -1,0 +1,24 @@
+baza: d0af59f754
+rezumat: Wheat is sown in autumn, maize in spring, when the soil is above 10 degrees.
+timp: 1 day
+pericole:
+- Treated seed is poisonous. Wear gloves, and don't feed it to birds.
+pasi:
+- titlu: Wheat, when
+  text: From late September to mid-October, depending on the area.
+- titlu: Wheat, how
+  text: 4-6 cm deep, rows 12 cm apart. On small plots, about 200-250 g per 10 square metres, then rake and firm.
+- titlu: Maize, when
+  text: Usually in April, when the soil is 8-10 degrees in the morning, several days in a row.
+- titlu: Maize, how
+  text: 5-7 cm deep, rows 70 cm apart, one seed every 20-25 cm.
+- titlu: Sweetcorn
+  text: Sow in a square, at least 4 short rows. The wind pollinates it.
+- titlu: Care
+  text: Hoe maize two or three times, until it is 50 cm tall. Water it when the silks appear.
+- titlu: Rotation
+  text: Don't sow wheat after wheat. Alternate with peas, beans or sunflowers.
+greseli:
+- Sowing maize in cold soil, where it rots.
+- Letting birds pick up the seeds. Firm the soil well.
+planb: 'No seed drill: make furrows with a hoe, along a string.'

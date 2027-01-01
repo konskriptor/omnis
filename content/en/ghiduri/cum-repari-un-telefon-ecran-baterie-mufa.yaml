@@ -1,0 +1,29 @@
+baza: e81f09aea7
+rezumat: Find the guide for the exact model, run down the battery, warm the edges and work without force.
+timp: 1-2 hours
+pericole:
+- 'A bent or pierced battery catches fire. If it is swollen, don''t press it and don''t charge it: take it to a repair shop.'
+- Run the phone down below 25% before you open it. Keep a container of sand next to you.
+materiale:
+- 'A phone tool kit: small screwdrivers, suction cup, plastic picks'
+- The part for the exact model, new adhesive
+- A hairdryer
+pasi:
+- titlu: Try the simple things first
+  text: Clean the port with a wooden toothpick, with the phone switched off. Packed dust is the most common cause.
+- titlu: Save your data
+  text: A full backup.
+- titlu: Find the guide
+  text: Look up the model on iFixit. Read all the steps before you start.
+- titlu: Open it
+  text: Warm the edges for a minute, lift with the suction cup and slide the plastic pick round, not deep.
+- titlu: Disconnect the battery
+  text: The first thing after opening, before any other connector.
+- titlu: Replace the part
+  text: The screws have different lengths. Draw on paper where each one goes.
+- titlu: Test before you glue
+  text: Connect it, switch on, check the screen, sound and charging. Then apply the adhesive.
+greseli:
+- Putting a long screw in place of a short one and drilling into the board.
+- Believing it is still waterproof after the repair.
+planb: Wet phone? Switch it off, don't charge it, take out the SIM card and leave it in the air. Rice doesn't help. Take it to a repair shop quickly.

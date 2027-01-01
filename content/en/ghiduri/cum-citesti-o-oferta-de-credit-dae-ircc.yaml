@@ -1,0 +1,25 @@
+baza: 4f586e02c3
+rezumat: Compare the APR (DAE in Romanian) and the total amount payable, not the instalment or the rate in the advert.
+timp: 20 minutes
+pericole:
+- General information, not financial advice. The decision depends on your situation.
+- Don't sign the same day. Ask for the standard offer in writing and read it at home.
+pasi:
+- titlu: Interest
+  text: 'The price of money. Fixed: stays the same for the stated period. Variable: IRCC plus the bank''s margin.'
+- titlu: IRCC
+  text: The index calculated from real transactions between banks. It changes quarterly and is applied with a delay, so you know in advance what is coming.
+- titlu: The margin
+  text: The bank's fixed part. It stays in the contract for the life of the loan, so that is what you negotiate.
+- titlu: APR (DAE)
+  text: The annual percentage rate. It adds up interest, fees and compulsory costs. Compare it only for the same amount and the same period.
+- titlu: Total amount payable
+  text: How much you pay back in all. Always look at it.
+- titlu: Ask
+  text: What happens after the fixed period? What does early repayment cost? Which insurance is compulsory?
+- titlu: Do the test
+  text: What does the instalment look like if the interest rate rises by 2 percentage points? Can you still pay?
+greseli:
+- Choosing the longest period just for the small instalment. You pay much more interest.
+- Comparing a promotional fixed rate with a variable one without seeing what comes next.
+planb: Already have a loan? Ask the bank to revise the offer and compare it with refinancing at another bank, with all costs included.

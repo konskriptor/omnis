@@ -1,0 +1,24 @@
+baza: 3e66e0028e
+rezumat: A pin, a piece of wire or a thorn can become a simple hook, good for small fish.
+timp: 20 minutes
+pericole:
+- Safety glasses when you cut the wire. The piece flies off.
+- Fishing rules and permits apply to an improvised hook too.
+materiale:
+- A safety pin or thin steel wire
+- Pliers, a small file
+pasi:
+- titlu: Cut the wire
+  text: About 3 cm. Hold both ends as you cut.
+- titlu: Make the eye
+  text: Bend one end into a small ring for the line.
+- titlu: Sharpen the point
+  text: File the other end until it scratches your fingernail.
+- titlu: Bend it
+  text: Wrap the wire round a nail into a J. The point stays slightly outwards.
+- titlu: Tie the line
+  text: Pass it through the ring, twist five times, put the end through the first loop, wet the knot and tighten.
+greseli:
+- Heating the steel to bend it, which makes it soft.
+- The hook has no sharp point and the fish gets away.
+planb: 'The old wooden version: a thick thorn left on a piece of branch. It works once or twice.'

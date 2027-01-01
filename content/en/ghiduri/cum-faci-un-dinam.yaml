@@ -1,0 +1,27 @@
+baza: 04071bbae0
+rezumat: A magnet spinning next to a coil makes electricity. A small model lights an LED.
+timp: 2-3 hours
+pericole:
+- Strong magnets pinch skin and must be kept away from small children.
+- The voltage rises with speed. Stick to the small, hand-turned model.
+materiale:
+- 4 small neodymium magnets, a thin axle (a long nail)
+- 60-100 metres of 0.2 mm enamelled wire
+- Stiff cardboard box, a red LED, sandpaper
+pasi:
+- titlu: Make the frame
+  text: A cardboard box of 8 x 8 x 3 cm, with the axle through the middle.
+- titlu: Fit the magnets
+  text: Two on one side and two on the other side of the axle, held tight. They must spin freely inside.
+- titlu: Wind the coil
+  text: All the wire around the box, in the same direction, on both sides of the axle.
+- titlu: Clean the ends
+  text: Scrape the enamel off the last 2 cm.
+- titlu: Connect the LED
+  text: One leg to each end.
+- titlu: Spin it fast
+  text: By hand or with a slow drill. The LED flickers because it makes alternating current.
+greseli:
+- The magnets touch the box and rub.
+- Not cleaning off the enamel, so there is no contact.
+planb: 'Easier: take a small toy motor, spin its shaft and connect an LED. Any motor with magnets is also a dynamo.'

@@ -1,0 +1,28 @@
+baza: fa106d513d
+rezumat: A battery, a switch made from sheet metal and a small bulb or buzzer. You press and send Morse along a wire.
+timp: 1 hour
+pericole:
+- If you use an electromagnet instead of a buzzer, hold the key down for only a few seconds. The wire heats up.
+- Use batteries only. Don't connect anything to a wall socket.
+materiale:
+- A 4.5 V battery, or three AA batteries with a holder
+- A buzzer or small bulb to suit the battery
+- A strip of thin sheet metal, two drawing pins, a wooden board
+- Thin insulated wire, up to 20 metres
+pasi:
+- titlu: Make the key
+  text: Fix one end of the strip with a drawing pin. The other end stays raised above the second pin, without touching it.
+- titlu: Connect the battery
+  text: One wire goes from the plus to the first pin.
+- titlu: Connect the buzzer
+  text: The second pin goes to the plus of the buzzer, and its minus returns to the minus of the battery.
+- titlu: Test
+  text: Press the metal strip. The circuit closes and the buzzer sounds for as long as you press.
+- titlu: Set it up in two rooms
+  text: Lengthen the two wires to the buzzer. The key stays with you.
+- titlu: Make it work both ways
+  text: Build a second identical set for the reply.
+greseli:
+- Connecting the buzzer backwards. It has a plus and a minus.
+- Leaving the key pressed and draining the battery.
+planb: No sound? Check, one by one, the battery, the contacts stripped of insulation, and painted drawing pins, which don't conduct.

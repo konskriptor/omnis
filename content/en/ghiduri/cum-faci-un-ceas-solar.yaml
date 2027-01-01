@@ -1,0 +1,25 @@
+baza: f7caac775c
+rezumat: A stick tilted towards the North Star and lines for the hours. Its shadow shows solar time.
+timp: 1-2 hours
+pericole:
+- Don't look directly at the Sun.
+materiale:
+- A flat board and a thin, straight stick
+- Protractor, compass, waterproof pencil
+pasi:
+- titlu: Find your latitude
+  text: In Romania it is between 44 and 48 degrees. Bucharest is at 44, Cluj and Iași at 47.
+- titlu: Fix the stick
+  text: Attach it at an angle to the board equal to your latitude. Its tip will point north.
+- titlu: Set the board level
+  text: The stick points to true north. Start from the compass and correct for declination, a few degrees.
+- titlu: Draw the noon line
+  text: It is the straight line from the base of the stick towards north. It shows solar noon, not 12 on your watch.
+- titlu: Mark the hours
+  text: On a clear day, on every full hour, draw a line over the shadow. It is the simplest and most accurate way.
+- titlu: Check
+  text: If you marked it by your watch, the error over the year reaches half an hour at most, plus summer time. If you calculated the lines, in winter the sundial runs behind your watch by up to 50 minutes in the west of Romania.
+greseli:
+- Setting the stick upright. Then the hours shift from one month to the next.
+- Moving the board after you have marked the hours.
+planb: For a day's play, push a stick straight into the ground and put a stone at the tip of the shadow every hour.

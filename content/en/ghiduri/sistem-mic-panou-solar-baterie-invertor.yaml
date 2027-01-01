@@ -1,0 +1,26 @@
+baza: 42799fdba3
+rezumat: Panel, controller, battery, fuses. A 12 V system for lights and a phone is something you can understand and choose yourself.
+timp: 15 minutes
+pericole:
+- The inverter puts out 230 V, as dangerous as a wall socket. Never connect it to the house wiring.
+- Short-circuited batteries catch fire. A fuse on the plus, next to the battery, and insulated tools.
+- A panel in the sun is always live. Cover it while you work.
+pasi:
+- titlu: Work out your consumption
+  text: 'Watts times hours. A 10 W bulb on for 5 hours: 50 Wh. Phone: 15 Wh. Router: 10 W times 24 hours: 240 Wh.'
+- titlu: Choose the battery
+  text: At least twice your daily consumption. LiFePO4 takes many cycles. Lead-acid ones should not drop below half.
+- titlu: Choose the panel
+  text: In summer, 100 W gives about 400 Wh a day. In winter, sometimes less than 100.
+- titlu: The controller
+  text: MPPT, matched to the panel and the battery. Read the maximum voltage allowed.
+- titlu: Connection order
+  text: First the battery to the controller, then the panel. When dismantling, the other way round.
+- titlu: The inverter
+  text: Pure sine wave, slightly bigger than your consumption. Appliances plug straight into it.
+- titlu: Ventilation
+  text: Keep the battery dry, at room temperature, away from the bedroom.
+greseli:
+- Using thin cables. They heat up.
+- Expecting the same energy in winter as in summer.
+planb: 'The simplest and safest option: a ready-made portable power station with a folding panel. For a house, use a licensed company (certified by ANRE in Romania).'
