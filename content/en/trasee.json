@@ -1,0 +1,386 @@
+{
+ "primii-pasi-cu-sculele": {
+  "slug": "first-steps-with-tools",
+  "nume": "First steps with tools",
+  "descriere": "From your first screwdriver to the first piece of furniture you build.",
+  "module": [
+   "Know your tools",
+   "Work with them",
+   "Build"
+  ],
+  "test": [
+   {
+    "i": "When do you use hammer action on a drill?",
+    "v": [
+     "In concrete and solid brick",
+     "In tiles",
+     "In metal",
+     "In wood"
+    ],
+    "c": 0,
+    "e": "In tiles, wood and metal, hammer action ruins the piece."
+   },
+   {
+    "i": "How do you check whether a spirit level is accurate?",
+    "v": [
+     "Warm it up a little",
+     "Turn it through 180 degrees and compare",
+     "Compare it with the floor",
+     "It can't be checked"
+    ],
+    "c": 1,
+    "e": "If the bubble moves when you turn it, the level is wrong."
+   },
+   {
+    "i": "What ruins screw heads most often?",
+    "v": [
+     "Oil",
+     "A tip that is too small",
+     "A screwdriver that is too long",
+     "Turning anticlockwise"
+    ],
+    "c": 1,
+    "e": "The tip should fill the whole head, without play."
+   }
+  ]
+ },
+ "stapan-in-casa-ta": {
+  "slug": "master-of-your-home",
+  "nume": "Master of your own home",
+  "descriere": "The things that break in every house and that you can fix yourself.",
+  "module": [
+   "Before anything else",
+   "Water",
+   "The rest of the house"
+  ],
+  "test": [
+   {
+    "i": "You smell gas. What do you NOT do?",
+    "v": [
+     "Open the windows",
+     "Switch on the light to see better",
+     "Turn off the gas",
+     "Get out and call from outside"
+    ],
+    "c": 1,
+    "e": "A spark from the switch can ignite the gas."
+   },
+   {
+    "i": "What do you never mix with bleach?",
+    "v": [
+     "Cold water",
+     "Vinegar or any other acid",
+     "Nothing, it goes with everything"
+    ],
+    "c": 1,
+    "e": "It releases a toxic gas. The same goes for ammonia."
+   },
+   {
+    "i": "How does the gas valve handle sit when it is closed?",
+    "v": [
+     "Along the pipe",
+     "Across the pipe",
+     "It doesn't matter"
+    ],
+    "c": 1,
+    "e": "Across means closed."
+   }
+  ]
+ },
+ "pregatit-pentru-72-de-ore": {
+  "slug": "ready-for-72-hours",
+  "nume": "Ready for 72 hours",
+  "descriere": "The first three days without power, water or outside help.",
+  "module": [
+   "Prepare",
+   "Without power and water",
+   "Communicate"
+  ],
+  "test": [
+   {
+    "i": "Where do you put the generator?",
+    "v": [
+     "In the garage, with the door open",
+     "On the balcony",
+     "Outdoors, at least 6 metres from the house",
+     "In the cellar, with the window open"
+    ],
+    "c": 2,
+    "e": "Carbon monoxide kills within minutes, even with a window open."
+   },
+   {
+    "i": "What are the signs of carbon monoxide?",
+    "v": [
+     "A strong smell and coughing",
+     "Headache, dizziness, nausea",
+     "Fever and chills"
+    ],
+    "c": 1,
+    "e": "It has no smell. It feels like flu, but without a fever."
+   },
+   {
+    "i": "Where does the weight go in a rucksack?",
+    "v": [
+     "At the bottom",
+     "Against your back, in the middle",
+     "In the front pockets"
+    ],
+    "c": 1,
+    "e": "That way it doesn't pull you backwards."
+   }
+  ]
+ },
+ "prim-ajutor": {
+  "slug": "the-first-minutes-count",
+  "nume": "The first minutes count",
+  "descriere": "What to do until the ambulance arrives. It doesn't replace a practical course.",
+  "module": [
+   "Call for help",
+   "A life is in danger",
+   "Other emergencies"
+  ],
+  "test": [
+   {
+    "i": "How fast do you push on the chest during CPR?",
+    "v": [
+     "60-80 a minute",
+     "100-120 a minute",
+     "More than 150 a minute"
+    ],
+    "c": 1,
+    "e": "100-120 times a minute, 5-6 cm deep."
+   },
+   {
+    "i": "How long do you cool a burn with water?",
+    "v": [
+     "One minute",
+     "5 minutes",
+     "20 minutes"
+    ],
+    "c": 2,
+    "e": "20 minutes, under running water. No ice and no butter."
+   },
+   {
+    "i": "Someone is being electrocuted at home. What do you do first?",
+    "v": [
+     "Pull them by the hand",
+     "Cut the power without touching them",
+     "Throw water"
+    ],
+    "c": 1,
+    "e": "If you touch them while they are connected, you get electrocuted too."
+   },
+   {
+    "i": "Someone is breathing very slowly and noisily, like gasping, and doesn't respond. This means:",
+    "v": [
+     "They are breathing normally, so you wait",
+     "They are not breathing normally, so you start CPR"
+    ],
+    "c": 1,
+    "e": "Slow gasping is not normal breathing. Call 112 and start."
+   }
+  ]
+ },
+ "pe-munte-in-siguranta": {
+  "slug": "safe-in-the-mountains",
+  "nume": "Safe in the mountains",
+  "descriere": "Set off prepared, know where you are and know how to ask for help.",
+  "module": [
+   "Before you go",
+   "On the trail",
+   "When something goes wrong"
+  ],
+  "test": [
+   {
+    "i": "You have lost the trail markings. What do you do?",
+    "v": [
+     "Go down the valley, there is bound to be a village",
+     "Go back to the last sign you saw",
+     "Keep going straight ahead"
+    ],
+    "c": 1,
+    "e": "In a valley you may reach waterfalls or cliffs."
+   },
+   {
+    "i": "A bear has seen you. What do you do?",
+    "v": [
+     "Run",
+     "Climb a tree",
+     "Talk calmly and back away slowly, facing it"
+    ],
+    "c": 2,
+    "e": "Running triggers its instinct to chase, and bears climb too."
+   },
+   {
+    "i": "How do you ask for help with a whistle?",
+    "v": [
+     "Six signals in a minute, then a minute's break",
+     "One long signal every hour",
+     "Three signals a day"
+    ],
+    "c": 0,
+    "e": "Rescuers reply with three signals a minute."
+   }
+  ]
+ },
+ "prima-gradina": {
+  "slug": "your-first-garden",
+  "nume": "Your first garden",
+  "descriere": "From bare soil to the first harvest.",
+  "module": [
+   "The soil",
+   "The plants",
+   "The harvest"
+  ],
+  "test": [
+   {
+    "i": "What don't you put in compost?",
+    "v": [
+     "Vegetable peelings",
+     "Dry leaves",
+     "Meat and dairy",
+     "Coffee grounds"
+    ],
+    "c": 2,
+    "e": "They attract rats and can carry disease."
+   },
+   {
+    "i": "When do tomato seedlings go outside for good?",
+    "v": [
+     "On 1 March",
+     "After the last frost",
+     "When they have two leaves"
+    ],
+    "c": 1,
+    "e": "A single cold night kills them."
+   },
+   {
+    "i": "Where do you water plants?",
+    "v": [
+     "On the leaves, at midday",
+     "At the roots",
+     "It doesn't matter"
+    ],
+    "c": 1,
+    "e": "Wet leaves fall ill more easily."
+   }
+  ]
+ },
+ "sofer-descurcaret": {
+  "slug": "resourceful-driver",
+  "nume": "The resourceful driver",
+  "descriere": "What you can fix yourself, and when to stop and call.",
+  "module": [
+   "Good to know",
+   "On the road",
+   "In the yard"
+  ],
+  "test": [
+   {
+    "i": "The red oil can lights up while you are driving. What do you do?",
+    "v": [
+     "Drive to the garage",
+     "Stop and switch off the engine",
+     "Wait for it to go out"
+    ],
+    "c": 1,
+    "e": "A few minutes without pressure can destroy the engine."
+   },
+   {
+    "i": "When do you loosen the wheel bolts?",
+    "v": [
+     "While the wheel is still on the ground",
+     "After you have raised the car",
+     "It doesn't matter"
+    ],
+    "c": 0,
+    "e": "In the air, the wheel spins and the car can fall off the jack."
+   },
+   {
+    "i": "Where do you attach the first red clamp?",
+    "v": [
+     "To the + terminal of the flat battery",
+     "To the − terminal of the good battery",
+     "To the bodywork"
+    ],
+    "c": 0,
+    "e": "Then + on the good battery, − on the good battery, and the last one on metal, away from the flat battery."
+   }
+  ]
+ },
+ "gatit-de-la-zero": {
+  "slug": "cooking-from-scratch",
+  "nume": "Cooking from scratch",
+  "descriere": "Eight simple dishes, from eggs to your first loaf of bread.",
+  "module": [
+   "Easy",
+   "A whole meal",
+   "Dough"
+  ],
+  "test": []
+ },
+ "atelierul-celor-mici": {
+  "slug": "the-little-workshop",
+  "nume": "The little workshop",
+  "descriere": "Projects for a child and an adult to do together.",
+  "module": [
+   "Science",
+   "Electricity with batteries",
+   "Handiwork"
+  ],
+  "test": [
+   {
+    "i": "What do you do if a child has swallowed a button battery?",
+    "v": [
+     "Wait for it to come out",
+     "Call 112 at once",
+     "Give them salt water"
+    ],
+    "c": 1,
+    "e": "It can burn the inside of the body within two hours. Don't wait for symptoms."
+   },
+   {
+    "i": "How do you send SOS in Morse?",
+    "v": [
+     "Three short, three long, three short",
+     "Three long, three short, three long",
+     "Nine short"
+    ],
+    "c": 0,
+    "e": "Dot dot dot, dash dash dash, dot dot dot, with no pauses between letters."
+   }
+  ]
+ },
+ "calculatorul-in-siguranta": {
+  "slug": "a-safe-computer",
+  "nume": "A safe computer",
+  "descriere": "Protect your money, your photos and your network.",
+  "module": [
+   "Defend yourself",
+   "Repair",
+   "Your own server"
+  ],
+  "test": [
+   {
+    "i": "“The bank” calls and asks for the code from your text message. What do you do?",
+    "v": [
+     "Tell them, if they know your name",
+     "Hang up and call the number on your card yourself",
+     "Send it in a message"
+    ],
+    "c": 1,
+    "e": "No bank asks for the code from a text message."
+   },
+   {
+    "i": "Why isn't syncing a backup?",
+    "v": [
+     "It's too slow",
+     "If you delete a file, it disappears everywhere",
+     "It costs too much"
+    ],
+    "c": 1,
+    "e": "The same happens if the files are encrypted by a virus."
+   }
+  ]
+ }
+}

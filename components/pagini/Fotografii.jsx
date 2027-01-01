@@ -4,8 +4,8 @@ import { cale, T } from '@/lib/limba';
 import { catalog } from '@/lib/date';
 import { poze, scule } from '@/lib/module';
 export default async function Fotografii({ l }) {
-  const t = T(l), P = Object.entries(await poze()), { ghiduri } = await catalog(l), S = await scule();
-  const unde = (k) => { const [, fel, s] = /^(\w+)\/([^#]+)/.exec(k); if (fel === 'scule') return l === 'ro' ? { u: '/scule/' + s, t: S.find((x) => x.slug === s)?.nume } : null; const g = ghiduri.find((x) => x.ro === s); return g && { u: cale(l, 'ghid', g.slug), t: g.titlu }; };
+  const t = T(l), P = Object.entries(await poze()), { ghiduri } = await catalog(l), S = await scule(l);
+  const unde = (k) => { const [, fel, s] = /^(\w+)\/([^#]+)/.exec(k); if (fel === 'scule') { const x = S.find((y) => y.ro === s); return x && { u: cale(l, 'scula', x.slug), t: x.nume }; } const g = ghiduri.find((x) => x.ro === s); return g && { u: cale(l, 'ghid', g.slug), t: g.titlu }; };
   const lista = P.map(([k, p]) => ({ k, p, ...unde(k) })).filter((x) => x.t);
   return (
     <section className="banda sus">

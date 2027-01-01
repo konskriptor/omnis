@@ -1,0 +1,1098 @@
+{
+ "ruleta": {
+  "slug": "tape-measure",
+  "nume": "Tape measure",
+  "grup": "Measuring and marking",
+  "ce": "A graduated steel strip that winds itself back into its case. The first tool you take out and the last one you put away.",
+  "folos": [
+   "Measuring rooms, furniture, boards",
+   "Checking whether something is square by measuring the diagonals"
+  ],
+  "cum": [
+   "Hook the tip over an edge or push it against a wall. It moves slightly on purpose, to make up for its own thickness.",
+   "Keep the tape tight and read it from directly above.",
+   "For precision, start from 10 cm and subtract 10 at the end."
+  ],
+  "tipuri": [
+   [
+    "3-5 m",
+    "For home and workshop. Fits in a pocket."
+   ],
+   [
+    "8-10 m, wide blade",
+    "Stays straight in the air when you measure alone."
+   ],
+   [
+    "Laser measure",
+    "Fast over long distances, indoors."
+   ]
+  ],
+  "greseli": [
+   "Forgetting to add the length of the case when you measure between two walls.",
+   "Letting the tape fly back. The hook breaks and it can cut you."
+  ],
+  "intretinere": "Wipe dust and water off the tape before you wind it in.",
+  "protectie": []
+ },
+ "nivela": {
+  "slug": "spirit-level",
+  "nume": "Spirit level",
+  "grup": "Measuring and marking",
+  "ce": "A straight bar with a tube of liquid. When the bubble sits in the middle, the surface is level.",
+  "folos": [
+   "Getting shelves, washing machines, tiles and door frames straight"
+  ],
+  "cum": [
+   "Put it on the surface and wait for the bubble to stop.",
+   "Turn it through 180 degrees and read again. If the bubble sits differently, the level is wrong.",
+   "For vertical, use the tube at the end."
+  ],
+  "tipuri": [
+   [
+    "40-60 cm",
+    "Good for almost anything around the house."
+   ],
+   [
+    "120 cm and longer",
+    "For walls, doors and floors."
+   ],
+   [
+    "Laser level",
+    "Draws a line across the whole wall, good for tiling."
+   ]
+  ],
+  "greseli": [
+   "Placing it on dust or a splinter.",
+   "Dropping it and never checking it again."
+  ],
+  "intretinere": "Keep it in its cover, away from sun and knocks.",
+  "protectie": [
+   "For a laser level: don't look into the beam and don't point it at anyone's eyes"
+  ]
+ },
+ "subler": {
+  "slug": "vernier-calliper",
+  "nume": "Vernier calliper",
+  "grup": "Measuring and marking",
+  "ce": "An instrument that measures to a tenth of a millimetre or finer: outside, inside and depth.",
+  "folos": [
+   "Finding the diameter of a screw, drill bit or pipe",
+   "Matching spare parts"
+  ],
+  "cum": [
+   "Close it and check that it reads zero.",
+   "Close the jaws gently on the part, without forcing.",
+   "Read the whole millimetres at the slider's zero, then the tenth at the line that matches perfectly."
+  ],
+  "tipuri": [
+   [
+    "Classic, with a slider",
+    "No battery, so it always works."
+   ],
+   [
+    "Digital",
+    "Easy to read, and can be zeroed anywhere."
+   ]
+  ],
+  "greseli": [
+   "Using it to scribe lines or as a lever.",
+   "Measuring a part while it is spinning."
+  ],
+  "intretinere": "Wipe it, apply a trace of fine oil and keep it in its box with the jaws slightly apart.",
+  "protectie": []
+ },
+ "multimetru": {
+  "slug": "multimeter",
+  "nume": "Multimeter",
+  "grup": "Measuring and marking",
+  "ce": "A device that measures voltage, current and resistance and tells you whether a wire is intact.",
+  "folos": [
+   "Checking batteries, bulbs, cables and fuses",
+   "Looking for a broken contact"
+  ],
+  "cum": [
+   "Put the black lead in COM and the red one in V.",
+   "Choose V with a straight line for batteries. If you don't know the value, start from the highest range.",
+   "For continuity, switch the circuit off and choose the sound symbol. If it beeps, the wire is intact."
+  ],
+  "tipuri": [
+   [
+    "Auto-ranging",
+    "You only choose what to measure. Best to start with."
+   ],
+   [
+    "Manual ranging",
+    "Cheaper, but you choose the scale."
+   ],
+   [
+    "Clamp meter",
+    "Measures current without disconnecting the wire."
+   ]
+  ],
+  "greseli": [
+   "Leaving the red lead in the amps jack and then measuring voltage. That is a short circuit.",
+   "Measuring resistance on a live circuit."
+  ],
+  "intretinere": "Change the battery when its symbol appears, otherwise the readings are wrong. Throw away leads with cracked insulation.",
+  "protectie": [
+   "Don't measure at 230 V unless you are trained",
+   "For mains work, the meter and leads must be rated CAT II or CAT III"
+  ]
+ },
+ "surubelnita": {
+  "slug": "screwdriver",
+  "nume": "Screwdriver",
+  "grup": "Tightening and loosening",
+  "ce": "A shaft with a tip that fits the head of the screw. The right tip matters more than strength.",
+  "folos": [
+   "Tightening and loosening small and medium screws on furniture, switched-off sockets, toys and appliances"
+  ],
+  "cum": [
+   "Choose the tip that fills the whole screw head without wobbling.",
+   "Push straight along the screw, and only then turn.",
+   "Clockwise to tighten, anticlockwise to loosen."
+  ],
+  "tipuri": [
+   [
+    "PH and PZ",
+    "They look alike, but PZ has four fine lines between the arms of the cross."
+   ],
+   [
+    "Flat",
+    "For screws with a single slot."
+   ],
+   [
+    "Torx",
+    "A six-pointed star. The least likely to slip."
+   ],
+   [
+    "Insulated to 1000 V",
+    "For electricians. Does not replace switching off the power."
+   ]
+  ],
+  "greseli": [
+   "Using a tip that is too small and stripping the screw.",
+   "Using it as a chisel or a lever.",
+   "Holding the workpiece in your palm, in line with the tip."
+  ],
+  "intretinere": "Throw away rounded tips. On a flat one, keep the edges square.",
+  "protectie": [
+   "Safety glasses, if you work overhead"
+  ]
+ },
+ "chei-fixe-si-inelare": {
+  "slug": "spanners",
+  "nume": "Spanners",
+  "grup": "Tightening and loosening",
+  "ce": "Fixed-size tools for hexagonal nuts and bolts. An open-ended spanner has open jaws, a ring spanner surrounds the whole head.",
+  "folos": [
+   "Assembling furniture, repairing a bike, working on a car"
+  ],
+  "cum": [
+   "Choose the size that fits without play. The number on the spanner is in millimetres.",
+   "Use the ring end for final tightening and first loosening, and the open end for turning quickly.",
+   "Pull the spanner towards you in one slow movement. If you have to push, push with an open palm."
+  ],
+  "tipuri": [
+   [
+    "Combination",
+    "Open at one end, ring at the other, same size. A set from 8 to 19 mm does almost everything."
+   ],
+   [
+    "Ratcheting ring",
+    "You turn without taking the spanner off."
+   ]
+  ],
+  "greseli": [
+   "Putting a pipe on the spanner for more force. It slips or breaks.",
+   "Using a spanner with spread jaws."
+  ],
+  "intretinere": "Wipe off oil. Throw away bent ones.",
+  "protectie": [
+   "Gloves, if the nut is rusty"
+  ]
+ },
+ "trusa-tubulare": {
+  "slug": "socket-set",
+  "nume": "Socket set with ratchet",
+  "grup": "Tightening and loosening",
+  "ce": "Cylindrical sockets that cover the nut, and a handle that grips in one direction only, so you don't have to reposition the tool at every turn.",
+  "folos": [
+   "Working on a car, a brushcutter, furniture with many bolts"
+  ],
+  "cum": [
+   "Choose the socket without play and push it until it clicks onto the handle.",
+   "Set the direction lever to tighten or loosen, and try with little force first.",
+   "With an extension, support the head of the handle with your other hand."
+  ],
+  "tipuri": [
+   [
+    "1/4 inch",
+    "Small screws, car interiors."
+   ],
+   [
+    "3/8 inch",
+    "The best compromise."
+   ],
+   [
+    "1/2 inch",
+    "Wheels and large bolts."
+   ],
+   [
+    "Torque wrench",
+    "Tightens exactly as much as the manual says."
+   ]
+  ],
+  "greseli": [
+   "Loosening seized nuts with the ratchet. Use a fixed handle.",
+   "Using ordinary chrome sockets on an impact wrench."
+  ],
+  "intretinere": "Keep the ratchet clean and add a drop of oil. Leave the torque wrench at its lowest setting after use.",
+  "protectie": [
+   "Safety glasses under the car"
+  ]
+ },
+ "cheie-reglabila": {
+  "slug": "adjustable-spanner",
+  "nume": "Adjustable spanner",
+  "grup": "Tightening and loosening",
+  "ce": "A spanner with a movable jaw that fits several sizes. Good when you don't have the exact one.",
+  "folos": [
+   "Sink connections, large nuts, small jobs without a tool kit"
+  ],
+  "cum": [
+   "Turn the roller until the jaws touch the nut without play.",
+   "Place it so that the force falls on the fixed jaw.",
+   "Pull towards you and check the roller after every grip."
+  ],
+  "tipuri": [
+   [
+    "200 mm",
+    "Enough for the house."
+   ],
+   [
+    "250-300 mm",
+    "For connections and large nuts."
+   ]
+  ],
+  "greseli": [
+   "Leaving play and rounding off the nut.",
+   "Using it as a hammer."
+  ],
+  "intretinere": "Clean the roller and add a drop of oil.",
+  "protectie": []
+ },
+ "chei-imbus-si-torx": {
+  "slug": "hex-and-torx-keys",
+  "nume": "Hex and Torx keys",
+  "grup": "Tightening and loosening",
+  "ce": "L-shaped rods for screws with a hexagonal or star-shaped hole.",
+  "folos": [
+   "Flat-pack furniture, bicycles, door cylinders, appliances"
+  ],
+  "cum": [
+   "Clean dust or paint out of the screw hole.",
+   "Push the key all the way in. If only the tip goes in, you strip the hole.",
+   "Use the short arm in the screw when you need force, and the long arm when you want speed."
+  ],
+  "tipuri": [
+   [
+    "Metric, 1.5-10 mm",
+    "The usual kind in Europe."
+   ],
+   [
+    "Ball end",
+    "Works at an angle too, but not for heavy force."
+   ],
+   [
+    "Torx",
+    "T10-T50. Don't replace it with a hex key."
+   ]
+  ],
+  "greseli": [
+   "Forcing a nearly matching size."
+  ],
+  "intretinere": "When the edges round off, replace it or file the tip flat.",
+  "protectie": []
+ },
+ "cleste-patent": {
+  "slug": "combination-pliers",
+  "nume": "Combination pliers",
+  "grup": "Tightening and loosening",
+  "ce": "Pliers with flat tips, a serrated section and a side cutter. They hold, bend and cut wire.",
+  "folos": [
+   "Bending and cutting wire, holding small parts, pulling a thin nail"
+  ],
+  "cum": [
+   "Hold the handles far from the joint to get more force.",
+   "Cut with the wire deep in the cutter and the loose end pointing down."
+  ],
+  "tipuri": [
+   [
+    "Combination",
+    "All-purpose."
+   ],
+   [
+    "Long-nose",
+    "For tight spots."
+   ],
+   [
+    "Side cutters",
+    "For cutting only."
+   ]
+  ],
+  "greseli": [
+   "Using them on nuts and rounding them off.",
+   "Cutting spring wire or hardened steel with ordinary pliers."
+  ],
+  "intretinere": "A drop of oil in the joint. Keep them dry.",
+  "protectie": [
+   "Safety glasses when cutting wire, because the end flies off"
+  ]
+ },
+ "cleste-papagal": {
+  "slug": "water-pump-pliers",
+  "nume": "Water pump pliers",
+  "grup": "Tightening and loosening",
+  "ce": "Pliers with adjustable opening and serrated jaws, for pipes and connections.",
+  "folos": [
+   "Trap nuts, water connections, pipes"
+  ],
+  "cum": [
+   "Set the opening so that the jaws are almost parallel.",
+   "Turn towards the small, movable jaw. That way they tighten on the part by themselves.",
+   "Put a cloth between the jaws and chrome parts."
+  ],
+  "tipuri": [
+   [
+    "250 mm",
+    "The right size for the house."
+   ]
+  ],
+  "greseli": [
+   "Tightening plastic nuts with full force and cracking them."
+  ],
+  "intretinere": "Clean the teeth with a brush.",
+  "protectie": []
+ },
+ "menghina-si-cleme": {
+  "slug": "vice-and-clamps",
+  "nume": "Vice and clamps",
+  "grup": "Tightening and loosening",
+  "ce": "They hold the work still so that both your hands are free. The simplest protection when you cut or drill.",
+  "folos": [
+   "Holding parts for cutting, drilling and filing",
+   "Pressing wood together until the glue dries"
+  ],
+  "cum": [
+   "Clamp the part as close as possible to where you work.",
+   "Put pieces of wood between the jaws and the part, so you don't leave marks.",
+   "Pull on it before you start the tool. It must not move."
+  ],
+  "tipuri": [
+   [
+    "Bench vice",
+    "Bolted to the table."
+   ],
+   [
+    "F-clamps",
+    "The most used for wood."
+   ],
+   [
+    "Quick clamps",
+    "You tighten them with one hand, but they press less."
+   ]
+  ],
+  "greseli": [
+   "Holding the part with one hand and drilling with the other.",
+   "Clamping an angle grinder in a vice."
+  ],
+  "intretinere": "Clean chips off the screw and grease it.",
+  "protectie": []
+ },
+ "ciocan": {
+  "slug": "hammer",
+  "nume": "Hammer",
+  "grup": "Striking and prying",
+  "ce": "A steel head on a handle. The weight does the work, not the strength of your arm.",
+  "folos": [
+   "Driving and pulling nails, adjusting parts, breaking things up"
+  ],
+  "cum": [
+   "Hold the nail near the top, between your fingers, and tap it gently until it stands by itself.",
+   "Move your hand away, hold the hammer at the end of the handle and strike straight.",
+   "When you pull nails, put a small board under the hammer so that it leaves no marks."
+  ],
+  "tipuri": [
+   [
+    "Claw hammer, 450-600 g",
+    "For nails. The right one for the house."
+   ],
+   [
+    "Ball-peen",
+    "For metal and chisels."
+   ],
+   [
+    "Rubber mallet",
+    "For tiles, furniture and fragile parts."
+   ]
+  ],
+  "greseli": [
+   "Hitting another hammer with it. Chips fly off.",
+   "Using it with a cracked handle or a loose head."
+  ],
+  "intretinere": "Before you start, check whether the head moves. Replace a cracked handle.",
+  "protectie": [
+   "Safety glasses"
+  ]
+ },
+ "ranga": {
+  "slug": "crowbar",
+  "nume": "Crowbar and pry bar",
+  "grup": "Striking and prying",
+  "ce": "A bent steel bar with a flat tip and a slot for nails. It turns a small force into a big one.",
+  "folos": [
+   "Pulling large nails, taking pallets apart, lifting a slab"
+  ],
+  "cum": [
+   "Push the flat tip under the part, tapping gently with a hammer.",
+   "Put a piece of wood underneath as a fulcrum.",
+   "Press gradually and move the bar as the part lifts."
+  ],
+  "tipuri": [
+   [
+    "30-40 cm",
+    "Nails and trim."
+   ],
+   [
+    "60-90 cm",
+    "Pallets and small demolition."
+   ]
+  ],
+  "greseli": [
+   "Leaning on it with all your weight. When it gives way, you fall.",
+   "Putting your hand under the lifted part."
+  ],
+  "intretinere": "Straighten a chipped tip with a file.",
+  "protectie": [
+   "Gloves",
+   "Safety glasses",
+   "Boots"
+  ]
+ },
+ "dalta": {
+  "slug": "wood-chisel",
+  "nume": "Wood chisel",
+  "grup": "Cutting and carving",
+  "ce": "A blade with a straight, razor-sharp tip that removes wood exactly where you want.",
+  "folos": [
+   "Cutting recesses for hinges and locks, cleaning up joints"
+  ],
+  "cum": [
+   "Fix the work in a vice or with clamps.",
+   "Mark the outline and score it, with the bevel towards the side you are removing.",
+   "Take off thin layers, pushing away from you."
+  ],
+  "tipuri": [
+   [
+    "6, 12 and 25 mm",
+    "Three widths are enough to start with."
+   ]
+  ],
+  "greseli": [
+   "Keeping your free hand in front of the edge.",
+   "Working with a blunt chisel. It needs force, and slips."
+  ],
+  "intretinere": "Sharpen it often on a stone and put its cap on.",
+  "protectie": [
+   "Safety glasses",
+   "Neither hand in front of the blade"
+  ]
+ },
+ "cutter": {
+  "slug": "utility-knife",
+  "nume": "Utility knife",
+  "grup": "Cutting and carving",
+  "ce": "A knife with a thin blade that retracts and can be replaced. It cuts cardboard, film, carpet and plasterboard cleanly.",
+  "folos": [
+   "Cutting cardboard, film, wallpaper, plasterboard, insulation"
+  ],
+  "cum": [
+   "Extend only as much blade as you need and lock it.",
+   "Keep the metal ruler and your fingers off the cutting line.",
+   "Make several light passes instead of one deep one."
+  ],
+  "tipuri": [
+   [
+    "Snap-off blade",
+    "Break off the blunt tip and carry on."
+   ],
+   [
+    "Trapezoid blade",
+    "Stiffer, for plasterboard and carpet."
+   ]
+  ],
+  "greseli": [
+   "Cutting towards yourself or on your knee.",
+   "Leaving it open on the table."
+  ],
+  "intretinere": "Change the blade often. Collect old blades in a closed box, not straight in the bin.",
+  "protectie": [
+   "Cut-resistant gloves"
+  ]
+ },
+ "ferastrau-de-mana": {
+  "slug": "hand-saw",
+  "nume": "Hand saw",
+  "grup": "Cutting and carving",
+  "ce": "A toothed blade for wood. Cheap, quiet and safe for small cuts.",
+  "folos": [
+   "Cutting boards, battens, branches"
+  ],
+  "cum": [
+   "Fix the wood and mark the line.",
+   "Start with a few strokes towards you, with the blade resting against your thumb held high, away from the teeth.",
+   "Cut with long strokes, at about 45 degrees, without pushing down.",
+   "Support the piece that falls off so that it doesn't tear the wood."
+  ],
+  "tipuri": [
+   [
+    "For cross-cutting",
+    "Small, close teeth."
+   ],
+   [
+    "With a stiff back",
+    "For straight joints."
+   ],
+   [
+    "Folding garden saw",
+    "For green branches."
+   ]
+  ],
+  "greseli": [
+   "Pushing hard, so the blade bends.",
+   "Cutting wood with nails in it."
+  ],
+  "intretinere": "After use, wipe the blade with a lightly oiled cloth. Put the guard on the teeth.",
+  "protectie": [
+   "Safety glasses"
+  ]
+ },
+ "bonfaier": {
+  "slug": "hacksaw",
+  "nume": "Hacksaw",
+  "grup": "Cutting and carving",
+  "ce": "A frame with a thin, fine-toothed blade, for metal and hard plastic.",
+  "folos": [
+   "Cutting bolts, pipe, profiles, threaded rod"
+  ],
+  "cum": [
+   "Fit the blade with the teeth pointing forwards and tension it well.",
+   "Clamp the part in a vice, with the cut close to the jaws.",
+   "Press on the way out and lift slightly on the way back. About one stroke per second."
+  ],
+  "tipuri": [
+   [
+    "18 teeth per inch",
+    "Thick metal."
+   ],
+   [
+    "24-32 teeth per inch",
+    "Sheet metal and thin pipe."
+   ]
+  ],
+  "greseli": [
+   "Cutting thin sheet with big teeth. They catch and break.",
+   "Rushing and burning out the blade."
+  ],
+  "intretinere": "Slacken the blade after use. File the cut edges, because they are sharp.",
+  "protectie": [
+   "Safety glasses",
+   "Gloves when handling the cut pieces"
+  ]
+ },
+ "topor": {
+  "slug": "axe",
+  "nume": "Axe",
+  "grup": "Cutting and carving",
+  "ce": "A heavy head with an edge, on a handle. It splits and shapes wood.",
+  "folos": [
+   "Splitting firewood, pointing stakes, trimming fallen branches"
+  ],
+  "cum": [
+   "Put the log to be split on a wide, solid block, not on the ground.",
+   "Stand with your feet apart. Nobody within 3 metres, especially in front and behind.",
+   "Strike straight. If you miss, the axe should stop in the block, not in your leg."
+  ],
+  "tipuri": [
+   [
+    "Splitting axe",
+    "A thick head, like a wedge."
+   ],
+   [
+    "Hatchet",
+    "For kindling and hiking."
+   ]
+  ],
+  "greseli": [
+   "Working with a loose head or a cracked handle.",
+   "Hitting another axe with the back of the axe.",
+   "Holding the wood with your hand. Use another stick to keep it upright."
+  ],
+  "intretinere": "Sharpen the edge, treat the handle with linseed oil and put on its sheath. Rags with linseed oil can catch fire by themselves: spread them out to dry outdoors.",
+  "protectie": [
+   "Safety glasses",
+   "Steel-toe boots"
+  ]
+ },
+ "bormasina": {
+  "slug": "drill",
+  "nume": "Drill",
+  "grup": "Power tools",
+  "ce": "A motor that turns a drill bit. With hammer action, it goes into masonry too.",
+  "folos": [
+   "Drilling wood, metal and walls",
+   "Driving screws at low speed"
+  ],
+  "cum": [
+   "Check the wall with a cable and pipe detector.",
+   "Choose the bit to suit the material and tighten the chuck well.",
+   "Start slowly, straight, with both hands. Increase the speed once it has bitten."
+  ],
+  "tipuri": [
+   [
+    "Cordless",
+    "Enough for furniture and wood."
+   ],
+   [
+    "Hammer drill",
+    "Solid brick and masonry."
+   ],
+   [
+    "SDS rotary hammer",
+    "Concrete."
+   ]
+  ],
+  "greseli": [
+   "Using hammer action on tiles or metal.",
+   "Wearing loose gloves near the bit."
+  ],
+  "intretinere": "Blow the dust out of the vents. Don't leave the battery in frost or sun.",
+  "protectie": [
+   "Safety glasses",
+   "Mask for masonry",
+   "Ear defenders for hammer drilling"
+  ]
+ },
+ "autofiletanta": {
+  "slug": "cordless-screwdriver",
+  "nume": "Cordless drill driver",
+  "grup": "Power tools",
+  "ce": "A small drill with an adjustable clutch. It stops by itself at the force you choose, so that it doesn't snap the screw.",
+  "folos": [
+   "Assembling furniture, plasterboard, wooden decking"
+  ],
+  "cum": [
+   "Choose the right bit and a low clutch setting. Increase it until the screw sits flush.",
+   "Drill a pilot hole near the edge of the wood so that it doesn't split.",
+   "Push straight and start slowly."
+  ],
+  "tipuri": [
+   [
+    "12 V",
+    "Light, for furniture."
+   ],
+   [
+    "18 V",
+    "For thick wood and long jobs."
+   ],
+   [
+    "Impact driver",
+    "A lot of force, a lot of noise. Needs special bits."
+   ]
+  ],
+  "greseli": [
+   "Setting the clutch to maximum and snapping the screw head."
+  ],
+  "intretinere": "Charge the battery only with its own charger. Don't use one that is swollen or cracked.",
+  "protectie": [
+   "Safety glasses"
+  ]
+ },
+ "ferastrau-pendular": {
+  "slug": "jigsaw",
+  "nume": "Jigsaw",
+  "grup": "Power tools",
+  "ce": "A power saw with a narrow blade that moves up and down. It cuts curves.",
+  "folos": [
+   "Cutting openings in worktops, curves in plywood, shortening shelves"
+  ],
+  "cum": [
+   "Choose the blade for the material and check that it is tight.",
+   "Fix the work and check that there is nothing underneath.",
+   "Start it before it touches the material and keep the base flat against the work."
+  ],
+  "tipuri": [
+   [
+    "Coarse-tooth blade",
+    "Fast cutting in wood."
+   ],
+   [
+    "Fine-tooth blade",
+    "A clean edge in chipboard."
+   ],
+   [
+    "Metal blade",
+    "Low speed."
+   ]
+  ],
+  "greseli": [
+   "Forcing it forwards. The blade bends and cuts crooked.",
+   "Keeping your hand under the work."
+  ],
+  "intretinere": "Change the blade when the wood smokes. Clean the base.",
+  "protectie": [
+   "Safety glasses",
+   "Ear defenders",
+   "Mask for chipboard and MDF"
+  ]
+ },
+ "ferastrau-circular": {
+  "slug": "circular-saw",
+  "nume": "Circular saw",
+  "grup": "Power tools",
+  "ce": "A toothed disc that cuts straight and fast. One of the tools with the most serious accidents, so it demands attention at every cut.",
+  "folos": [
+   "Cutting boards, OSB and plywood in a straight line"
+  ],
+  "cum": [
+   "Unplug it and set the depth: the blade passes a few millimetres beyond the work.",
+   "Check the lower guard: it must close by itself.",
+   "Support the work so that the cut opens up instead of closing on the blade.",
+   "Hold it with both hands, stand to one side of the blade's line and let it reach full speed.",
+   "After the cut, wait for the blade to stop before you put it down."
+  ],
+  "tipuri": [
+   [
+    "Corded",
+    "Constant power."
+   ],
+   [
+    "Cordless",
+    "Handy for a few cuts."
+   ]
+  ],
+  "greseli": [
+   "Wedging the guard open.",
+   "Pulling the blade back while it is spinning. It can jump towards you."
+  ],
+  "intretinere": "Replace a blunt blade. Clean the resin off it with the tool unplugged.",
+  "protectie": [
+   "Safety glasses",
+   "Ear defenders",
+   "Mask",
+   "No loose gloves or hanging sleeves"
+  ]
+ },
+ "polizor-unghiular": {
+  "slug": "angle-grinder",
+  "nume": "Angle grinder",
+  "grup": "Power tools",
+  "ce": "A disc that spins at over 10,000 revolutions per minute. It cuts and grinds metal, stone and concrete.",
+  "folos": [
+   "Cutting iron, thick tiles and concrete",
+   "Cleaning welds and rust"
+  ],
+  "cum": [
+   "Choose the disc for the material. The speed written on the disc must be at least that of the machine.",
+   "Check that the disc isn't cracked or damp. Fit the guard between you and the disc, and the side handle.",
+   "Hold it with both hands and let it reach full speed before you touch the work.",
+   "Press lightly. Wait until it has stopped completely before you put it down."
+  ],
+  "tipuri": [
+   [
+    "115-125 mm",
+    "The right one for home."
+   ],
+   [
+    "230 mm",
+    "Heavy and powerful. Not for beginners."
+   ],
+   [
+    "Cutting disc, grinding disc",
+    "Don't swap them: a cutting disc shatters if you press it sideways."
+   ]
+  ],
+  "greseli": [
+   "Taking off the guard to fit a bigger disc. The disc can explode.",
+   "Working near wood, petrol or rags. Sparks start fires several metres away.",
+   "Using it above your head."
+  ],
+  "intretinere": "Keep the discs dry and throw away any that have been dropped. Blow the dust out of the vents.",
+  "protectie": [
+   "Face shield over safety glasses",
+   "Ear defenders",
+   "Mask with a filter",
+   "Gloves",
+   "Close-fitting clothes in thick cotton or leather"
+  ]
+ },
+ "slefuitor": {
+  "slug": "random-orbital-sander",
+  "nume": "Random orbital sander",
+  "grup": "Power tools",
+  "ce": "A round pad with sandpaper that spins and vibrates. It leaves wood smooth, without deep marks.",
+  "folos": [
+   "Removing varnish and paint, smoothing wood before finishing"
+  ],
+  "cum": [
+   "Start with coarse grit (80), then 120, then 180. Don't skip steps.",
+   "Put it on the wood and only then switch it on.",
+   "Move it slowly, in overlapping strips, without pressing."
+  ],
+  "tipuri": [
+   [
+    "Random orbital",
+    "All-purpose."
+   ],
+   [
+    "Belt",
+    "Removes a lot, fast. Digs in easily."
+   ],
+   [
+    "Delta",
+    "For corners."
+   ]
+  ],
+  "greseli": [
+   "Sanding old paint. In old houses it may contain lead.",
+   "Pressing hard and leaving circles."
+  ],
+  "intretinere": "Empty the dust bag. Wood dust burns easily, so don't leave it in a pile.",
+  "protectie": [
+   "FFP2 filter mask",
+   "Safety glasses",
+   "Ear defenders"
+  ]
+ },
+ "letcon": {
+  "slug": "soldering-iron",
+  "nume": "Soldering iron and gun",
+  "grup": "Power tools",
+  "ce": "A tip heated to over 300 degrees that melts solder.",
+  "folos": [
+   "Soldering wires, connectors and electronic parts"
+  ],
+  "cum": [
+   "Unplug the appliance you are repairing, or take out its battery.",
+   "Heat the joint, not the solder. Then touch the solder to the part.",
+   "Let the joint cool without moving it. It should be smooth."
+  ],
+  "tipuri": [
+   [
+    "Temperature-controlled iron",
+    "The best for electronics."
+   ],
+   [
+    "Soldering gun",
+    "Heats up quickly, for thick wires."
+   ]
+  ],
+  "greseli": [
+   "Leaving it on the table without a stand.",
+   "Working without ventilation."
+  ],
+  "intretinere": "Clean the tip on a damp sponge and coat it with a little solder before you switch off.",
+  "protectie": [
+   "Safety glasses",
+   "Open window or extraction",
+   "Wash your hands after using leaded solder"
+  ]
+ },
+ "scara": {
+  "slug": "ladder",
+  "nume": "Ladder",
+  "grup": "Working at height",
+  "ce": "It doesn't look like a tool, but it is among the most dangerous in the house. Use it for short times and light work.",
+  "folos": [
+   "Changing a bulb, cleaning a gutter, reaching the attic"
+  ],
+  "cum": [
+   "Check the feet, rungs and locks. Place it on firm, level ground.",
+   "A leaning ladder: for 4 metres of height, the base stands 1 metre from the wall.",
+   "Climb facing it and keep three points of contact: two feet and one hand.",
+   "Keep your waist between the sides of the ladder. If you can't reach, come down and move it."
+  ],
+  "tipuri": [
+   [
+    "Stepladder with wide treads",
+    "For the house."
+   ],
+   [
+    "Leaning",
+    "Must be tied or held at the bottom."
+   ],
+   [
+    "Fibreglass",
+    "When you work near electricity."
+   ]
+  ],
+  "greseli": [
+   "Climbing onto the top three rungs of a leaning ladder.",
+   "Standing it on a crate, pallets or snow.",
+   "Leaning it on a gutter or window."
+  ],
+  "intretinere": "Clean mud off the rungs. Throw away a ladder with bent rungs or missing feet.",
+  "protectie": [
+   "Closed shoes with a non-slip sole",
+   "Someone to hold the ladder"
+  ]
+ },
+ "cazma-si-lopata": {
+  "slug": "spade-and-shovel",
+  "nume": "Spade and shovel",
+  "grup": "Garden",
+  "ce": "The spade has a flat blade and cuts the soil. The shovel is scooped and moves it.",
+  "folos": [
+   "Digging beds, holes for trees and ditches",
+   "Moving sand and compost"
+  ],
+  "cum": [
+   "Push the spade with the sole of your boot, straight down, not at an angle.",
+   "Take small pieces. Keep the handle close to your body and lift with your knees.",
+   "Turn your whole body when you throw, not just your back."
+  ],
+  "tipuri": [
+   [
+    "Flat spade",
+    "Digging and edges."
+   ],
+   [
+    "Digging fork",
+    "Heavy soil, without cutting worms and roots."
+   ]
+  ],
+  "greseli": [
+   "Digging wet soil. It hardens into clods.",
+   "Digging without knowing where cables and pipes run."
+  ],
+  "intretinere": "Wash the blade, dry it and oil it. Sharpen the edge with a file once a year.",
+  "protectie": [
+   "Boots",
+   "Gloves"
+  ]
+ },
+ "sapa": {
+  "slug": "garden-hoe",
+  "nume": "Garden hoe",
+  "grup": "Garden",
+  "ce": "A blade fixed at an angle to a long handle. It cuts weeds and loosens the top layer.",
+  "folos": [
+   "Hoeing, making rows, covering seeds, earthing up"
+  ],
+  "cum": [
+   "Work in dry weather so that the cut weeds dry out.",
+   "Cut 2-3 cm deep, pulling towards you, without hitting the plants' roots.",
+   "Keep your back straight and change hands now and then."
+  ],
+  "tipuri": [
+   [
+    "Wide hoe",
+    "Earthing up and rows."
+   ],
+   [
+    "Small hand hoe",
+    "Between plants."
+   ],
+   [
+    "Oscillating hoe",
+    "Cuts both ways."
+   ]
+  ],
+  "greseli": [
+   "Hoeing deep and cutting the vegetables' roots.",
+   "Leaving it on the ground with the blade facing up."
+  ],
+  "intretinere": "File the edge when it stops cutting. Treat the handle with linseed oil, and spread the rag out to dry outdoors.",
+  "protectie": [
+   "Gloves",
+   "Closed shoes"
+  ]
+ },
+ "foarfeca-de-pomi": {
+  "slug": "secateurs",
+  "nume": "Secateurs",
+  "grup": "Garden",
+  "ce": "Strong cutters for branches. A clean cut heals quickly.",
+  "folos": [
+   "Cutting branches up to 2 cm, cuttings, roses, vines"
+  ],
+  "cum": [
+   "Put the cutting blade towards the part that stays on the plant.",
+   "Cut at an angle, just above a bud that faces outwards.",
+   "If you have to twist, the branch is too thick. Take a saw."
+  ],
+  "tipuri": [
+   [
+    "Bypass blades",
+    "For green wood."
+   ],
+   [
+    "Anvil",
+    "For dry branches."
+   ],
+   [
+    "Long-handled loppers",
+    "Branches up to 4 cm."
+   ]
+  ],
+  "greseli": [
+   "Going from a diseased tree to a healthy one without cleaning the blade."
+  ],
+  "intretinere": "Wipe off the sap, disinfect with alcohol, sharpen the blade and add a drop of oil.",
+  "protectie": [
+   "Gloves",
+   "Safety glasses when you cut overhead"
+  ]
+ },
+ "motocoasa": {
+  "slug": "brushcutter",
+  "nume": "Brushcutter and trimmer",
+  "grup": "Garden",
+  "ce": "A motor on a shaft, with nylon line or a blade. It cuts grass where a lawnmower can't reach.",
+  "folos": [
+   "Mowing edges, slopes and tall grass"
+  ],
+  "cum": [
+   "Read the manual, fit the guard and the harness.",
+   "Pick up stones, wire and glass from the ground.",
+   "Keep everyone at least 15 metres away. Stop the engine if someone comes near.",
+   "Keep the head close to the ground and move it from side to side. Switch it off before you clear grass out of it."
+  ],
+  "tipuri": [
+   [
+    "Line",
+    "Grass. For most gardens."
+   ],
+   [
+    "Blade",
+    "Shoots and brambles. It can kick suddenly if it hits something hard."
+   ],
+   [
+    "Cordless",
+    "Quieter, for small yards."
+   ]
+  ],
+  "greseli": [
+   "Working without the guard.",
+   "Refuelling with a hot engine or while smoking."
+  ],
+  "intretinere": "Clean grass from under the guard. Drain the petrol if you won't use it for a month.",
+  "protectie": [
+   "Safety glasses and a visor, not just a visor",
+   "Ear defenders",
+   "Boots",
+   "Long trousers"
+  ]
+ }
+}
