@@ -12,6 +12,13 @@ curat = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s or
 citeste = lambda f, x: json.load(open(f, encoding='utf8')) if os.path.exists(f) else x
 nume = lambda k: 'poze/' + re.sub(r'[^a-z0-9]+', '-', k) + '.webp'
 
+def autor(a, u):
+    # "own work" nu e un nume: folosim contul care a incarcat poza. Din adresele Flickr pastram numele.
+    f = re.match(r'https?://(?:www\.)?flickr\.com/(?:photos|people)/([^/\s]+)', a)
+    if f: return f[1] + ' (Flickr)'
+    if not a or re.match(r'(own work|self[- ]made|unknown|uploader|me$|myself$)', a, re.I): a = u
+    return a[:120] or 'necunoscut'
+
 def ia(url):
     for i in range(6):
         try:
@@ -32,7 +39,7 @@ def scrie(im, k):
 def info(titluri):
     r = {}
     for i in range(0, len(titluri), 40):
-        q = dict(action='query', format='json', formatversion=2, titles='|'.join(titluri[i:i + 40]), prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=LAT, iiextmetadatafilter='LicenseShortName|LicenseUrl|Artist')
+        q = dict(action='query', format='json', formatversion=2, titles='|'.join(titluri[i:i + 40]), prop='imageinfo', iiprop='url|extmetadata|size|mime|user', iiurlwidth=LAT, iiextmetadatafilter='LicenseShortName|LicenseUrl|Artist')
         d = json.loads(ia(API + '?' + urllib.parse.urlencode(q)))['query']; n = {x['to']: x['from'] for x in d.get('normalized', [])}
         for x in d['pages']:
             if x.get('imageinfo'): r[n.get(x['title'], x['title'])] = x['imageinfo'][0]
@@ -52,7 +59,7 @@ def main():
         if not LIBER.match(m.get('LicenseShortName', '')): rau.append((k, 'licenta: ' + m.get('LicenseShortName', '?'))); continue
         try: p = scrie(Image.open(io.BytesIO(ia(i.get('thumburl') or i['url']))), k)
         except Exception as e: rau.append((k, type(e).__name__)); continue
-        nou[k] = {**p, 'titlu': v['titlu'], 'pagina': i['descriptionurl'], 'autor': v.get('autor') or m.get('Artist', '')[:120] or 'necunoscut', 'licenta': m['LicenseShortName'], 'licentaUrl': m.get('LicenseUrl', ''), 'alt': alt}
+        nou[k] = {**p, 'titlu': v['titlu'], 'pagina': i['descriptionurl'], 'autor': v.get('autor') or autor(m.get('Artist', ''), i.get('user', '')), 'licenta': m['LicenseShortName'], 'licentaUrl': m.get('LicenseUrl', ''), 'alt': alt}
         print('ok', k, os.path.getsize(f'{C}/media/{p["f"]}') // 1024, 'KB', flush=True); time.sleep(PAUZA)
     mele = 0
     if os.path.isdir(MELE):
