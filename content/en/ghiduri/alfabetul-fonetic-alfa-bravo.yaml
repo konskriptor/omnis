@@ -1,0 +1,36 @@
+baza: d4e5427f71
+rezumat: One word for each letter, so that you are understood on the phone or radio, however bad the line is.
+timp: an hour
+materiale:
+- The chart below, printed
+pasi:
+- titlu: Understand the idea
+  text: B, D, P and T sound almost the same. “Bravo”, “Delta”, “Papa” and “Tango” can't be confused.
+- titlu: A-G
+  text: Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf.
+- titlu: H-N
+  text: Hotel, India, Juliett, Kilo, Lima, Mike, November.
+- titlu: O-U
+  text: Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform.
+- titlu: V-Z
+  text: Victor, Whiskey, X-ray, Yankee, Zulu.
+- titlu: Numbers, one digit at a time
+  text: Say “one, five”, not “fifteen”. On the phone, 15 and 50 are easily confused.
+- titlu: Practise
+  text: Spell your name, then the number plates in the street.
+- titlu: Use it
+  text: For a booking code, a serial number, an address, on the radio.
+- titlu: With someone who doesn't know it
+  text: 'Use familiar names: A for Anna, B for Bob, C for Charlie.'
+greseli:
+- Making up words that sound alike, such as “sea” and “tea”.
+- Speaking fast. Leave a pause after every three letters.
+intrebari:
+- i: Why is it spelled Alfa and Juliett?
+  r: So that people who don't speak English pronounce them correctly too.
+- i: What does it have to do with Morse code?
+  r: Nothing. Morse sends letters as short and long sounds, this one as words.
+planb: Can't remember the word? Any clear, familiar word is better than the letter alone.
+imagine:
+  alt: Chart of the international phonetic alphabet, from A, Alfa, to Z, Zulu.
+  text: The international phonetic alphabet. You can print it and stick it next to the phone.

@@ -1,0 +1,38 @@
+baza: c53974e20c
+rezumat: Half of the Moon is always lit. Each evening we see a different part of that half, and the cycle takes 29.5 days.
+timp: 15 minutes, then a minute an evening
+pericole:
+- During a solar eclipse, never look straight at the Sun without special eclipse glasses. A lunar eclipse is safe to watch.
+materiale:
+- A small ball or an orange, a lamp, a dark room
+pasi:
+- titlu: Do the experiment
+  text: The lamp is the Sun, your head is the Earth, the ball is the Moon. Hold it at arm's length and turn on the spot. You see all the phases.
+- titlu: New Moon
+  text: It is between us and the Sun. You can't see it.
+- titlu: Waxing
+  text: It appears in the evening, in the west, lit on the right, like a letter D.
+- titlu: First quarter
+  text: The right half, after about 7 days. It rises at midday and sets around midnight.
+- titlu: Full Moon
+  text: It rises as the Sun sets and stays up all night.
+- titlu: Waning
+  text: The left side stays lit, like a letter C.
+- titlu: Last quarter
+  text: The left half. It rises around midnight and is visible in the morning.
+- titlu: Remember C and D
+  text: In the northern hemisphere, D is growing and C is shrinking. South of the equator it is the other way round.
+- titlu: Use it
+  text: A full Moon for a night walk, a new Moon for stars.
+greseli:
+- Believing that the Earth's shadow makes the phases. The shadow only makes lunar eclipses.
+- Believing that the Moon is visible only at night. Half the time it is up during the day.
+intrebari:
+- i: Why isn't there an eclipse at every full Moon?
+  r: The Moon's path is slightly tilted, and it usually passes above or below the Earth's shadow.
+- i: Why do we always see the same side?
+  r: The Moon turns on its axis in exactly the time it takes to go round us.
+planb: Cloudy for days? NASA's website shows the phase for any day of the year.
+imagine:
+  alt: The eight phases of the Moon, in order, as seen from Romania.
+  text: The phases, in order, as seen from Romania and the rest of the northern hemisphere.

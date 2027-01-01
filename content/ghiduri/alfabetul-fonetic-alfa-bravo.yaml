@@ -1,0 +1,40 @@
+rezumat: Câte un cuvânt pentru fiecare literă, ca să fii înțeles la telefon sau la stație, oricât de prost s-ar auzi.
+timp: o oră
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+materiale:
+- Tabelul de mai jos, printat
+pasi:
+- titlu: Înțelege ideea
+  text: B, D, P și T sună aproape la fel. „Bravo”, „Delta”, „Papa” și „Tango” nu se confundă.
+- titlu: A-G
+  text: Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf.
+- titlu: H-N
+  text: Hotel, India, Juliett, Kilo, Lima, Mike, November.
+- titlu: O-U
+  text: Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform.
+- titlu: V-Z
+  text: Victor, Whiskey, X-ray, Yankee, Zulu.
+- titlu: Cifrele, una câte una
+  text: Spui „unu, cinci”, nu „cincisprezece”. La telefon, 15 și 50 se confundă ușor.
+- titlu: Exersează
+  text: Silabisește-ți numele, apoi numerele de înmatriculare de pe stradă.
+- titlu: Folosește-l
+  text: La codul unei rezervări, la seria unui aparat, la o adresă, la stația radio.
+- titlu: Cu cine nu-l știe
+  text: 'Folosește nume cunoscute: A de la Ana, B de la Barbu, C de la Constantin.'
+greseli:
+- Inventezi cuvinte care seamănă între ele, ca „mare” și „tare”.
+- Vorbești repede. Lasă o pauză după fiecare trei litere.
+intrebari:
+- i: De ce se scrie Alfa și Juliett?
+  r: Ca să fie citite corect și de cei care nu vorbesc engleza.
+- i: Ce legătură are cu codul Morse?
+  r: Niciuna. Morse trimite litere prin sunete scurte și lungi, acesta prin cuvinte.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: Nu-ți amintești cuvântul? Orice cuvânt clar și cunoscut e mai bun decât litera singură.
+imagine:
+  fisier: limbaje/fonetic.svg
+  alt: Tabel cu alfabetul fonetic internațional, de la A, Alfa, la Z, Zulu.
+  text: Alfabetul fonetic internațional. Îl poți printa și lipi lângă telefon.

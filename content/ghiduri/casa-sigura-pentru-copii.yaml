@@ -1,0 +1,56 @@
+rezumat: 'Te așezi în genunchi și te uiți la casă de la înălțimea lui. Începi cu ce poate ucide: apă, geamuri, mobilă, baterii.'
+timp: o jumătate de zi
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Nicio protecție nu ține locul unui adult. Un copil se poate îneca în câțiva centimetri de apă, fără zgomot.
+- Bateriile rotunde înghițite ard interiorul în două ore. Sună imediat la 112, chiar dacă pare bine.
+materiale:
+- Colțare și benzi pentru prins mobila de perete
+- Opritoare de geam, porți pentru scări, încuietori de dulap
+- Detector de fum și de monoxid de carbon
+pasi:
+- titlu: Prinde mobila de perete
+  text: Comode, biblioteci, televizor, aragaz. Un copil care se cațără le poate răsturna peste el.
+- titlu: Blochează geamurile
+  text: Deschidere de cel mult 10 cm și niciun scaun sau pat sub ele. Plasa de țânțari nu oprește un copil.
+- titlu: Apa
+  text: Nu-l lăsa singur în cadă nicio clipă. Golește găleata și piscina gonflabilă imediat. Pune boilerul la cel mult 49 de grade.
+- titlu: Otrăvuri
+  text: 'Medicamente, detergenți, capsule de rufe: sus și încuiate, în ambalajul lor.'
+- titlu: Bateriile rotunde
+  text: Lipește capacul la telecomenzi, jucării și cântare, dacă nu are șurub. Ține rezervele încuiate.
+- titlu: Șnururile
+  text: Taie buclele de la jaluzele sau schimbă-le cu unele fără șnur. Patul stă departe de ele.
+- titlu: Bucătăria
+  text: Mânerele oalelor spre perete, ochiurile din spate, cafeaua fierbinte departe de margine.
+- titlu: Curentul
+  text: Prize cu protecție și tablou cu diferențial. Scoate încărcătoarele din priză.
+- titlu: Scările
+  text: Poartă prinsă în perete sus, nu doar sprijinită.
+- titlu: Repetă la câteva luni
+  text: Crește, ajunge mai sus și deschide ce ieri nu putea.
+greseli:
+- Te bazezi pe „știe că nu are voie”. La 2 ani uită într-o secundă.
+- Pui medicamentele în geantă, pe hol.
+- Blochezi toate geamurile fără cheie la îndemână. În caz de incendiu trebuie să poți ieși.
+intrebari:
+- i: Trebuie și detector de monoxid?
+  r: Da, dacă ai sobă, centrală, aragaz sau garaj lipit de casă.
+- i: Până la ce vârstă?
+  r: Cele mai multe accidente de acest fel sunt sub 5 ani, dar medicamentele și geamurile rămân o grijă și după.
+surse:
+- nume: CPSC – Casa sigură pentru copii
+  url: https://www.cpsc.gov/Safety-Education/Safety-Guides/Kids-and-Babies/Childproofing-Your-Home
+  limba: en
+- nume: HealthyChildren – Siguranța acasă
+  url: https://www.healthychildren.org/English/safety-prevention/at-home/pages/Home-Safety-Heres-How.aspx
+  limba: en
+- nume: Seattle Children’s – Listă de verificat în casă
+  url: https://www.seattlechildrens.org/health-safety/injury-prevention/home-checklist/
+  limba: en
+- nume: AAA – Cum faci casa sigură
+  url: https://mwg.aaa.com/via/house-home/how-childproof-home
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: 'Ești în vizită la bunici? Verifică măcar patru lucruri: medicamente, geamuri, apă și baterii rotunde.'

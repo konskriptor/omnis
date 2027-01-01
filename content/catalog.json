@@ -179,6 +179,48 @@
    "nume": "Metal și sudură",
    "icon": "scanteie",
    "descriere": "Lipit, sudat, cuțit și topor."
+  },
+  {
+   "slug": "animale-de-companie",
+   "nume": "Animale de companie",
+   "icon": "laba",
+   "descriere": "Câini, pisici și prim ajutor pentru ele."
+  },
+  {
+   "slug": "reciclare",
+   "nume": "Reciclare",
+   "icon": "reciclare",
+   "descriere": "Sortat, colectat și refolosit."
+  },
+  {
+   "slug": "meserii",
+   "nume": "Meserii",
+   "icon": "casca",
+   "descriere": "Ce fac și cum le înveți."
+  },
+  {
+   "slug": "limbaje",
+   "nume": "Limbaje și coduri",
+   "icon": "maini",
+   "descriere": "Braille, semne, alfabet fonetic."
+  },
+  {
+   "slug": "copii",
+   "nume": "Copii",
+   "icon": "copil",
+   "descriere": "Siguranță, joacă și responsabilități."
+  },
+  {
+   "slug": "inginerie",
+   "nume": "Inginerie",
+   "icon": "roata",
+   "descriere": "Poduri, pârghii, motoare."
+  },
+  {
+   "slug": "astronomie",
+   "nume": "Astronomie",
+   "icon": "telescop",
+   "descriere": "Constelații, Lună, telescop."
   }
  ],
  "ghiduri": [
@@ -1517,6 +1559,153 @@
    "dificultate": "Ușor",
    "risc": "Scăzut",
    "lansare": false
+  },
+  {
+   "slug": "primele-zile-cu-un-caine",
+   "titlu": "Primele zile cu un câine",
+   "categorie": "animale-de-companie",
+   "dificultate": "Ușor",
+   "risc": "Mediu"
+  },
+  {
+   "slug": "primele-zile-cu-o-pisica",
+   "titlu": "Primele zile cu o pisică",
+   "categorie": "animale-de-companie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "prim-ajutor-pentru-caini-si-pisici",
+   "titlu": "Prim ajutor pentru câini și pisici, până la veterinar",
+   "categorie": "animale-de-companie",
+   "dificultate": "Mediu",
+   "risc": "Ridicat"
+  },
+  {
+   "slug": "cum-sortezi-corect-gunoiul",
+   "titlu": "Cum sortezi corect gunoiul",
+   "categorie": "reciclare",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "ce-faci-cu-bateriile-uleiul-si-electronicele",
+   "titlu": "Ce faci cu bateriile, uleiul și electronicele vechi",
+   "categorie": "reciclare",
+   "dificultate": "Ușor",
+   "risc": "Mediu"
+  },
+  {
+   "slug": "mobila-din-paleti",
+   "titlu": "Cum faci o canapea din paleți",
+   "categorie": "reciclare",
+   "dificultate": "Mediu",
+   "risc": "Mediu"
+  },
+  {
+   "slug": "meseria-de-electrician",
+   "titlu": "Ce face un electrician și cum înveți meseria",
+   "categorie": "meserii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "meseria-de-instalator",
+   "titlu": "Ce face un instalator și cum înveți meseria",
+   "categorie": "meserii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "meseria-de-tamplar",
+   "titlu": "Ce face un tâmplar și cum înveți meseria",
+   "categorie": "meserii",
+   "dificultate": "Mediu",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "alfabetul-braille",
+   "titlu": "Alfabetul Braille: cum citești cu degetele",
+   "categorie": "limbaje",
+   "dificultate": "Mediu",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "cum-comunici-cu-o-persoana-surda",
+   "titlu": "Cum comunici cu o persoană surdă și unde înveți primele semne",
+   "categorie": "limbaje",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "alfabetul-fonetic-alfa-bravo",
+   "titlu": "Alfabetul fonetic: Alfa, Bravo, Charlie",
+   "categorie": "limbaje",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "casa-sigura-pentru-copii",
+   "titlu": "Casa sigură pentru copii mici",
+   "categorie": "copii",
+   "dificultate": "Ușor",
+   "risc": "Mediu"
+  },
+  {
+   "slug": "jocuri-fara-ecran",
+   "titlu": "10 jocuri fără ecran, în casă și afară",
+   "categorie": "copii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "ce-poate-face-un-copil-la-fiecare-varsta",
+   "titlu": "Ce poate face un copil singur, la fiecare vârstă",
+   "categorie": "copii",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "cum-sta-in-picioare-un-pod",
+   "titlu": "Cum stă în picioare un pod",
+   "categorie": "inginerie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "parghii-si-scripeti",
+   "titlu": "Pârghii și scripeți: cum ridici mult cu puțină forță",
+   "categorie": "inginerie",
+   "dificultate": "Ușor",
+   "risc": "Mediu"
+  },
+  {
+   "slug": "cum-functioneaza-un-motor",
+   "titlu": "Cum funcționează un motor de mașină",
+   "categorie": "inginerie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "constelatiile-fiecarui-anotimp",
+   "titlu": "Constelațiile fiecărui anotimp",
+   "categorie": "astronomie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "fazele-lunii",
+   "titlu": "Fazele Lunii: cum le recunoști și de ce apar",
+   "categorie": "astronomie",
+   "dificultate": "Ușor",
+   "risc": "Scăzut"
+  },
+  {
+   "slug": "primul-telescop",
+   "titlu": "Cum alegi primul telescop",
+   "categorie": "astronomie",
+   "dificultate": "Ușor",
+   "risc": "Mediu"
   }
  ]
 }

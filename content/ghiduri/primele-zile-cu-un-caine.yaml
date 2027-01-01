@@ -1,0 +1,52 @@
+rezumat: Liniște, program fix și un loc al lui. Prietenii și plimbările lungi vin după ce se obișnuiește.
+timp: prima săptămână
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Nu lăsa niciodată un copil mic singur cu câinele, oricât de blând pare.
+- 'Sunt otravă pentru câine: ciocolata, strugurii și stafidele, ceapa, usturoiul și guma cu xilitol.'
+- Nu-l deranja când mănâncă, doarme sau roade ceva. Învață-i și pe copii.
+materiale:
+- Zgardă sau ham, lesă, medalion cu telefonul tău
+- Boluri, hrana pe care o mânca deja, pungi pentru plimbare
+- Pat sau pătură, ceva de ros
+pasi:
+- titlu: Pregătește casa
+  text: Strânge cabluri, medicamente, detergenți și lucruri mici. Alege-i un colț liniștit, ferit de trecere.
+- titlu: Adu-l direct acasă
+  text: Fără opriri și fără petrecere de bun venit. În mașină stă legat sau în cușcă.
+- titlu: Arată-i curtea sau locul de plimbare
+  text: Întâi acolo unde își face nevoile, în lesă. Laudă-l imediat ce a reușit.
+- titlu: Lasă-l să miroasă
+  text: Casa pe rând, cameră cu cameră. Nu-l lua în brațe cu forța. Vine el.
+- titlu: Pune un program
+  text: Masă, plimbare și somn la aceleași ore. Puiul iese după somn, după masă și după joacă.
+- titlu: Păstrează hrana veche
+  text: Dacă vrei s-o schimbi, amestec-o treptat cu cea nouă, cam o săptămână.
+- titlu: Stai aproape noaptea
+  text: În primele nopți poate plânge. Pune-i patul unde te aude.
+- titlu: Mergi la veterinar
+  text: În prima săptămână. Întreabă de vaccinuri, deparazitare, microcip și sterilizare.
+- titlu: Învață-l cu recompense
+  text: Bucățele mici și laudă, câteva minute pe zi. Pedeapsa îl învață doar frica.
+greseli:
+- Inviți toți prietenii în prima zi.
+- Îi dai drumul din lesă înainte să vină sigur la chemare.
+- Îl cerți pentru o baltă găsită mai târziu. Nu mai știe de ce.
+intrebari:
+- i: Cât durează să se obișnuiască?
+  r: De la câteva zile la câteva luni. Un câine adoptat adult are adesea nevoie de mai mult timp.
+- i: Când iese puiul la plimbare?
+  r: Veterinarul îți spune, după schema de vaccinare.
+surse:
+- nume: Battersea – Cum se obișnuiește câinele cu casa
+  url: https://www.battersea.org.uk/pet-advice/dog-advice/how-settle-your-new-puppy-or-dog
+  limba: en
+- nume: Dogs Trust – Cum îl ajuți pe cățel să se acomodeze
+  url: https://www.dogstrust.org.uk/dog-advice/puppy/new-home
+  limba: en
+- nume: PDSA – Prima zi și prima noapte cu un cățel
+  url: https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/first-day-and-night-with-puppy
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Mârâie, nu mănâncă deloc sau stă ascuns zile la rând? Lasă-i spațiu și întreabă veterinarul sau un dresor care lucrează cu recompense.

@@ -1,0 +1,40 @@
+rezumat: 'Nu primești forță gratis: tragi mai ușor, dar pe o distanță mai lungă. Regula e aceeași la rangă, foarfecă și macara.'
+timp: 30 de minute
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Nu sta și nu băga mâna sub ceva ridicat. Pune întâi lemne dedesubt.
+- Scripetele de casă nu e pentru oameni. Verifică sarcina scrisă pe el, pe frânghie și pe cârlig.
+materiale:
+- O scândură de un metru, un lemn rotund
+- O găleată, doi scripeți, 5 metri de frânghie
+pasi:
+- titlu: Fă o pârghie
+  text: Scândura peste lemnul rotund. Greutatea la un capăt, mâna la celălalt.
+- titlu: Mută punctul de sprijin
+  text: Cu cât e mai aproape de greutate, cu atât ridici mai ușor.
+- titlu: Calculează
+  text: Forța ta × brațul tău = greutatea × brațul ei. Cu 90 cm la tine și 10 cm la greutate, 10 kg ridică 90 kg.
+- titlu: Vezi prețul
+  text: Tu cobori mâna 90 cm, greutatea urcă doar 10 cm.
+- titlu: Recunoaște-le
+  text: Ranga, roaba, foarfeca, desfăcătorul de capace, cheia lungă.
+- titlu: Un scripete fix
+  text: Prins sus. Nu scade forța, dar tragi în jos, cu greutatea corpului.
+- titlu: Un scripete mobil
+  text: Prins de găleată. Greutatea atârnă de două fire, deci tragi cu jumătate din forță.
+- titlu: Pune-le împreună
+  text: Unul sus, unul jos. Tragi 2 metri de frânghie ca să urce găleata un metru.
+- titlu: Adaugă pierderile
+  text: Frecarea mănâncă o parte. În practică tragi puțin mai mult decât spune calculul.
+greseli:
+- Prelungești o cheie cu o țeavă. Calculul e bun, dar cheia poate crăpa.
+- Legi scripetele de o țeavă sau de un tavan fals. Cere un punct care ține sigur.
+intrebari:
+- i: Câți scripeți pot pune?
+  r: Cu fiecare tragi mai ușor, dar mai multă frânghie și cu mai multă frecare. Peste 4-5 nu prea mai câștigi.
+- i: Roata dințată e tot așa?
+  r: Da. Viteza mică a bicicletei e mai ușoară, dar dai mai mult din pedale.
+surse:
+- nume: Text scris din cunoștințe generale, încă neverificat după o sursă
+planb: N-ai scripeți? Trece frânghia peste o bară netedă. Merge ca un scripete fix, cu mai multă frecare.

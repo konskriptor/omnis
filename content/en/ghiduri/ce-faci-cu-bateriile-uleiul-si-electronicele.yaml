@@ -1,0 +1,39 @@
+baza: fc8fb223c5
+rezumat: Collect them separately and take them to a shop or the collection centre. Not in the bin and not down the sink.
+timp: one box at home and one trip a month
+pericole:
+- Lithium batteries can catch fire if they are knocked or their ends touch. Put sticky tape over the contacts.
+- Don't charge or pierce a swollen battery, or keep it in the house. Put it outside, away from anything that burns, and take it to a collection point soon.
+- Keep button batteries away from children. If swallowed, they burn the inside within two hours. Call 112 at once.
+materiale:
+- A plastic or cardboard box for batteries, sticky tape
+- A jar or container with a lid for oil
+pasi:
+- titlu: Collect the batteries
+  text: In a dry box, with the contacts covered. Not in a metal tin.
+- titlu: Take them to a shop
+  text: Many shops that sell batteries and electronics have a collection box at the entrance.
+- titlu: Let the oil cool
+  text: Then pour it through a funnel into the container and close the lid.
+- titlu: Take the oil to a collection point
+  text: Some large shops, petrol stations and town halls accept it. Ask first.
+- titlu: Separate engine oil
+  text: Don't mix it with cooking oil. It goes to a licensed collector or a garage.
+- titlu: Hand in old appliances
+  text: At the town's collection centre, or at the shop when you buy a new one.
+- titlu: Wipe your data
+  text: 'On phones and computers: back up, sign out of your accounts, then reset from the settings.'
+- titlu: Light bulbs
+  text: Energy-saving bulbs and fluorescent tubes contain mercury. Hand them in unbroken. LED bulbs go with electronics too.
+- titlu: Expired medicines
+  text: Ask the pharmacy or the town hall. Don't flush them down the toilet.
+greseli:
+- Pouring oil down the sink. It sets in the pipe and blocks it.
+- Opening a television or a microwave for parts. They have components that give a shock even when unplugged.
+- Leaving the fridge next to the bins. The gas in it must be removed by a company.
+intrebari:
+- i: The appliance still works.
+  r: Donate it or sell it. Reuse is better than recycling.
+- i: What do I do with a car battery?
+  r: Hand it in at the shop when you buy a new one.
+planb: No centre nearby? Call the town hall and ask when the next collection campaign is. Many pick up large appliances from your gate.

@@ -1,0 +1,40 @@
+baza: ac7bd5c77a
+rezumat: Call the vet, stop what is still doing harm and get there fast. Don't treat at home what you don't know.
+timp: the first minutes
+pericole:
+- A frightened or injured animal may bite, even your own. Approach slowly, from the side.
+- Don't make it vomit unless the vet tells you to. Some substances burn a second time on the way up.
+- Don't give human medicines. Paracetamol and ibuprofen can be fatal.
+materiale:
+- The numbers of your vet and of a practice open at night, in your phone
+- Dressings, bandage, a clean towel
+- Lead, muzzle, carrier, blanket
+pasi:
+- titlu: Think of yourself first
+  text: Cars, electricity, another dog. Don't walk into danger to get it out.
+- titlu: Call the vet
+  text: Say which animal it is, its weight, what happened and when. Ask what to do until you arrive.
+- titlu: Bleeding
+  text: Press with a dressing, without lifting it to check. If it soaks through, put another on top.
+- titlu: Poison
+  text: 'Take away whatever is left and wipe its fur. Take the packaging with you or photograph it. Don''t wait for symptoms: they can appear hours or days later.'
+- titlu: Overheating
+  text: It pants hard, drools, staggers. Move it to the shade, wet it with cool water, not ice, fan it and leave for the vet.
+- titlu: Choking
+  text: It paws at its mouth and can't breathe. If you can see the object and grasp it without pushing it in, take it out. Otherwise, go at once.
+- titlu: Seizures
+  text: Don't hold it and don't put anything in its mouth. Move the furniture away, dim the light, note how long it lasts and call.
+- titlu: Possible fracture
+  text: Don't straighten it and don't splint it. Lift the animal on a board or a stretched blanket.
+- titlu: Transport
+  text: Keep it warm and calm. Use a muzzle only if it breathes well and isn't vomiting.
+greseli:
+- Waiting until morning with a swollen, hard belly. In a dog this can be an emergency of a few hours.
+- Giving milk or oil “against the poison”. It can make things worse.
+- Leaving it in the car in summer, even with the window open a crack.
+intrebari:
+- i: What are the most common dangerous foods?
+  r: Chocolate, grapes, onion, xylitol, rat poison, antifreeze and, for cats, lilies.
+- i: What temperature is normal?
+  r: About 37.5-39 degrees, for both dogs and cats.
+planb: No practice nearby answers? Look for a 24-hour veterinary clinic in the nearest large town and call before you set off.

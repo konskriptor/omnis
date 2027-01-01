@@ -1,0 +1,53 @@
+rezumat: Galben, albastru, verde și maro. Golești, clătești scurt, turtești, iar sticlele cu garanție le duci la magazin.
+timp: 30 de minute ca să-ți faci locul, apoi un minut pe zi
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Sticla spartă și lamele se pun învelite și etichetate, ca să nu se taie cine golește pubela.
+- Bateriile, medicamentele și becurile cu mercur nu merg în nicio pubelă de acasă.
+materiale:
+- 3-4 cutii sau pungi, cu etichete
+pasi:
+- titlu: Întreabă la tine
+  text: Regulile se schimbă de la un oraș la altul. În unele locuri, hârtia, plasticul și metalul merg împreună în pubela galbenă. Uită-te pe site-ul primăriei sau al firmei de salubritate.
+- titlu: Galben
+  text: 'Plastic și metal: flacoane, folii curate, doze, conserve. Golește-le și clătește-le scurt.'
+- titlu: Albastru
+  text: Hârtie și carton, uscate. Desfă cutiile. Hârtia plină de grăsime nu se reciclează.
+- titlu: Verde
+  text: Sticle și borcane goale, fără capac. Geamurile, oglinzile, ceramica și paharele nu merg aici.
+- titlu: Maro sau compost
+  text: Coji, zaț de cafea, resturi de plante. Dacă ai curte, fă compost.
+- titlu: Negru sau gri
+  text: 'Ce rămâne: scutece, șervețele folosite, ambalaje murdare.'
+- titlu: Ambalaje cu garanție
+  text: Cele cu sigla „Ambalaj cu garanție”, de la 0,1 la 3 litri. Le duci la magazin goale, neturtite, cu eticheta citibilă, și primești înapoi 0,50 lei de bucată.
+- titlu: Pune locul la îndemână
+  text: Dacă pubelele stau lângă coșul din bucătărie, toată casa le folosește.
+greseli:
+- Pui reciclabilele într-un sac menajer legat. La sortare poate fi aruncat cu totul.
+- Turtești o sticlă cu garanție. Aparatul n-o mai acceptă.
+- Lași canapeaua lângă tomberon. Pentru lucruri mari suni la firma de salubritate.
+intrebari:
+- i: Spăl ambalajele bine?
+  r: Nu. Ajunge să fie goale și clătite scurt, cu apă rămasă de la vase.
+- i: Bidonul de 5 litri are garanție?
+  r: Nu. Merge la galben.
+surse:
+- nume: Ministerul Mediului – Ghid pentru populație (PDF)
+  url: https://mmediu.ro/app/webroot/uploads/files/09_Ghid%20PPCA_populatie_final.pdf
+  limba: ro
+- nume: Europa Liberă – Culorile pubelelor
+  url: https://romania.europalibera.org/a/32617889.html
+  limba: ro
+- nume: Cotidianul – Ce ambalaje au garanție
+  url: https://www.cotidianul.ro/ce-trebuie-sa-stie-romanii-despre-sgr/
+  limba: ro
+- nume: Euronews – Cum returnezi ambalajele (articol susținut de RetuRO)
+  url: https://www.euronews.ro/articole/trei-pasi-simpli-pentru-o-returnare-corecta-si-rapida-a-ambalajelor-cu-garantie
+  limba: ro
+- nume: Gândul – Bidoanele de 5 litri
+  url: https://www.gandul.ro/?p=20871779
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: 'N-ai loc de patru coșuri? Fă două: uscat și curat într-unul, restul în altul, și alegi la pubelă.'

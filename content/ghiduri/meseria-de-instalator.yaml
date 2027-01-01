@@ -1,0 +1,47 @@
+rezumat: Apă, canalizare, încălzire. E căutat tot anul. Pentru gaz ai nevoie de autorizare separată.
+timp: școală 3 ani sau un curs de câteva luni, apoi practică
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Ghidul descrie meseria, nu te califică. La instalația de gaz lucrează doar firme și oameni autorizați.
+materiale:
+- Clește papagal, chei reglabile, tăietor de țeavă, nivelă
+- Aparat de lipit țeavă, pompă de probă, lanternă
+- Genunchiere, mănuși, ochelari
+pasi:
+- titlu: Vezi dacă ți se potrivește
+  text: Lucrezi în spații strâmte, ude și uneori murdare. Îți place să cauți cauza, nu doar să schimbi piesa.
+- titlu: Înțelege ziua de lucru
+  text: Un apel pentru o scurgere, o baie nouă de montat, o probă de presiune, o centrală de întreținut.
+- titlu: După clasa a VIII-a
+  text: Școală profesională sau dual, la „instalator instalații tehnico-sanitare și de gaze”. Întreabă la inspectoratul școlar ce locuri sunt.
+- titlu: Ca adult
+  text: Curs de calificare la un centru autorizat. Agenția pentru ocuparea forței de muncă are și cursuri gratuite, mai ales pentru șomeri.
+- titlu: Învață materialele
+  text: Cupru, PPR, pexal, PVC. Fiecare are îmbinarea, sculele și greșelile lui.
+- titlu: Lucrează pe lângă cineva
+  text: Înveți pante, aerisiri și unde se ascund țevile. Nu scrie totul în carte.
+- titlu: Pentru gaz, autorizează-te
+  text: Examenul e la ANRE. Până atunci nu atingi instalația, nici la prieteni.
+- titlu: Alege o direcție
+  text: Băi, centrale și pompe de căldură, piscine, instalații industriale.
+greseli:
+- Închizi peretele fără probă de presiune.
+- Pui scurgerea fără pantă. Se înfundă în câteva luni.
+intrebari:
+- i: E o meserie doar pentru bărbați?
+  r: Nu. Contează priceperea, iar sculele moderne au ușurat mult munca.
+- i: Cât durează până lucrez singur?
+  r: De obicei câțiva ani de practică, chiar dacă diploma vine mai repede.
+surse:
+- nume: Adevărul – Tarifele de autorizare, decembrie 2026
+  url: https://adevarul.ro/economie/electricienii-si-instalatorii-de-gaze-ar-putea-2580743.html
+  limba: ro
+- nume: ISJ Mureș – Învățământ profesional și dual 2025-2026 (PDF)
+  url: https://www.edums.ro/2024-2025/Brosura-%20inv%20profesional_dual-2025-2026.pdf
+  limba: ro
+- nume: ANOFM – Raport despre cursurile de calificare (PDF)
+  url: https://www.anofm.ro/upload2/ANOFM/28444/Raport_formare_decembrie_2023.pdf
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Vrei să încerci înainte? Ghidurile noastre pentru robinet, furtun de duș și chiuvetă înfundată sunt primii pași adevărați.

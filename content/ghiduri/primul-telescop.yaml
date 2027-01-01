@@ -1,0 +1,53 @@
+rezumat: Contează diametrul și cât de stabil stă, nu „mărirea de 500 de ori”. Mulți ar trebui să înceapă cu un binoclu.
+timp: o seară de citit, apoi răbdare
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Nu te uita niciodată la Soare prin telescop, binoclu sau căutător. Orbești într-o clipă și nu doare.
+- Aruncă filtrele de Soare care se înșurubează în ocular. Se pot crăpa.
+- Nu lăsa telescopul singur la soare. Poate aprinde ceva, iar un copil poate privi prin el.
+materiale:
+- Hartă a cerului sau o aplicație, scaun, haine groase
+pasi:
+- titlu: Învață întâi cerul
+  text: Câteva luni cu ochiul liber și cu harta. Altfel nu știi unde să-l îndrepți.
+- titlu: Încearcă un binoclu
+  text: 7×50 sau 10×50. Vezi craterele Lunii, lunile lui Jupiter și roiuri de stele, și îl folosești și la munte.
+- titlu: Privește prin telescopul altuia
+  text: La un astroclub, observator sau planetariu. Afli repede ce îți place.
+- titlu: Uită-te la diametru
+  text: Cel puțin 70 mm la cele cu lentile. La cele cu oglindă, 114-150 mm sunt un început foarte bun.
+- titlu: Alege montura
+  text: Dobson, așezată jos, e simplă și stabilă. Un trepied subțire tremură la fiecare atingere.
+- titlu: Ignoră mărirea de pe cutie
+  text: Mărirea utilă e cam de două ori diametrul în milimetri. La 70 mm, peste 140 de ori vezi doar o pată mai mare.
+- titlu: Două oculare ajung
+  text: Unul de 25 mm pentru căutat, unul de 10 mm pentru detalii.
+- titlu: Cumpără de la un magazin de astronomie
+  text: Nu din raionul de jucării. La mâna a doua, verifică oglinda, focalizarea și stabilitatea.
+- titlu: Prima noapte
+  text: Scoate-l afară cu 30 de minute înainte, ca să se răcească. Începe cu Luna, la primul pătrar.
+greseli:
+- Te aștepți la poze ca de la Hubble. Nebuloasele se văd ca niște pete gri, dar inelele lui Saturn sunt adevărate.
+- Îl iei prea mare. Cel mai bun e cel pe care îl scoți des.
+- Privești prin geam. Imaginea se strică.
+intrebari:
+- i: Pot face poze cu telefonul?
+  r: Da, la Lună, cu un suport care prinde telefonul de ocular.
+- i: E bun pentru un copil?
+  r: Da, dacă îl folosiți împreună. Alege unul pe care îl poate mișca singur.
+surse:
+- nume: Sky & Telescope – Cum alegi un telescop
+  url: https://skyandtelescope.org/astronomy-resources/how-to-choose-a-telescope/
+  limba: en
+- nume: NASA Night Sky Network – Primul telescop
+  url: https://nightsky.jpl.nasa.gov/news/321/
+  limba: en
+- nume: EarthSky – Citește înainte să cumperi
+  url: https://earthsky.org/astronomy-essentials/how-to-choose-1st-telescope-binoculars/
+  limba: en
+- nume: Space.com – Soarele și telescopul
+  url: https://space.com/7593-telescope-buying-guide-part-3-telescope.html
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Buget mic? Un binoclu bun de 10×50, sprijinit de un gard sau de un trepied, bate un telescop ieftin.

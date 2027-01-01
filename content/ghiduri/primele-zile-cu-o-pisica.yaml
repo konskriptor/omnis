@@ -1,0 +1,53 @@
+rezumat: O singură cameră la început, cu tot ce-i trebuie, și răbdare. Pisica vine la tine când e gata.
+timp: 2-3 zile într-o cameră, apoi restul casei
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Crinii sunt foarte toxici pentru pisici, inclusiv apa din vază și polenul. Scoate-i din casă.
+- Pune plase solide la geamuri și la balcon. O pisică poate cădea și de la etaj.
+- Nu-i da niciodată medicamente de om. Paracetamolul o poate omorî.
+materiale:
+- Litieră și nisipul cu care e obișnuită
+- Boluri separate pentru apă și mâncare
+- Cutie de carton sau alt ascunziș, sisal de zgâriat
+- Cușcă de transport
+pasi:
+- titlu: Alege camera
+  text: Liniștită, cu ușa închisă și fără locuri în care să rămână blocată.
+- titlu: Așază lucrurile
+  text: Mâncarea, apa și litiera cât mai departe una de alta. Litiera stă într-un loc retras.
+- titlu: Deschide cușca și așteaptă
+  text: Pune-o jos, deschide ușa și ieși sau stai liniștit. Nu o scoate cu mâna.
+- titlu: Păstrează hrana veche
+  text: Schimbarea bruscă îi poate strica burta.
+- titlu: Stai cu ea
+  text: Jos, vorbind încet, fără să o fixezi cu privirea. Las-o să miroasă mâna.
+- titlu: Joacă-te
+  text: Cu o undiță de jucărie, nu cu mâna. Altfel învață să zgârie mâini.
+- titlu: Deschide casa pe rând
+  text: După ce mănâncă, folosește litiera și vine la tine, lasă-i încă o cameră.
+- titlu: Mergi la veterinar
+  text: Vaccinuri, deparazitare, microcip și sterilizare.
+- titlu: Prezintă-i încet celelalte animale
+  text: Întâi schimbi păturile între ele, ca să-și cunoască mirosul. Apoi se văd scurt, sub ochii tăi.
+greseli:
+- O scoți din ascunziș ca s-o mângâi.
+- Pui litiera lângă mâncare.
+- O lași afară din prima săptămână. Nu știe încă unde e acasă.
+intrebari:
+- i: Stă ascunsă. E normal?
+  r: Da, în primele zile. Contează să mănânce și să folosească litiera, chiar și noaptea.
+- i: Câte litiere îmi trebuie?
+  r: Una de fiecare pisică și încă una în plus.
+surse:
+- nume: Cats Protection – Aduci o pisică acasă
+  url: https://www.cats.org.uk/bringing-a-cat-home
+  limba: en
+- nume: SPCA Noua Zeelandă – Pisica nouă acasă
+  url: https://www.spca.nz/advice-and-welfare/article/bringing-your-new-cat-home?cat=pets
+  limba: en
+- nume: Battersea – Camera în care se acomodează pisica
+  url: https://www.battersea.org.uk/pet-advice/cat-advice/settling-your-cat-new-home
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Nu mănâncă deloc o zi întreagă sau stă în litieră fără să poată urina? Mergi la veterinar în aceeași zi.

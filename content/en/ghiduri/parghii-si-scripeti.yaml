@@ -1,0 +1,37 @@
+baza: 70176b7ba3
+rezumat: 'You don''t get force for free: you pull more easily, but over a longer distance. The rule is the same for a crowbar, scissors and a crane.'
+timp: 30 minutes
+pericole:
+- Don't stand or put your hand under anything raised. Put wooden blocks underneath first.
+- A household pulley is not for people. Check the load written on it, on the rope and on the hook.
+materiale:
+- A one-metre board, a round piece of wood
+- A bucket, two pulleys, 5 metres of rope
+pasi:
+- titlu: Make a lever
+  text: The board over the round wood. The weight at one end, your hand at the other.
+- titlu: Move the pivot
+  text: The closer it is to the weight, the more easily you lift.
+- titlu: Calculate
+  text: Your force × your arm = the weight × its arm. With 90 cm on your side and 10 cm on the weight's side, 10 kg lifts 90 kg.
+- titlu: See the price
+  text: You lower your hand 90 cm, the weight rises only 10 cm.
+- titlu: Recognise them
+  text: The crowbar, the wheelbarrow, scissors, the bottle opener, a long spanner.
+- titlu: A fixed pulley
+  text: Attached above. It doesn't reduce the force, but you pull down, using your body weight.
+- titlu: A moving pulley
+  text: Attached to the bucket. The weight hangs from two strands, so you pull with half the force.
+- titlu: Put them together
+  text: One above, one below. You pull 2 metres of rope to raise the bucket one metre.
+- titlu: Add the losses
+  text: Friction takes its share. In practice you pull a little more than the calculation says.
+greseli:
+- Extending a spanner with a pipe. The calculation is right, but the spanner can crack.
+- Tying the pulley to a pipe or a suspended ceiling. Look for a point that holds for certain.
+intrebari:
+- i: How many pulleys can I use?
+  r: With each one you pull more easily, but more rope and with more friction. Beyond 4-5 you gain little.
+- i: Is a gear wheel the same?
+  r: Yes. A bicycle's low gear is easier, but you pedal more.
+planb: No pulleys? Pass the rope over a smooth bar. It works like a fixed pulley, with more friction.

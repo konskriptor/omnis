@@ -662,5 +662,89 @@
  "mestesuguri-romanesti-pe-cale-de-disparitie": {
   "slug": "vanishing-romanian-crafts",
   "titlu": "Vanishing Romanian crafts"
+ },
+ "primele-zile-cu-un-caine": {
+  "slug": "first-days-with-a-dog",
+  "titlu": "The first days with a dog"
+ },
+ "primele-zile-cu-o-pisica": {
+  "slug": "first-days-with-a-cat",
+  "titlu": "The first days with a cat"
+ },
+ "prim-ajutor-pentru-caini-si-pisici": {
+  "slug": "first-aid-for-dogs-and-cats",
+  "titlu": "First aid for dogs and cats, until you reach the vet"
+ },
+ "cum-sortezi-corect-gunoiul": {
+  "slug": "how-to-sort-rubbish",
+  "titlu": "How to sort rubbish correctly in Romania"
+ },
+ "ce-faci-cu-bateriile-uleiul-si-electronicele": {
+  "slug": "what-to-do-with-batteries-oil-and-electronics",
+  "titlu": "What to do with old batteries, oil and electronics"
+ },
+ "mobila-din-paleti": {
+  "slug": "pallet-sofa",
+  "titlu": "How to make a sofa out of pallets"
+ },
+ "meseria-de-electrician": {
+  "slug": "becoming-an-electrician",
+  "titlu": "What an electrician does and how to learn the trade"
+ },
+ "meseria-de-instalator": {
+  "slug": "becoming-a-plumber",
+  "titlu": "What a plumber does and how to learn the trade"
+ },
+ "meseria-de-tamplar": {
+  "slug": "becoming-a-carpenter",
+  "titlu": "What a carpenter does and how to learn the trade"
+ },
+ "alfabetul-braille": {
+  "slug": "the-braille-alphabet",
+  "titlu": "The Braille alphabet: reading with your fingers"
+ },
+ "cum-comunici-cu-o-persoana-surda": {
+  "slug": "communicating-with-a-deaf-person",
+  "titlu": "How to communicate with a deaf person and where to learn your first signs"
+ },
+ "alfabetul-fonetic-alfa-bravo": {
+  "slug": "the-phonetic-alphabet",
+  "titlu": "The phonetic alphabet: Alfa, Bravo, Charlie"
+ },
+ "casa-sigura-pentru-copii": {
+  "slug": "childproofing-your-home",
+  "titlu": "A safe home for small children"
+ },
+ "jocuri-fara-ecran": {
+  "slug": "screen-free-games",
+  "titlu": "10 screen-free games, indoors and outdoors"
+ },
+ "ce-poate-face-un-copil-la-fiecare-varsta": {
+  "slug": "chores-children-can-do-by-age",
+  "titlu": "What a child can do alone at each age"
+ },
+ "cum-sta-in-picioare-un-pod": {
+  "slug": "how-a-bridge-stands-up",
+  "titlu": "How a bridge stands up"
+ },
+ "parghii-si-scripeti": {
+  "slug": "levers-and-pulleys",
+  "titlu": "Levers and pulleys: lifting a lot with little force"
+ },
+ "cum-functioneaza-un-motor": {
+  "slug": "how-a-car-engine-works",
+  "titlu": "How a car engine works"
+ },
+ "constelatiile-fiecarui-anotimp": {
+  "slug": "constellations-by-season",
+  "titlu": "Constellations for every season"
+ },
+ "fazele-lunii": {
+  "slug": "moon-phases",
+  "titlu": "Moon phases: how to recognise them and why they happen"
+ },
+ "primul-telescop": {
+  "slug": "choosing-your-first-telescope",
+  "titlu": "How to choose your first telescope"
  }
 }

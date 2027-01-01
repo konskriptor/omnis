@@ -1,0 +1,37 @@
+baza: 0bba62a5b4
+rezumat: Six dots in a rectangle. Learn the first ten letters, and the others are built from them.
+timp: 15 minutes a day, for a few weeks
+materiale:
+- A thick sheet of paper or thin card
+- A dry ballpoint pen or a blunt needle, a piece of sponge or felt underneath
+pasi:
+- titlu: Learn the cell
+  text: 'Two columns of three dots. Left, from top to bottom: 1, 2, 3. Right: 4, 5, 6.'
+- titlu: The first ten letters
+  text: 'A to J use only the upper dots: 1, 2, 4 and 5. A is 1, B is 1 and 2, C is 1 and 4.'
+- titlu: K to T
+  text: The same ten shapes, with dot 3 added. K is A with dot 3.
+- titlu: U, V, X, Y, Z
+  text: The first five shapes, with dots 3 and 6 added. W is separate, because Louis Braille was French and didn't use it.
+- titlu: Romanian letters
+  text: Ă is 1 and 6, Â is 1, 2 and 6, Î is 1, 4 and 6, Ș is 1, 5 and 6, Ț is 2, 4 and 6.
+- titlu: Numbers
+  text: A number sign, made of dots 3, 4, 5 and 6, then the letters A to J. A becomes 1, J becomes 0.
+- titlu: Write your first word
+  text: Press the dots on the back of the sheet, from right to left and mirrored. Turn the sheet over and read normally.
+- titlu: Read with your finger
+  text: With the tip of your index finger, lightly, from left to right. Don't press and don't rub up and down.
+- titlu: Look for it around you
+  text: On medicine boxes, in lifts, on some banknotes and in stations.
+greseli:
+- Learning only with your eyes. Your fingers need their own practice.
+- Writing without mirroring. It comes out as another word.
+intrebari:
+- i: Is it a language?
+  r: No, it is a script. Each language has its own table, with small differences.
+- i: How long does it take?
+  r: You learn the alphabet by eye in a few days. Fluent reading by touch takes months of practice.
+planb: Nothing to punch with? Glue lentils on card, following the chart. You get a large board that is good for children too.
+imagine:
+  alt: Chart of the Braille letters from A to Z, the Romanian letters and the number sign. Filled dots are the raised ones.
+  text: The filled dots are the raised ones.

@@ -1,0 +1,52 @@
+rezumat: Trage cabluri, montează tablouri și caută defecte. Înveți la școală sau la curs, apoi ucenicie și autorizare ANRE.
+timp: școală 3 ani sau un curs de câteva luni, apoi practică
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Ghidul descrie meseria, nu te califică. Instalația de 230 V o face un electrician autorizat.
+materiale:
+- Ghete cu talpă izolatoare, ochelari, mănuși
+- Șurubelnițe izolate la 1000 V, clește, multimetru CAT III, tester de tensiune
+pasi:
+- titlu: Vezi dacă ți se potrivește
+  text: Ordine, răbdare, puțină matematică, fără frică de înălțime. Lucrezi și în genunchi, și pe scară.
+- titlu: Înțelege ziua de lucru
+  text: Citești schema, oprești curentul, verifici că lipsește, tragi cabluri, legi, măsori, scrii ce ai făcut.
+- titlu: După clasa a VIII-a
+  text: Școală profesională sau învățământ dual, cu practică la o firmă. Întreabă la inspectoratul școlar ce locuri sunt anul acesta.
+- titlu: Ca adult
+  text: Curs de calificare la un centru autorizat. Agenția pentru ocuparea forței de muncă are și cursuri gratuite, mai ales pentru șomeri.
+- titlu: Lucrează pe lângă cineva
+  text: Primii ani contează cel mai mult. Cauți o echipă care îți explică și care oprește mereu curentul.
+- titlu: Dă examenul ANRE
+  text: Autorizația are grade, după studii și experiență. Cu ea ai voie să execuți instalații în numele tău. Condițiile și tarifele se schimbă, deci citește-le pe anre.ro.
+- titlu: Alege o direcție
+  text: Case, industrie, panouri fotovoltaice, automatizări sau rețele de date.
+- titlu: Ține pasul
+  text: Normele și aparatele se schimbă. Un curs pe an te ține în față.
+greseli:
+- Lucrezi pe instalații fără autorizare. Răspunzi pentru orice incendiu sau accident.
+- Crezi că testerul cu bec ajunge. Poate arăta greșit.
+intrebari:
+- i: Îmi trebuie facultate?
+  r: Nu pentru gradele de bază. Gradele mari cer, de regulă, studii de inginerie.
+- i: Cum verific un electrician?
+  r: Cere autorizația și caută-i numele în registrul public al ANRE.
+surse:
+- nume: Ordinul ANRE 66/2023 – Autorizarea electricienilor
+  url: https://legeaz.net/monitorul-oficial-417-2023/ordin-anre-66-2023
+  limba: ro
+- nume: Adevărul – Tarifele de autorizare, decembrie 2026
+  url: https://adevarul.ro/economie/electricienii-si-instalatorii-de-gaze-ar-putea-2580743.html
+  limba: ro
+- nume: InfoContact – Autorizația ANRE, pași și grade
+  url: https://www.infocontact.ro/obtinerea-autorizatiei-anre-pentru-electricieni
+  limba: ro
+- nume: ISJ Mureș – Învățământ profesional și dual 2025-2026 (PDF)
+  url: https://www.edums.ro/2024-2025/Brosura-%20inv%20profesional_dual-2025-2026.pdf
+  limba: ro
+- nume: ANOFM – Raport despre cursurile de calificare (PDF)
+  url: https://www.anofm.ro/upload2/ANOFM/28444/Raport_formare_decembrie_2023.pdf
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Nu ești sigur? Cere să stai câteva zile pe lângă un electrician, doar să privești, sau începe cu ghidurile noastre de lipit și proiecte pe baterii.

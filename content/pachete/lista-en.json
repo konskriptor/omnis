@@ -2,25 +2,25 @@
  {
   "id": "natura",
   "fisier": "OMNIS-EN-Survival-and-outdoors.pdf",
-  "ghiduri": 39,
-  "pagini": 80,
-  "octeti": 1571278,
+  "ghiduri": 42,
+  "pagini": 86,
+  "octeti": 1724207,
   "data": "1 January 2027"
  },
  {
   "id": "atelier",
   "fisier": "OMNIS-EN-Home-and-workshop.pdf",
-  "ghiduri": 46,
-  "pagini": 90,
-  "octeti": 1673922,
+  "ghiduri": 49,
+  "pagini": 96,
+  "octeti": 1799324,
   "data": "1 January 2027"
  },
  {
   "id": "energie",
   "fisier": "OMNIS-EN-Energy-and-technology.pdf",
-  "ghiduri": 23,
-  "pagini": 48,
-  "octeti": 971899,
+  "ghiduri": 26,
+  "pagini": 55,
+  "octeti": 1142847,
   "data": "1 January 2027"
  },
  {
@@ -34,9 +34,9 @@
  {
   "id": "gradina",
   "fisier": "OMNIS-EN-Garden-and-animals.pdf",
-  "ghiduri": 15,
-  "pagini": 30,
-  "octeti": 712273,
+  "ghiduri": 18,
+  "pagini": 36,
+  "octeti": 839363,
   "data": "1 January 2027"
  },
  {
@@ -50,17 +50,17 @@
  {
   "id": "viata",
   "fisier": "OMNIS-EN-Life-science-culture.pdf",
-  "ghiduri": 6,
-  "pagini": 14,
-  "octeti": 458566,
+  "ghiduri": 15,
+  "pagini": 32,
+  "octeti": 925589,
   "data": "1 January 2027"
  },
  {
   "id": "tot",
   "fisier": "OMNIS-EN-complete.pdf",
-  "ghiduri": 166,
-  "pagini": 329,
-  "octeti": 5401634,
+  "ghiduri": 187,
+  "pagini": 372,
+  "octeti": 6327149,
   "data": "1 January 2027"
  }
 ]

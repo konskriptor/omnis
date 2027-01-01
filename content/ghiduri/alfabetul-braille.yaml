@@ -1,0 +1,50 @@
+rezumat: Șase puncte într-un dreptunghi. Înveți primele zece litere, iar celelalte se construiesc din ele.
+timp: 15 minute pe zi, câteva săptămâni
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+materiale:
+- Foaie groasă sau carton subțire
+- Un pix fără pastă sau un ac bont, o bucată de burete ori pâslă dedesubt
+pasi:
+- titlu: Învață celula
+  text: 'Două coloane de câte trei puncte. Stânga, de sus în jos: 1, 2, 3. Dreapta: 4, 5, 6.'
+- titlu: Primele zece litere
+  text: 'De la A la J folosesc doar punctele de sus: 1, 2, 4 și 5. A este 1, B este 1 și 2, C este 1 și 4.'
+- titlu: De la K la T
+  text: Aceleași zece forme, cu punctul 3 în plus. K este A cu punctul 3.
+- titlu: U, V, X, Y, Z
+  text: Primele cinci forme, cu punctele 3 și 6 în plus. W e separat, pentru că Louis Braille era francez și nu-l folosea.
+- titlu: Literele românești
+  text: Ă este 1 și 6, Â este 1, 2 și 6, Î este 1, 4 și 6, Ș este 1, 5 și 6, Ț este 2, 4 și 6.
+- titlu: Cifrele
+  text: Un semn de număr, format din punctele 3, 4, 5 și 6, apoi literele de la A la J. A devine 1, J devine 0.
+- titlu: Scrie primul cuvânt
+  text: Apeși punctele pe spatele foii, de la dreapta la stânga și în oglindă. Întorci foaia și citești normal.
+- titlu: Citește cu degetul
+  text: Cu buricul arătătorului, ușor, de la stânga la dreapta. Nu apăsa și nu freca în sus și în jos.
+- titlu: Caută-l în jur
+  text: Pe cutiile de medicamente, în lifturi, pe unele bancnote și în gări.
+greseli:
+- Înveți doar cu ochii. Degetele au nevoie de exercițiul lor.
+- Scrii fără oglindă. Iese alt cuvânt.
+intrebari:
+- i: E o limbă?
+  r: Nu, e o scriere. Fiecare limbă își are tabelul ei, cu mici diferențe.
+- i: Cât timp îți ia?
+  r: Alfabetul se învață în câteva zile cu ochii. Cititul curgător cu degetul cere luni de exercițiu.
+surse:
+- nume: Wikipedia – Alfabetul Braille românesc
+  url: https://en.wikipedia.org/wiki/Romanian_Braille
+  limba: en
+- nume: American Foundation for the Blind – Celula Braille
+  url: https://www.afb.org/diagrams-braille-cells
+  limba: en
+- nume: Duxbury – Codul Braille românesc
+  url: https://www.duxburysystems.org/codes/rom_toc.htm
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: N-ai cu ce înțepa? Lipește boabe de linte pe carton, după tabel. Iese o planșă mare, bună și pentru copii.
+imagine:
+  fisier: limbaje/braille.svg
+  alt: Tabel cu literele Braille de la A la Z, literele românești și semnul de număr. Punctele pline sunt cele ridicate.
+  text: Punctele pline sunt cele ridicate.

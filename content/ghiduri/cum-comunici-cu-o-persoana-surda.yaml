@@ -1,0 +1,49 @@
+rezumat: Te uiți la om, vorbești normal și ai la îndemână ceva de scris. Semnele le înveți din filme, de la cei care le folosesc.
+timp: 10 minute de citit, apoi exercițiu
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+materiale:
+- Telefon sau hârtie și pix
+pasi:
+- titlu: Atrage-i atenția
+  text: Un semn cu mâna sau o atingere ușoară pe umăr. Nu striga și nu-l trage de haină.
+- titlu: Stai cu fața la el
+  text: La lumină, cu gura la vedere, la 1-2 metri. Nu vorbi în timp ce te întorci.
+- titlu: Vorbește normal
+  text: Clar, fără să strigi și fără să lungești cuvintele. Mulți citesc pe buze, dar prind doar o parte.
+- titlu: Întreabă cum preferă
+  text: Scris, pe buze sau prin semne. Alege el, nu tu.
+- titlu: Scrie ce contează
+  text: Nume, ore, adrese, sume. Telefonul, cu text mare, e cel mai rapid.
+- titlu: Vorbește cu el, nu cu interpretul
+  text: Te uiți la persoana surdă, chiar dacă vocea vine din altă parte.
+- titlu: Învață alfabetul degetelor
+  text: Fiecare literă are forma ei. Îl folosești pentru nume și cuvinte noi.
+- titlu: Învață primele semne din filme
+  text: Bună, mulțumesc, te rog, cum te cheamă, ajutor. În dicționarul video vezi și mâna, și fața.
+- titlu: Exersează cu cineva
+  text: Caută filiala Asociației Naționale a Surzilor. Acolo afli și de cursuri.
+greseli:
+- Spui „surdo-mut”. Cuvântul jignește. Spune „persoană surdă”.
+- Inventezi semne. Limba semnelor române are cuvintele și gramatica ei.
+- Spui „las-o, nu contează”. Repetă sau scrie.
+intrebari:
+- i: E aceeași în toată lumea?
+  r: Nu. Fiecare țară are limba ei de semne. Cea română e recunoscută prin lege din 2020.
+- i: De ce nu descrieți semnele aici?
+  r: Un semn e mișcare, loc și expresie a feței. Descris în cuvinte, se învață greșit.
+surse:
+- nume: Legea 27/2020 privind limba semnelor române
+  url: https://legislatie.just.ro/Public/DetaliiDocumentAfis/224473
+  limba: ro
+- nume: Dicționar video de limba semnelor
+  url: http://dlmg.ro/dictionar/
+  limba: ro
+- nume: Europa Liberă – Interpreții și aplicația „Voci pentru mâini”
+  url: https://romania.europalibera.org/a/romania-are-100-de-interpre%C8%9Bi-pentru-persoanele-care-nu-aud/31779606.html
+  limba: ro
+- nume: EduPedu – Manual și termeni juridici în limba semnelor
+  url: https://www.edupedu.ro/educatie-juridica-pentru-persoanele-cu-deficiente-de-auz-un-manual-pentru-liceeni-tradus-in-limba-semnelor/amp/
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: E o urgență și nu vă înțelegeți? Scrie pe telefon, arată cu mâna și sună tu la 112 în locul lui.

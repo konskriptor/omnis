@@ -1,0 +1,54 @@
+rezumat: Le strângi separat și le duci la magazin sau la centrul de colectare. Nu la gunoi și nu la chiuvetă.
+timp: o cutie în casă și un drum pe lună
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Bateriile cu litiu pot lua foc dacă se lovesc sau se ating la capete. Lipește bandă adezivă pe contacte.
+- O baterie umflată nu se încarcă, nu se înțeapă și nu se ține în casă. Pune-o afară, departe de ce arde, și du-o repede la colectare.
+- Ține bateriile rotunde departe de copii. Înghițite, ard interiorul în două ore. Sună imediat la 112.
+materiale:
+- O cutie de plastic sau carton pentru baterii, bandă adezivă
+- Un borcan sau bidon cu capac pentru ulei
+pasi:
+- titlu: Strânge bateriile
+  text: Într-o cutie uscată, cu contactele acoperite. Nu într-o cutie de metal.
+- titlu: Du-le la magazin
+  text: Multe magazine care vând baterii și electronice au o cutie de colectare la intrare.
+- titlu: Lasă uleiul să se răcească
+  text: Apoi toarnă-l printr-o pâlnie în bidon și pune capacul.
+- titlu: Du uleiul la colectare
+  text: Unele magazine mari, benzinării și primării îl primesc. Întreabă înainte.
+- titlu: Separă uleiul de motor
+  text: Nu-l amesteca cu cel de gătit. Merge la un colector autorizat sau la service.
+- titlu: Predă aparatele vechi
+  text: La centrul de colectare al orașului sau la magazin, când cumperi unul nou.
+- titlu: Șterge-ți datele
+  text: 'La telefon și calculator: copie de siguranță, ieși din conturi, apoi resetare din setări.'
+- titlu: Becurile
+  text: Cele economice și neoanele au mercur. Se predau întregi. Cele cu LED merg tot la electronice.
+- titlu: Medicamentele expirate
+  text: Întreabă farmacia sau primăria. Nu le arunca la toaletă.
+greseli:
+- Torni uleiul la chiuvetă. Se întărește în țeavă și o înfundă.
+- Desfaci un televizor sau un cuptor cu microunde pentru piese. Au componente care curentează și scoase din priză.
+- Lași frigiderul lângă tomberon. Gazul din el trebuie scos de o firmă.
+intrebari:
+- i: Aparatul încă merge.
+  r: Donează-l sau vinde-l. Refolosirea e mai bună decât reciclarea.
+- i: Ce fac cu bateria de mașină?
+  r: O predai la magazin când cumperi alta nouă.
+surse:
+- nume: Capital – Ce nu arunci la tomberon
+  url: https://www.capital.ro/regula-pentru-gunoi-in-romania-deseurile-pe-care-nu-mai-ai-voie-sa-le-arunci-la-tomberon-lista-produselor-care-aduc-amenzi.html
+  limba: ro
+- nume: Hornbach – Colectarea aparatelor și a bateriilor
+  url: https://www.hornbach.ro/servicii/colectarea-deseurilor-electrice-si-electronice/
+  limba: ro
+- nume: Hornbach – Uleiul folosit
+  url: https://www.hornbach.ro/servicii/servicii-de-colectare/
+  limba: ro
+- nume: Altex – Colectarea gratuită a aparatelor
+  url: https://altex.ro/informatii-privind-deee
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Nu ai centru aproape? Sună la primărie și întreabă când e următoarea campanie de colectare. Multe iau aparatele mari de la poartă.

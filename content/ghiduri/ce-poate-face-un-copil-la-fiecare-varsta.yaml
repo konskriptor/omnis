@@ -1,0 +1,45 @@
+rezumat: Treburile potrivite vârstei îi dau încredere. Le arăți, le faceți împreună, apoi le face singur.
+timp: o treabă nouă pe săptămână
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- 'Foc, cuțite, substanțe de curățat și scule electrice: doar cu un adult lângă el, la orice vârstă de pe listă.'
+materiale:
+- O listă pe frigider, cu 2-3 treburi de fiecare
+pasi:
+- titlu: 3-4 ani
+  text: Strânge jucăriile, pune rufele în coș, șterge ce a vărsat, duce un șervețel la masă.
+- titlu: 5-7 ani
+  text: Își face patul, pune și strânge masa, șterge praful, hrănește animalul, udă florile, sortează rufele.
+- titlu: 8-10 ani
+  text: Dă cu aspiratorul, ajută la cină, își face o gustare, își pune hainele la loc, așază cumpărăturile.
+- titlu: 11-12 ani
+  text: Spală rufe, schimbă așternuturile, curăță baia, gătește ceva simplu cu un adult aproape.
+- titlu: De la 13 ani
+  text: Plătește la casă cu o listă, merge singur pe drumuri cunoscute, schimbă un bec, gătește o masă.
+- titlu: Ce trebuie să știe devreme
+  text: Numele întreg, adresa, telefonul unui părinte și cum sună la 112. Exersați cu un telefon închis.
+- titlu: Arată, nu doar spune
+  text: O faci tu, o faceți împreună, o face el cu tine lângă, apoi singur.
+- titlu: Lasă-l să greșească
+  text: Patul strâmb e tot pat făcut. Nu-l reface în fața lui.
+- titlu: Mulțumește concret
+  text: „Masa a fost gata la timp, ne-ai ajutat” e mai bun decât „bravo”.
+greseli:
+- Îi dai zece treburi odată. Adaugă una pe rând.
+- Folosești treburile ca pedeapsă.
+- Îl compari cu fratele mai mare.
+intrebari:
+- i: Îi dau bani pentru treburi?
+  r: Părerile sunt împărțite. Multe familii plătesc doar lucrările în plus, nu pe cele de zi cu zi.
+- i: De la ce vârstă stă singur acasă?
+  r: Nu e un număr bun pentru toți. Contează cât e de matur, cât lipsești și dacă știe să ceară ajutor.
+surse:
+- nume: Academia Americană de Pediatrie – Treburi pe vârste
+  url: https://healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Chores-and-Responsibility.aspx
+  limba: en
+- nume: AACAP – Copiii și treburile casei
+  url: https://mobile.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Chores_and_Children-125.aspx
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Refuză? Lasă-l să aleagă între două treburi. Alegerea schimbă mult.

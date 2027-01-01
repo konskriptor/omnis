@@ -1,0 +1,45 @@
+rezumat: Măsoară, taie, îmbină și finisează lemnul. Poți începe acasă, cu puține scule, și vezi repede dacă îți place.
+timp: școală 3 ani sau un curs de câteva luni, apoi practică
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Mașinile de tăiat lemn sunt printre cele mai periculoase. Înveți întâi cu cineva lângă tine, cu apărătorile montate.
+- Praful de lemn face rău la plămâni. Poartă mască și folosește aspirare.
+materiale:
+- Ruletă, echer, creion, ferăstrău de mână, dalte ascuțite
+- Cleme, adeziv de lemn, șmirghel
+- Ochelari, căști antifonice, mască FFP2
+pasi:
+- titlu: Vezi dacă ți se potrivește
+  text: Răbdare și precizie. O greșeală de doi milimetri se vede la final.
+- titlu: Înțelege ziua de lucru
+  text: Măsori la client, desenezi, alegi lemnul, tai, îmbini, șlefuiești, montezi.
+- titlu: Începe acasă
+  text: O cutie, un raft, o măsuță. Învață să tai drept și să ascuți o daltă.
+- titlu: După clasa a VIII-a
+  text: Școală profesională sau dual, la „tâmplar universal” ori „dulgher-tâmplar-parchetar”. Întreabă la inspectoratul școlar ce locuri sunt.
+- titlu: Ca adult
+  text: Curs de calificare la un centru autorizat sau ucenicie într-un atelier. Agenția pentru ocuparea forței de muncă are și cursuri gratuite, mai ales pentru șomeri.
+- titlu: Cunoaște lemnul
+  text: Brad, fag, stejar, apoi PAL, MDF și placaj. Lemnul se umflă și se strânge odată cu aerul.
+- titlu: Învață să desenezi
+  text: Întâi pe hârtie, apoi într-un program 3D simplu. Scapi de multe tăieturi greșite.
+- titlu: Alege o direcție
+  text: Mobilă la comandă, uși și ferestre, acoperișuri, restaurare, lucru la mașini cu comandă numerică.
+greseli:
+- Cumperi toate mașinile din prima. Ia-le pe rând, când ai nevoie de ele.
+- Uiți să pui prețul pe timpul de proiectare și de montaj.
+intrebari:
+- i: Ce lucrare arăt la început?
+  r: Trei lucruri mici, bine făcute, cu poze de la fiecare pas. Spun mai mult decât o diplomă.
+- i: Merge ca afacere de acasă?
+  r: Da, dar verifică zgomotul, curentul și regulile primăriei, apoi înregistrează-te.
+surse:
+- nume: ISJ Mureș – Învățământ profesional și dual 2025-2026 (PDF)
+  url: https://www.edums.ro/2024-2025/Brosura-%20inv%20profesional_dual-2025-2026.pdf
+  limba: ro
+- nume: ANOFM – Raport despre cursurile de calificare (PDF)
+  url: https://www.anofm.ro/upload2/ANOFM/28444/Raport_formare_decembrie_2023.pdf
+  limba: ro
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: N-ai loc de atelier? Caută un atelier comunitar sau întreabă un tâmplar dacă te primește câteva sâmbete.

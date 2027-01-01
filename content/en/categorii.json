@@ -148,5 +148,40 @@
   "slug": "metal-and-welding",
   "nume": "Metal and welding",
   "descriere": "Soldering, welding, knives and axes."
+ },
+ "animale-de-companie": {
+  "slug": "pets",
+  "nume": "Pets",
+  "descriere": "Dogs, cats and first aid for them."
+ },
+ "reciclare": {
+  "slug": "recycling",
+  "nume": "Recycling",
+  "descriere": "Sorting, collecting and reusing."
+ },
+ "meserii": {
+  "slug": "trades",
+  "nume": "Trades",
+  "descriere": "What they do and how to learn them."
+ },
+ "limbaje": {
+  "slug": "languages-and-codes",
+  "nume": "Languages and codes",
+  "descriere": "Braille, signing, phonetic alphabet."
+ },
+ "copii": {
+  "slug": "children",
+  "nume": "Children",
+  "descriere": "Safety, play and responsibilities."
+ },
+ "inginerie": {
+  "slug": "engineering",
+  "nume": "Engineering",
+  "descriere": "Bridges, levers, engines."
+ },
+ "astronomie": {
+  "slug": "astronomy",
+  "nume": "Astronomy",
+  "descriere": "Constellations, the Moon, telescopes."
  }
 }

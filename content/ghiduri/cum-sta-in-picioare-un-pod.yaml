@@ -1,0 +1,50 @@
+rezumat: Orice pod mută greutatea spre pământ prin apăsare și întindere. Le vezi pe amândouă cu o foaie de hârtie.
+timp: 45 de minute, cu experiment
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+materiale:
+- 5-6 foi A4, două teancuri de cărți la fel de înalte
+- Monede, foarfecă, bandă adezivă, sfoară
+pasi:
+- titlu: Simte cele două forțe
+  text: 'Apasă un burete între palme: compresie. Trage de o sfoară: întindere. Un pod se ține doar din ele.'
+- titlu: Podul drept
+  text: Pune o foaie întinsă între cărți, la 20 cm distanță, și adaugă monede. Cade repede. Sus se strânge, jos se întinde.
+- titlu: Îndoaie foaia
+  text: Fă pliuri de 2 cm, ca un evantai. Aceeași hârtie ține mult mai mult, pentru că e mai înaltă și nu se mai îndoaie.
+- titlu: Arcul
+  text: Curbează o foaie între cărți și pune alta deasupra. Greutatea alunecă pe curbă spre margini. Piatra rezistă la apăsare, de aceea romanii făceau arce.
+- titlu: Grinda cu zăbrele
+  text: Triunghiuri din bețe. Un pătrat se strâmbă, un triunghi nu. Caută-le la podurile de cale ferată.
+- titlu: Podul suspendat
+  text: Două scaune, o sfoară peste spătare, un carton atârnat de ea. Cablul se întinde, turnurile sunt apăsate. Așa se trec cele mai largi ape.
+- titlu: Podul pe cabluri
+  text: Cablurile pleacă drept din turn spre drum, ca un evantai.
+- titlu: Testează și notează
+  text: Aceeași distanță, aceleași monede. Scrie câte a ținut fiecare.
+- titlu: Caută-le pe drum
+  text: La următorul pod, întreabă-te ce e apăsat și ce e întins.
+greseli:
+- Schimbi și distanța, și hârtia odată. Nu mai știi ce a contat.
+- Pui toate monedele într-un punct. Un pod adevărat e calculat și pentru asta, al tău nu.
+intrebari:
+- i: De ce au podurile goluri la capete?
+  r: Metalul și betonul se lungesc vara. Rosturile le lasă loc.
+- i: De ce nu se fac toate suspendate?
+  r: Costă mult. Pentru o distanță mică, o grindă e mai simplă și mai ieftină.
+surse:
+- nume: TeachEngineering – Apăsare și întindere la poduri
+  url: https://www.teachengineering.org/activities/cub_brid_lesson01_activity1
+  limba: en
+- nume: Explain That Stuff – Podurile
+  url: https://explainthatstuff.com/bridges.html
+  limba: en
+- nume: WSDOT – Multe feluri de poduri
+  url: https://wsdot.wa.gov/TNBHistory/many-kinds-bridges.htm
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: N-ai timp de toate? Fă doar foaia întinsă și foaia pliată. Diferența spune jumătate din poveste.
+imagine:
+  fisier: inginerie/poduri.svg
+  alt: 'Patru tipuri de poduri: grindă, arc, grindă cu zăbrele și suspendat. Cu roșu e ce se apasă, cu albastru ce se întinde.'
+  text: Cu roșu, ce este apăsat. Cu albastru, ce este întins.

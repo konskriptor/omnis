@@ -1,0 +1,51 @@
+rezumat: Luna e mereu luminată pe jumătate. Noi vedem altă parte din jumătatea aceea în fiecare seară, iar ciclul ține 29,5 zile.
+timp: 15 minute, apoi câte un minut pe seară
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- La o eclipsă de Soare nu te uita niciodată direct spre Soare fără ochelari speciali pentru eclipsă. La cea de Lună te poți uita liniștit.
+materiale:
+- O minge mică sau o portocală, o lampă, o cameră întunecată
+pasi:
+- titlu: Fă experimentul
+  text: Lampa e Soarele, capul tău e Pământul, mingea e Luna. Ține-o cu brațul întins și rotește-te pe loc. Vezi toate fazele.
+- titlu: Luna nouă
+  text: E între noi și Soare. Nu se vede.
+- titlu: Crește
+  text: Apare seara, spre vest, cu partea din dreapta luminată, ca litera D.
+- titlu: Primul pătrar
+  text: Jumătatea din dreapta, la vreo 7 zile. Răsare la prânz și apune pe la miezul nopții.
+- titlu: Luna plină
+  text: Răsare când apune Soarele și stă pe cer toată noaptea.
+- titlu: Scade
+  text: Partea din stânga rămâne luminată, ca litera C.
+- titlu: Ultimul pătrar
+  text: Jumătatea din stânga. Răsare pe la miezul nopții și se vede dimineața.
+- titlu: Ține minte C și D
+  text: Când arată ca un C, nu crește, ci scade. De aceea i se spune mincinoasă.
+- titlu: Folosește-o
+  text: Lună plină pentru o plimbare noaptea, lună nouă pentru stele.
+greseli:
+- Crezi că umbra Pământului face fazele. Umbra face doar eclipsele de Lună.
+- Crezi că Luna se vede doar noaptea. Jumătate din timp e pe cer ziua.
+intrebari:
+- i: De ce nu e eclipsă la fiecare Lună plină?
+  r: Drumul Lunii e puțin înclinat, iar de obicei trece pe deasupra sau pe sub umbra Pământului.
+- i: De ce vedem mereu aceeași față?
+  r: Luna se învârte în jurul ei exact în cât timp ne înconjoară.
+surse:
+- nume: NASA – Fazele Lunii
+  url: https://science.nasa.gov/moon/moon-phases
+  limba: en
+- nume: NASA Space Place – Ce sunt fazele Lunii
+  url: https://spaceplace.nasa.gov/moon-phases/
+  limba: en
+- nume: Penn State – Când răsare Luna
+  url: https://courses.ems.psu.edu/astro801/book/export/html/1665
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: E înnorat mult timp? Pe site-ul NASA vezi faza din orice zi a anului.
+imagine:
+  fisier: stele/luna.svg
+  alt: Cele opt faze ale Lunii, în ordine, așa cum se văd din România.
+  text: Fazele, în ordine, așa cum se văd din România.

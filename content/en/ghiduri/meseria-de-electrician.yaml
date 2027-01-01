@@ -1,0 +1,34 @@
+baza: 00ac62f85f
+rezumat: Runs cables, fits consumer units and finds faults. You learn at school or on a course, then by apprenticeship and, in Romania, an ANRE licence.
+timp: 3 years of school or a course of a few months, then practice
+pericole:
+- This guide describes the trade, it doesn't qualify you. A licensed electrician does 230 V wiring.
+materiale:
+- Insulated-sole boots, safety glasses, gloves
+- Screwdrivers insulated to 1000 V, pliers, a CAT III multimeter, a voltage tester
+pasi:
+- titlu: See whether it suits you
+  text: Order, patience, a little maths, no fear of heights. You work on your knees and on ladders.
+- titlu: Understand the working day
+  text: You read the diagram, switch off the power, check that it is off, run cables, connect, measure, write down what you did.
+- titlu: After lower secondary school
+  text: A vocational school or dual education, with practice at a company. Ask the county school inspectorate which places are available this year.
+- titlu: As an adult
+  text: A qualification course at an accredited centre. The Romanian employment agency also runs free courses, mainly for people out of work.
+- titlu: Work alongside someone
+  text: The first years matter most. Look for a team that explains things and always switches off the power.
+- titlu: Take the ANRE exam
+  text: The licence has grades, depending on studies and experience. It lets you carry out installations in your own name. Conditions and fees change, so read them on anre.ro.
+- titlu: Choose a direction
+  text: Homes, industry, solar panels, automation or data networks.
+- titlu: Keep up
+  text: Standards and equipment change. One course a year keeps you ahead.
+greseli:
+- Working on installations without a licence. You answer for any fire or accident.
+- Thinking a neon tester is enough. It can mislead you.
+intrebari:
+- i: Do I need a university degree?
+  r: Not for the basic grades. Higher grades usually require engineering studies.
+- i: How do I check an electrician in Romania?
+  r: Ask for the licence and look up the name in ANRE's public register.
+planb: Not sure? Ask to spend a few days with an electrician, just watching, or start with our guides to soldering and battery projects.

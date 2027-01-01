@@ -1,0 +1,35 @@
+baza: 9ded425be4
+rezumat: Yellow, blue, green and brown. Empty, rinse briefly, flatten, and take deposit bottles back to the shop.
+timp: 30 minutes to set up your spot, then a minute a day
+pericole:
+- Wrap and label broken glass and blades, so that whoever empties the bin doesn't get cut.
+- Batteries, medicines and bulbs with mercury don't go in any bin at home.
+materiale:
+- 3-4 boxes or bags, with labels
+pasi:
+- titlu: Ask locally
+  text: The rules change from town to town. In some places paper, plastic and metal go together in the yellow bin. Check the website of the town hall or the waste company.
+- titlu: Yellow
+  text: 'Plastic and metal: bottles, clean film, drink cans, food tins. Empty them and rinse briefly.'
+- titlu: Blue
+  text: Paper and cardboard, dry. Flatten the boxes. Greasy paper can't be recycled.
+- titlu: Green
+  text: Empty bottles and jars, without lids. Window glass, mirrors, ceramics and drinking glasses don't go here.
+- titlu: Brown or compost
+  text: Peelings, coffee grounds, plant scraps. If you have a yard, make compost.
+- titlu: Black or grey
+  text: 'What is left: nappies, used tissues, dirty packaging.'
+- titlu: Containers with a deposit
+  text: Those with the “Ambalaj cu garanție” logo, from 0.1 to 3 litres. Take them to a shop empty, not crushed, with a readable label, and you get back 0.50 lei each.
+- titlu: Keep it handy
+  text: If the bins sit next to the kitchen bin, the whole household uses them.
+greseli:
+- Putting recyclables in a tied rubbish bag. At the sorting plant the whole bag may be thrown away.
+- Crushing a deposit bottle. The machine won't accept it any more.
+- Leaving the sofa next to the bins. For large items, call the waste company.
+intrebari:
+- i: Do I wash containers thoroughly?
+  r: No. It is enough for them to be empty and briefly rinsed with leftover dishwater.
+- i: Is there a deposit on 5-litre containers?
+  r: No. They go in the yellow bin.
+planb: 'No room for four bins? Use two: dry and clean in one, the rest in the other, and sort at the outdoor bins.'

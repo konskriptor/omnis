@@ -1,0 +1,37 @@
+baza: 5477dc79a2
+rezumat: Every bridge passes weight to the ground by pushing and pulling. You can see both with a sheet of paper.
+timp: 45 minutes, with an experiment
+materiale:
+- 5-6 sheets of A4 paper, two equally tall stacks of books
+- Coins, scissors, sticky tape, string
+pasi:
+- titlu: Feel the two forces
+  text: 'Squeeze a sponge between your palms: compression. Pull a string: tension. A bridge holds up through these alone.'
+- titlu: The flat bridge
+  text: Lay a flat sheet between the books, 20 cm apart, and add coins. It soon falls. The top is squeezed, the bottom stretched.
+- titlu: Fold the sheet
+  text: Make 2 cm pleats, like a fan. The same paper holds far more, because it is deeper and no longer bends.
+- titlu: The arch
+  text: Curve a sheet between the books and lay another on top. The weight runs along the curve to the sides. Stone withstands pressure, which is why the Romans built arches.
+- titlu: The truss
+  text: Triangles made of sticks. A square leans over, a triangle doesn't. Look for them on railway bridges.
+- titlu: The suspension bridge
+  text: Two chairs, a string over their backs, a piece of card hanging from it. The cable is pulled, the towers are pressed. This is how the widest waters are crossed.
+- titlu: The cable-stayed bridge
+  text: The cables run straight from the tower to the road, like a fan.
+- titlu: Test and note
+  text: The same distance, the same coins. Write down how many each one held.
+- titlu: Look for them on the road
+  text: At the next bridge, ask yourself what is pressed and what is pulled.
+greseli:
+- Changing both the distance and the paper at once. You no longer know what made the difference.
+- Putting all the coins in one spot. A real bridge is designed for that too, yours isn't.
+intrebari:
+- i: Why do bridges have gaps at their ends?
+  r: Metal and concrete grow longer in summer. The joints leave them room.
+- i: Why aren't they all suspension bridges?
+  r: They are expensive. For a short distance, a beam is simpler and cheaper.
+planb: No time for everything? Just do the flat sheet and the folded sheet. The difference tells half the story.
+imagine:
+  alt: 'Four types of bridge: beam, arch, truss and suspension. Red is pressed, blue is stretched.'
+  text: Red shows what is pressed. Blue shows what is stretched.

@@ -1,0 +1,41 @@
+baza: d6c7bebc24
+rezumat: 'Get down on your knees and look at the house from their height. Start with what can kill: water, windows, furniture, batteries.'
+timp: half a day
+pericole:
+- No safety device replaces an adult. A child can drown in a few centimetres of water, without a sound.
+- Swallowed button batteries burn the inside within two hours. Call 112 at once, even if the child seems fine.
+materiale:
+- Brackets and straps for fixing furniture to the wall
+- Window restrictors, stair gates, cupboard locks
+- Smoke and carbon monoxide alarms
+pasi:
+- titlu: Fix furniture to the wall
+  text: Chests of drawers, bookcases, the television, the cooker. A climbing child can pull them over.
+- titlu: Restrict the windows
+  text: An opening of 10 cm at most and no chair or bed below. A mosquito screen does not stop a child.
+- titlu: Water
+  text: Never leave them alone in the bath, not even for a moment. Empty buckets and paddling pools at once. Set the water heater to 49 degrees at most.
+- titlu: Poisons
+  text: 'Medicines, detergents, laundry capsules: high up and locked, in their own packaging.'
+- titlu: Button batteries
+  text: Tape the cover on remote controls, toys and scales if it has no screw. Keep spares locked away.
+- titlu: Cords
+  text: Cut the loops on blinds or switch to cordless ones. The bed stays away from them.
+- titlu: The kitchen
+  text: Pan handles towards the wall, the back rings, hot coffee away from the edge.
+- titlu: Electricity
+  text: Shuttered sockets and a consumer unit with a residual current device. Unplug chargers.
+- titlu: Stairs
+  text: At the top, a gate fixed to the wall, not just pressed against it.
+- titlu: Repeat every few months
+  text: They grow, reach higher and open what they couldn't yesterday.
+greseli:
+- Relying on “they know they're not allowed”. At 2 years old they forget in a second.
+- Leaving medicines in a handbag in the hall.
+- Locking every window with no key at hand. In a fire you must be able to get out.
+intrebari:
+- i: Do I need a carbon monoxide alarm too?
+  r: Yes, if you have a stove, boiler, gas cooker or a garage attached to the house.
+- i: Until what age?
+  r: Most accidents of this kind happen under the age of 5, but medicines and windows remain a concern after that.
+planb: 'Visiting the grandparents? Check at least four things: medicines, windows, water and button batteries.'

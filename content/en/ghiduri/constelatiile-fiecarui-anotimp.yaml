@@ -1,0 +1,38 @@
+baza: 1b8e5b4867
+rezumat: 'One landmark for each season: Orion in winter, Leo in spring, the Summer Triangle, the Square of Pegasus in autumn.'
+timp: one clear evening per season
+materiale:
+- Warm clothes, a blanket or a deckchair
+- A torch with a red light, or covered with red cellophane
+- Binoculars, if you have them
+pasi:
+- titlu: Choose the place
+  text: Away from lamps, with an open view to the south. Moonless nights are best.
+- titlu: Let your eyes adjust
+  text: 20 minutes without a phone. White light ruins it in an instant.
+- titlu: Start with the Plough
+  text: Visible all year, towards the north. The two stars at the front of it point to the Pole Star.
+- titlu: Winter, Orion
+  text: 'Three stars in a row, the Belt. Extend it down to the left: Sirius, the brightest star. Up to the right: Aldebaran, the eye of Taurus.'
+- titlu: Spring, Leo and Arcturus
+  text: Follow the curve of the Plough's handle to an orange star, Arcturus. Further on, Spica. Towards the south, a backwards question mark is Leo's head, with Regulus at the bottom.
+- titlu: Summer, the Triangle
+  text: Vega, Deneb and Altair, high overhead. The Milky Way passes between them.
+- titlu: Autumn, Pegasus and Cassiopeia
+  text: 'A large, almost empty square towards the south. Higher up, a W: Cassiopeia.'
+- titlu: Tell the planets apart
+  text: They hardly twinkle and aren't on the chart. Venus, Jupiter and Mars can outshine any star.
+- titlu: Take notes
+  text: The date, the time and what you found. At the same time a month later, everything has moved west.
+greseli:
+- Looking for small constellations on the first evening. Start with the landmarks.
+- Going out under a full Moon. Only the brightest stars show.
+intrebari:
+- i: Why do they change with the seasons?
+  r: The Earth goes round the Sun, so at night we keep looking towards a different part of the sky.
+- i: What are “shooting stars”?
+  r: Grains of dust burning up in the air. The best-known show is around 12 August, the Perseids.
+planb: Not many visible from town? You can still find the Plough, Orion, the Summer Triangle and the planets.
+imagine:
+  alt: 'Four small maps: Orion in winter, Leo in spring, the Summer Triangle and the Square of Pegasus in autumn.'
+  text: The landmark of each season, looking south in the evening from Romania's latitude.

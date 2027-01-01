@@ -1,0 +1,51 @@
+rezumat: 'Câte un reper pentru fiecare anotimp: Orion iarna, Leul primăvara, Triunghiul de vară, Pătratul lui Pegas toamna.'
+timp: o seară senină pe anotimp
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+materiale:
+- Haine groase, pătură sau șezlong
+- Lanternă cu lumină roșie sau acoperită cu celofan roșu
+- Binoclu, dacă ai
+pasi:
+- titlu: Alege locul
+  text: Departe de becuri, cu orizontul liber spre sud. Nopțile fără Lună sunt cele mai bune.
+- titlu: Lasă ochii să se obișnuiască
+  text: 20 de minute fără telefon. Lumina albă strică totul într-o clipă.
+- titlu: Începe cu Carul Mare
+  text: Se vede tot anul, spre nord. Cele două stele din fața carului duc la Steaua Polară.
+- titlu: Iarna, Orion
+  text: 'Trei stele la rând, Centura. Prelungește-o în jos, spre stânga: Sirius, cea mai strălucitoare stea. În sus, spre dreapta: Aldebaran, ochiul Taurului.'
+- titlu: Primăvara, Leul și Arcturus
+  text: Urmează curba cozii Carului Mare până la o stea portocalie, Arcturus. Mai departe, Spica. Spre sud, un semn de întrebare întors e capul Leului, cu Regulus jos.
+- titlu: Vara, Triunghiul
+  text: Vega, Deneb și Altair, sus de tot. Calea Lactee trece printre ele.
+- titlu: Toamna, Pegas și Cassiopeia
+  text: 'Un pătrat mare, aproape gol, spre sud. Mai sus, un W: Cassiopeia.'
+- titlu: Deosebește planetele
+  text: Nu prea clipesc și nu sunt pe hartă. Venus, Jupiter și Marte pot întrece orice stea.
+- titlu: Notează
+  text: Data, ora și ce ai găsit. La aceeași oră, peste o lună, totul e mutat spre vest.
+greseli:
+- Cauți constelații mici din prima seară. Începe cu reperele.
+- Ieși sub Lună plină. Se văd doar cele mai strălucitoare.
+intrebari:
+- i: De ce se schimbă cu anotimpul?
+  r: Pământul se învârte în jurul Soarelui, iar noaptea privim mereu spre altă parte a cerului.
+- i: Ce sunt „stelele căzătoare”?
+  r: Fire de praf care ard în aer. Cele mai multe se văd în jur de 12 august, la Perseide.
+surse:
+- nume: Star Walk – Constelațiile pe anotimpuri
+  url: https://starwalk.space/en/news/constellations-northern-hemisphere
+  limba: en
+- nume: NASA – Forme ușor de găsit pe cer
+  url: https://science.nasa.gov/solar-system/skywatching/night-sky-network/connecting-the-dots-with-asterisms/
+  limba: en
+- nume: Astronomy – Învață constelațiile
+  url: https://www.astronomy.com/observing/learn-the-constellations/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Din oraș se văd puține? Tot găsești Carul Mare, Orion, Triunghiul de vară și planetele.
+imagine:
+  fisier: stele/anotimpuri.svg
+  alt: 'Patru hărți mici: Orion iarna, Leul primăvara, Triunghiul de vară și Pătratul lui Pegas toamna.'
+  text: Reperul fiecărui anotimp, privind spre sud, seara.

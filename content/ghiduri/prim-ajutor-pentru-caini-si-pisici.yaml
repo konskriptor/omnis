@@ -1,0 +1,55 @@
+rezumat: Suni la veterinar, oprești răul care continuă și îl duci repede. Nu tratezi acasă ce nu cunoști.
+timp: primele minute
+stare: Cere părerea unui specialist
+actualizat: 1 ianuarie 2027
+pericole:
+- Un animal speriat sau rănit poate mușca, și al tău. Apropie-te încet, din lateral.
+- Nu-l face să vomite decât dacă îți spune veterinarul. Unele substanțe ard încă o dată la ieșire.
+- Nu-i da medicamente de om. Paracetamolul și ibuprofenul pot fi mortale.
+materiale:
+- Numărul veterinarului și al unui cabinet deschis noaptea, în telefon
+- Comprese, fașă, prosop curat
+- Lesă, botniță, cușcă de transport, pătură
+pasi:
+- titlu: Gândește-te întâi la tine
+  text: Mașini, curent, alt câine. Nu intra în pericol ca să-l scoți.
+- titlu: Sună la veterinar
+  text: Spui ce animal e, cât cântărește, ce s-a întâmplat și când. Întrebi ce faci până ajungi.
+- titlu: Sângerare
+  text: Apasă cu o compresă, fără să o ridici ca să verifici. Dacă se îmbibă, pune alta peste ea.
+- titlu: Otravă
+  text: 'Ia de lângă el ce a mai rămas și șterge-i blana. Ia ambalajul cu tine sau fă-i o poză. Nu aștepta semnele: pot apărea și după ore sau zile.'
+- titlu: Supraîncălzire
+  text: Gâfâie mult, salivează, se clatină. Du-l la umbră, udă-l cu apă răcoroasă, nu cu gheață, fă-i vânt și pleacă la veterinar.
+- titlu: Înecare
+  text: Își freacă botul și nu poate respira. Dacă vezi obiectul și îl poți apuca fără să-l împingi, scoate-l. Altfel, mergi imediat.
+- titlu: Convulsii
+  text: Nu-l ține și nu-i băga nimic în gură. Dă la o parte mobila, stinge lumina, notează cât durează și sună.
+- titlu: Posibilă fractură
+  text: Nu-l îndrepta și nu-i pune atele. Ridică-l pe o scândură sau pe o pătură întinsă.
+- titlu: Transport
+  text: Ține-l cald și liniștit. Pune-i botniță doar dacă respiră bine și nu vomită.
+greseli:
+- Aștepți până dimineața la un abdomen umflat și tare. La câine poate fi o urgență de câteva ore.
+- Îi dai lapte sau ulei „contra otrăvii”. Poate face mai rău.
+- Îl lași în mașină vara, chiar și cu geamul întredeschis.
+intrebari:
+- i: Ce mănâncă periculos cel mai des?
+  r: Ciocolată, struguri, ceapă, xilitol, otravă de șoareci, antigel, iar pisicile, crini.
+- i: Ce temperatură e normală?
+  r: Aproximativ 37,5-39 de grade, la câine și la pisică.
+surse:
+- nume: PDSA – Otrăvuri și substanțe toxice
+  url: https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/other-veterinary-advice/first-aid-for-poisons-and-toxins
+  limba: en
+- nume: RSPCA – Prim ajutor pentru câine
+  url: https://rspca.org.uk/adviceandwelfare/pets/dogs/health/firstaid
+  limba: en
+- nume: PDSA – Prim ajutor pentru animale
+  url: https://www.pdsa.org.uk/firstaid
+  limba: en
+- nume: Universitatea din Pretoria – Ce faci și ce nu faci
+  url: https://www.up.ac.za/faculty-of-veterinary-science/news/post_3055968-first-aid-for-pets-the-dos-and-donts
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Nu răspunde niciun cabinet din apropiere? Caută o clinică veterinară non-stop în cel mai apropiat oraș mare și sună înainte să pleci.

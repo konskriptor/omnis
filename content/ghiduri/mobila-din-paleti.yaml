@@ -1,0 +1,54 @@
+rezumat: Alegi paleți tratați termic, îi cureți și îi șlefuiești bine, apoi îi prinzi între ei. Saltea deasupra și gata.
+timp: o zi
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Folosește doar paleți cu HT pe ștampilă. MB înseamnă tratat cu bromură de metil, un gaz toxic. Lasă-i.
+- Nu lua paleți pătați, cu miros sau care au dus substanțe chimice.
+- Poartă mănuși, ochelari și mască la șlefuit. Cuiele și așchiile rănesc ușor.
+materiale:
+- 4 paleți la fel, 120 × 80 cm
+- Șlefuitor sau șmirghel de 80 și 120, rangă, ciocan
+- Șuruburi de lemn de 70-80 mm, colțare metalice, 4 roți sau picioare
+- Lac sau ulei pentru lemn, saltea și perne
+pasi:
+- titlu: Citește ștampila
+  text: Caută spicul IPPC, codul țării și literele. HT înseamnă încălzit la cel puțin 56 de grade, timp de 30 de minute. Fără ștampilă nu știi, deci caută altul.
+- titlu: Cere-i, nu-i lua
+  text: Mulți paleți, mai ales cei EUR, se returnează și au proprietar. Întreabă la magazine și depozite.
+- titlu: Curăță-i
+  text: Perie aspră, apă cu puțin detergent. Lasă-i la uscat câteva zile, la soare.
+- titlu: Scoate sau bate cuiele
+  text: Treci cu mâna înmănușată peste toate fețele. Niciun cui nu rămâne afară.
+- titlu: Șlefuiește
+  text: Întâi cu 80, apoi cu 120. Insistă la margini, acolo unde ating picioarele și mâinile.
+- titlu: Fă baza
+  text: Doi paleți unul peste altul, strânși cu șuruburi prin blocuri, în cel puțin 4 puncte. Repetă pentru a doua jumătate.
+- titlu: Unește jumătățile
+  text: Cu plăci metalice, dedesubt și în spate. Nu trebuie să se miște deloc.
+- titlu: Pune roțile sau picioarele
+  text: În blocurile groase, nu în scândurile subțiri. Două roți cu frână.
+- titlu: Dă cu lac sau ulei
+  text: Două straturi, afară sau cu geamul deschis. Cârpele cu ulei le întinzi la uscat afară, pentru că se pot aprinde singure.
+- titlu: Încearc-o
+  text: Apasă și mișcă din toate părțile înainte să te așezi.
+greseli:
+- Folosești paleți crăpați la blocuri. Acolo stă toată greutatea.
+- Sari peste șlefuit. Așchiile trec prin pernă.
+intrebari:
+- i: Pot face pat de copil?
+  r: Mai bine nu. Are margini dure și spații în care se pot prinde mâini și picioare.
+- i: Rezistă afară?
+  r: Un sezon-doi, dacă îl vopsești cu lac de exterior și îl acoperi iarna.
+surse:
+- nume: USDA APHIS – Ambalaje din lemn și tratamentele lor
+  url: https://www.aphis.usda.gov/fr/node/2062
+  limba: en
+- nume: Mecalux – Ce înseamnă marcajele de pe paleți
+  url: https://www.mecalux.com/blog/pallet-markings
+  limba: en
+- nume: Eurosender – Ghidul marcajelor
+  url: https://eurosender.com/blog/?p=163964
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Vrei ceva mai mic? Dintr-un singur palet pus în picioare și bine ancorat iese un raft de ghivece.

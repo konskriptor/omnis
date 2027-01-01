@@ -1,0 +1,53 @@
+rezumat: Aspiră, comprimă, arde, evacuează. Patru mișcări ale pistonului, repetate de zeci de ori pe secundă.
+timp: 20 de minute
+stare: Netestat de noi
+actualizat: 1 ianuarie 2027
+pericole:
+- Nu porni motorul într-un garaj închis ca să arăți cuiva. Gazele de eșapament ucid în minute.
+materiale:
+- Doar curiozitate. O seringă fără ac ajută la timpul al doilea.
+pasi:
+- titlu: Cunoaște piesele
+  text: Cilindrul e un tub. Pistonul urcă și coboară în el. Biela îl leagă de arborele cotit, care transformă dus-întorsul în rotație.
+- titlu: Timpul 1, admisia
+  text: Supapa de admisie se deschide, pistonul coboară și trage aer și benzină.
+- titlu: Timpul 2, compresia
+  text: Supapele se închid, pistonul urcă și strânge amestecul. Apasă o seringă astupată cu degetul și simți forța.
+- titlu: Timpul 3, arderea
+  text: Bujia dă scânteia, gazul fierbinte împinge pistonul în jos. Doar acum motorul primește putere.
+- titlu: Timpul 4, evacuarea
+  text: Supapa de evacuare se deschide, pistonul urcă și scoate gazele arse.
+- titlu: Numără
+  text: Patru timpi înseamnă două rotații ale arborelui. La 3.000 de ture pe minut, fiecare cilindru arde de 25 de ori pe secundă.
+- titlu: De ce sunt mai mulți cilindri
+  text: Ard pe rând, deci mereu împinge unul. Motorul merge lin.
+- titlu: Ce face restul
+  text: Uleiul unge, antigelul răcește, cureaua sau lanțul deschide supapele la timp, cutia de viteze schimbă forța pe viteză.
+- titlu: Motorina, altfel
+  text: Nu are bujii de aprindere. Aerul e comprimat atât de tare încât motorina se aprinde singură.
+- titlu: Electric, și mai altfel
+  text: Magneți și bobine care se împing. Fără supape, fără ulei de motor, cu mult mai puține piese.
+greseli:
+- Confunzi turația cu viteza. Poți avea turație mare și mașina pe loc.
+- Amâni schimbul curelei de distribuție. Dacă se rupe, pistoanele pot lovi supapele.
+intrebari:
+- i: Ce înseamnă 1.6?
+  r: Volumul cilindrilor la un loc, 1,6 litri.
+- i: Ce face turbina?
+  r: Folosește gazele de eșapament ca să împingă mai mult aer în cilindri, deci încape și mai mult combustibil.
+surse:
+- nume: Penn State – Motoare cu ardere internă
+  url: https://courses.ems.psu.edu/egee102/node/2504
+  limba: en
+- nume: Haynes – Cum funcționează motorul
+  url: https://haynes.com/en-us/tips-tutorials/how-car-engine-works
+  limba: en
+- nume: Bartosz Ciechanowski – Motorul, cu animații
+  url: https://ciechanow.ski/internal-combustion-engine/
+  limba: en
+- nume: Sursele confirmă doar o parte, mai ales regulile de siguranță. Restul e scris din cunoștințe generale
+planb: Vrei să vezi pe viu? Un motor tăiat în secțiune, la un muzeu tehnic sau la o școală auto, explică totul în două minute.
+imagine:
+  fisier: inginerie/motor.svg
+  alt: 'Cei patru timpi: admisie, compresie, ardere, evacuare, cu poziția pistonului și a supapelor.'
+  text: Admisie, compresie, ardere, evacuare. Săgeata arată încotro merge pistonul.

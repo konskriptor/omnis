@@ -1,0 +1,41 @@
+baza: c32cb3e24b
+rezumat: Just one room at first, with everything it needs, and patience. The cat comes to you when it is ready.
+timp: 2-3 days in one room, then the rest of the house
+pericole:
+- Lilies are highly toxic to cats, including the vase water and the pollen. Take them out of the house.
+- Fit strong netting at windows and on the balcony. Cats do fall from upper floors.
+- Never give it human medicines. Paracetamol can kill it.
+materiale:
+- A litter tray and the litter it is used to
+- Separate bowls for water and food
+- A cardboard box or another hiding place, a scratching post
+- A carrier
+pasi:
+- titlu: Choose the room
+  text: Quiet, with the door closed and nowhere to get stuck.
+- titlu: Set things out
+  text: Food, water and litter tray as far apart as possible. The tray goes in a private spot.
+- titlu: Open the carrier and wait
+  text: Put it on the floor, open the door and leave, or sit quietly. Don't pull the cat out by hand.
+- titlu: Keep the old food
+  text: A sudden change can upset its stomach.
+- titlu: Spend time with it
+  text: Sit on the floor, speak softly, don't stare. Let it sniff your hand.
+- titlu: Play
+  text: With a toy on a rod, not with your hand. Otherwise it learns to scratch hands.
+- titlu: Open up the house gradually
+  text: Once it eats, uses the tray and comes to you, give it one more room.
+- titlu: Go to the vet
+  text: Vaccines, worming, microchipping and neutering.
+- titlu: Introduce other animals slowly
+  text: First swap their blankets so that they learn each other's scent. Then short meetings, under your eyes.
+greseli:
+- Taking it out of its hiding place to stroke it.
+- Putting the litter tray next to the food.
+- Letting it outside in the first week. It doesn't know yet where home is.
+intrebari:
+- i: It stays hidden. Is that normal?
+  r: Yes, in the first days. What matters is that it eats and uses the tray, even if only at night.
+- i: How many litter trays do I need?
+  r: One per cat, plus one extra.
+planb: It eats nothing for a whole day, or sits in the tray and can't urinate? Go to the vet the same day.

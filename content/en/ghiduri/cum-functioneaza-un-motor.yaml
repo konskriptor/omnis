@@ -1,0 +1,40 @@
+baza: 15316886cb
+rezumat: Intake, compression, power, exhaust. Four movements of the piston, repeated dozens of times a second.
+timp: 20 minutes
+pericole:
+- Don't run an engine in a closed garage to show someone. Exhaust fumes kill within minutes.
+materiale:
+- Just curiosity. A syringe without a needle helps with the second stroke.
+pasi:
+- titlu: Know the parts
+  text: The cylinder is a tube. The piston moves up and down in it. The connecting rod links it to the crankshaft, which turns the to-and-fro into rotation.
+- titlu: Stroke 1, intake
+  text: The intake valve opens, the piston goes down and draws in air and petrol.
+- titlu: Stroke 2, compression
+  text: The valves close, the piston goes up and squeezes the mixture. Press a syringe blocked with your finger and you feel the force.
+- titlu: Stroke 3, power
+  text: The spark plug sparks and the hot gas pushes the piston down. Only now does the engine get its power.
+- titlu: Stroke 4, exhaust
+  text: The exhaust valve opens, the piston goes up and pushes out the burnt gases.
+- titlu: Count
+  text: Four strokes make two turns of the crankshaft. At 3,000 revolutions per minute, each cylinder fires 25 times a second.
+- titlu: Why there are several cylinders
+  text: They fire in turn, so one is always pushing. The engine runs smoothly.
+- titlu: What the rest does
+  text: Oil lubricates, coolant cools, the belt or chain opens the valves on time, the gearbox trades speed for force.
+- titlu: Diesel is different
+  text: It has no spark plugs. The air is compressed so hard that the diesel ignites by itself.
+- titlu: Electric is different again
+  text: Magnets and coils pushing each other. No valves, no engine oil, far fewer parts.
+greseli:
+- Confusing engine speed with road speed. The engine can rev high while the car stands still.
+- Putting off the timing belt change. If it breaks, the pistons can hit the valves.
+intrebari:
+- i: What does 1.6 mean?
+  r: The volume of all the cylinders together, 1.6 litres.
+- i: What does a turbo do?
+  r: It uses the exhaust gases to push more air into the cylinders, so more fuel can be burnt too.
+planb: Want to see it for real? An engine cut open, at a technical museum or a driving school, explains everything in two minutes.
+imagine:
+  alt: 'The four strokes: intake, compression, power, exhaust, with the position of the piston and valves.'
+  text: Intake, compression, power, exhaust. The arrow shows which way the piston moves.
