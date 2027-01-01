@@ -1,0 +1,31 @@
+baza: 3b98e19cee
+rezumat: Press hard, directly on the wound, and don't lift your hand to check.
+timp: 5 minutes, learn it now
+pericole:
+- Is the blood spurting, flowing without stopping or soaking through the dressing? Call 112 at once.
+- Don't pull out objects stuck in the wound. Press beside them.
+materiale:
+- Gloves, sterile pads or a clean cloth
+- Wide bandage; a tourniquet from a first aid kit, if you have one
+pasi:
+- titlu: Press
+  text: Put a pad or a clean cloth on the wound and press firmly with both hands, without a break. Keep the injured person lying down.
+- titlu: Call 112
+  text: On speaker, without taking your hands away.
+- titlu: If it soaks through
+  text: Put another pad on top and press harder. If the wound is deep, pack the material into it and press.
+- titlu: Bandage it firmly
+  text: Once the bleeding has stopped, wrap a bandage over the pad. Fingers or toes must stay warm and keep their colour.
+- titlu: Tourniquet, only on an arm or leg
+  text: Use it if pressure does not stop life-threatening bleeding. Place it 5-7 cm above the wound, not over a joint. Tighten until the bleeding stops.
+- titlu: Note the time
+  text: Write down when the tourniquet went on and don't loosen it. Only a doctor removes it.
+- titlu: Keep them warm
+  text: Cover them and talk to them until the crew arrives.
+greseli:
+- Lifting the pad again and again to look.
+- Using wire or thin string as a tourniquet.
+intrebari:
+- i: What about a small cut?
+  r: Rinse with clean water, dry around it, put on a plaster. Ask a doctor about a tetanus jab.
+planb: No first aid kit? A clean T-shirt, a towel, the pressure of your hand. Pressing matters more than the material.

@@ -1,0 +1,31 @@
+baza: 4b5d8eaa44
+rezumat: Oil, water and caustic soda weighed to the gram. The soda is used up in the reaction, if the recipe is right.
+timp: 2 hours, plus 4-6 weeks
+pericole:
+- Caustic soda blinds and burns skin. Sealed goggles, long gloves, long sleeves, open window, no children or pets.
+- Pour the soda into the water, never water onto soda. It boils and spurts.
+- 'No aluminium containers: it releases hydrogen, which explodes.'
+- 'Soda on skin or in the eyes: rinse continuously with water and call 112. Don''t use vinegar.'
+materiale:
+- 1,000 g olive oil
+- 128 g pure sodium hydroxide, 300 g cold distilled water
+- Precise scales, stainless steel or thick plastic containers, stick blender, silicone mould
+pasi:
+- titlu: Check the recipe
+  text: Enter the amounts in an online soap calculator. Every oil needs a different amount of soda.
+- titlu: Make the lye
+  text: Pour the soda slowly into the cold water, stirring, under an extractor hood or outdoors. It heats up to 80 degrees. Let it come down to 35-40.
+- titlu: Warm the oil
+  text: Also to 35-40 degrees.
+- titlu: Mix
+  text: Pour the lye into the oil. Blend in short bursts until it leaves a trace, like custard.
+- titlu: Pour into the mould
+  text: Cover and leave for 24-48 hours.
+- titlu: Cut and cure
+  text: With gloves on. Keep the bars in the air for 4-6 weeks.
+- titlu: Check
+  text: 'With pH paper, on wet soap: 8-10 is fine. Above 11, or with pockets of liquid or crystals, don''t use it.'
+greseli:
+- Measuring with a spoon instead of scales.
+- Using a drain cleaner with additives.
+planb: 'Without soda: buy ready-made soap base, melt it and add what you like. Children can do it too, with an adult.'

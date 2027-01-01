@@ -1,0 +1,24 @@
+baza: cb4ab15263
+rezumat: The right tip and straight pressure matter more than strength.
+timp: 10 minutes
+pericole:
+- Don't hold the workpiece in your palm while you drive a screw. If it slips, the screwdriver goes into your hand.
+- For any electrical work, turn off the power first. An insulated handle does not replace switching off the breaker.
+materiale:
+- Flat and cross-head screwdrivers in several sizes
+pasi:
+- titlu: Match the tip
+  text: It should fill the screw head and not wobble. Try two or three sizes until you find the right one.
+- titlu: Hold the work still
+  text: Put it on a table or clamp it in a vice.
+- titlu: Keep the screwdriver straight
+  text: It should be in line with the screw. One hand pushes and turns, the other guides the shaft.
+- titlu: Turn the right way
+  text: Clockwise to tighten, anticlockwise to loosen. This works for almost all screws.
+- titlu: Stop in time
+  text: Once the head is seated, give it no more than another quarter turn. More than that splits the wood or strips the thread.
+greseli:
+- Using a tip that is too small and stripping the head.
+- Using the screwdriver as a chisel or a lever.
+- Driving a screw straight into hardwood without a pilot hole.
+planb: If the screw won't move, push hard and tighten it slightly before you loosen it. For rusty ones, use penetrating oil and wait 15 minutes.

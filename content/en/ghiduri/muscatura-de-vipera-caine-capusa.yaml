@@ -1,0 +1,23 @@
+baza: 4c40583b86
+rezumat: 'Viper: keep still and call 112. Dog: wash the wound for 15 minutes and see a doctor. Tick: take it out quickly, pulling straight.'
+timp: 5 minutes, learn it now
+pericole:
+- For a viper bite, don't cut, don't suck, don't use ice and don't apply a tourniquet.
+- Any bite from an unknown animal needs a doctor the same day, because of rabies.
+pasi:
+- titlu: 'Viper: calm them down'
+  text: Sit the person down and keep them still. Movement spreads the venom. Move away from the snake and don't try to catch it.
+- titlu: 'Viper: immobilise'
+  text: Take off rings and watch. Keep the arm or leg still, as you would with a fracture. Call 112.
+- titlu: 'Dog: wash'
+  text: Soap and water, 15 minutes, even if the wound is small. Then cover it with a clean dressing.
+- titlu: 'Dog: ask, then go'
+  text: Ask the owner about the dog's rabies vaccine. The doctor decides about your vaccine and about tetanus.
+- titlu: 'Tick: take it out'
+  text: Grip it with fine tweezers as close to the skin as possible and pull straight up, steadily, without twisting.
+- titlu: 'Tick: afterwards'
+  text: Disinfect, note the date and take a photo. See a doctor if a spreading red patch or a fever appears in the following weeks.
+greseli:
+- Putting oil, alcohol or a flame on the tick.
+- Waiting for rabies symptoms. Once they appear, there is no treatment.
+planb: In the mountains without signal, two of you stay and someone else goes for help. A person bitten by a viper walks only if there is no other way.

@@ -1,0 +1,23 @@
+baza: 1672e556f2
+rezumat: You twist two strands one way and wrap them around each other the opposite way. Then they can't come undone.
+timp: 1 hour
+pericole:
+- Rope made like this is for tying light things. Don't hang from it and don't lift loads with it.
+materiale:
+- 'Long fibres: dried nettle, bark from a fallen lime tree, hemp or flax'
+- Water
+pasi:
+- titlu: Prepare the fibres
+  text: Peel the skin off the dry stem and rub it between your palms until only the fibres are left. Work them dry or barely damp. Rope made from wet fibres goes slack as it dries.
+- titlu: Fold a bundle
+  text: Hold it a third of the way along, not in the middle, so that the strands run out one at a time.
+- titlu: Twist and wrap
+  text: Twist the top strand away from you, then bring it over the other one towards you. Keep repeating the same movement.
+- titlu: Add fibres
+  text: When a strand gets thin, lay a new bundle alongside it and twist them together for a few centimetres.
+- titlu: Finish
+  text: Tie a knot at the end, pull hard so that it settles and trim the fibres that stick out.
+greseli:
+- Adding new fibres to both strands in the same place. That's where it breaks.
+- Twisting too loosely.
+planb: For a thicker rope, fold the finished cord and repeat the same movement.

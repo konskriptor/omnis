@@ -1,0 +1,23 @@
+baza: 8fef68416d
+rezumat: Don't touch them. Cut the power first, then call 112 and check whether they are breathing.
+timp: 5 minutes, learn it now
+pericole:
+- If you touch them while they are still connected to the current, you will be electrocuted too.
+- 'Fallen cable or high-voltage line: stay tens of metres away and call 112. There is no safe way to help.'
+pasi:
+- titlu: Cut the power
+  text: At the consumer unit, or unplug the appliance if you can do it without touching the person.
+- titlu: If you can't cut it, household current only
+  text: Stand on something dry and insulating, and push the source away with a dry wooden or plastic object. Never metal or anything wet.
+- titlu: Call 112
+  text: Say it is an electric shock.
+- titlu: Check
+  text: Once the power is off, see whether they respond and breathe. If they are not breathing normally, start CPR.
+- titlu: The burns
+  text: 'Look for two: where the current went in and where it came out. Cool them with water only when you are sure the power is off.'
+- titlu: Go to hospital
+  text: Always, even if they feel fine. The current can affect the heart and the inside of the body without leaving marks on the skin.
+greseli:
+- Pulling the person by the hand.
+- Switching the breaker back on before you find the cause.
+planb: In a car next to a fallen cable? Stay inside and call 112.

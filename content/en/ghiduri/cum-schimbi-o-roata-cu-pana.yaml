@@ -1,0 +1,31 @@
+baza: 85346b2c74
+rezumat: Loosen the wheel bolts with the wheel on the ground, raise the car, swap the wheel, then tighten crosswise.
+timp: 30 minutes
+pericole:
+- Stop well away from traffic, on firm, level ground. Hazard lights, high-vis vest, warning triangle. On a motorway, get behind the barrier and call for help; don't change a wheel next to traffic.
+- Don't put any part of your body under the car while it is on the jack. Passengers get out.
+materiale:
+- Spare wheel, jack, wheel brace
+- Locking wheel nut key, if the car has one
+- Gloves and torch
+pasi:
+- titlu: Secure the car
+  text: Pull the handbrake, put it in gear or in P, and block the diagonally opposite wheel with a stone.
+- titlu: Loosen the bolts
+  text: With the wheel on the ground, turn them anticlockwise about a quarter turn. Don't take them out yet.
+- titlu: Raise the car
+  text: Put the jack at the marked point on the sill nearest the wheel. Lift until the wheel is off the ground.
+- titlu: Swap the wheel
+  text: Take out the bolts and remove the wheel. Slide the removed wheel under the sill as a safeguard. Fit the spare and tighten the bolts by hand.
+- titlu: Lower it a little and tighten
+  text: Take the wheel out from under the sill and lower the car until the wheel just touches the ground. Tighten in a star pattern, then lower it fully and tighten once more, hard.
+- titlu: Check after driving
+  text: Check the pressure at the first petrol station. Tighten again after about 50 kilometres. A narrow spare has a speed limit, printed on it.
+greseli:
+- Loosening the bolts with the car raised. It can fall off the jack.
+- Putting the jack under the sill, but not at the marked point.
+- Greasing the bolts with oil or petroleum jelly.
+imagine:
+  alt: The star pattern for five bolts
+  text: Tighten in a star pattern, not in a circle, so that the wheel sits straight.
+planb: Only a repair kit in the car? It works for punctures in the middle of the tread, not for cuts in the sidewall. Then drive slowly, straight to a tyre shop.

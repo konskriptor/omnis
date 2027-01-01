@@ -1,0 +1,30 @@
+baza: c36c2709a1
+rezumat: What you need to know before your first bead. The first time, weld next to someone with experience.
+timp: 1 day of practice
+pericole:
+- The arc burns eyes and skin within seconds. A suitable mask, gloves, thick cotton clothes, boots.
+- Risk of electric shock and fire. A dry place, nothing flammable for several metres and an extinguisher next to you.
+- 'Don''t weld containers that have held fuel. They explode. Don''t weld galvanised sheet without extraction: the fumes are toxic.'
+materiale:
+- Inverter welder, 2.5 mm rutile electrodes
+- Mask, gloves, chipping hammer, brush
+- Pieces of 4-5 mm steel to practise on
+pasi:
+- titlu: Clean the metal
+  text: No rust, paint or oil. Attach the earth clamp to clean metal, close to the work.
+- titlu: Set the current
+  text: For a 2.5 mm electrode, about 60-90 amps. Check the electrode box.
+- titlu: Strike the arc
+  text: Mask down, then scratch the electrode like a match and lift it slightly.
+- titlu: Keep the arc short
+  text: The gap is about the thickness of the electrode. Tilt it 15-20 degrees in the direction you are moving.
+- titlu: Move steadily
+  text: Drag slowly, watching the molten pool, not the light.
+- titlu: Remove the slag
+  text: After it cools, with safety glasses on. A good bead has even ripples.
+- titlu: Keep watch
+  text: Check the area for another half an hour. Fires start after you have left.
+greseli:
+- 'The electrode sticks: too little current or too slow a hand.'
+- 'You burn through the sheet: too much current.'
+planb: For anything that must carry load, such as ladders, tow hooks, frames or balconies, use a certified welder.

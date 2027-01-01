@@ -1,0 +1,24 @@
+baza: 1a1ac1afbb
+rezumat: An airy, level spot, a few hours of rest and only then the plug.
+timp: 30 minutes
+pericole:
+- It is heavy. Move it with two people. Don't plug it into an extension lead.
+materiale:
+- Spirit level, spanner for the feet
+pasi:
+- titlu: Choose the spot
+  text: Away from the cooker, stove and sun. Leave the space given in the manual, usually a few centimetres behind and above.
+- titlu: Transport it upright
+  text: If it has been lying down, leave it standing for at least 4 hours before you switch it on, or as long as the manual says.
+- titlu: Remove the packaging
+  text: Tapes, polystyrene, brackets. Wash the inside with water and bicarbonate of soda.
+- titlu: Level it
+  text: Turn the front feet. Slightly higher at the front, so that the door closes by itself.
+- titlu: Switch on
+  text: An earthed socket. Wait a few hours before you put food in.
+- titlu: Set it
+  text: Fridge at 4 degrees, freezer at -18. Check with a thermometer.
+greseli:
+- Filling it with warm food straight away.
+- Pushing it against the wall, so it overheats.
+planb: Does the door open on the wrong side? On many models you can swap the hinges. See the manual.

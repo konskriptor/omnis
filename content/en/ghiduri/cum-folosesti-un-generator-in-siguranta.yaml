@@ -1,0 +1,30 @@
+baza: 22feaac8b4
+rezumat: Outdoors, at least 6 metres from doors and windows, with appliances plugged straight into it.
+timp: 15 minutes
+pericole:
+- Never in the house, garage, cellar or on a balcony, not even with a window open. Carbon monoxide kills within minutes.
+- Don't plug it into a wall socket. The current goes out into the grid and can kill an electrician.
+- Refuel only when the engine is off and cold.
+materiale:
+- Generator, heavy-duty outdoor extension lead
+- Battery-powered carbon monoxide alarm, indoors
+- Fire extinguisher, fuel in an approved can
+pasi:
+- titlu: Place it
+  text: Outdoors, level, dry, with the exhaust pointing away from the house, at least 6 metres away. Under an open-sided cover, out of the rain.
+- titlu: Check it
+  text: Oil, fuel, undamaged cables.
+- titlu: Start it with nothing connected
+  text: Let it run for a few minutes to settle.
+- titlu: Connect appliances one at a time
+  text: Start with the largest. A fridge needs several times its rated power to start.
+- titlu: Stay below the limit
+  text: Add up the watts and stop at 70-80% of the generator's rating.
+- titlu: Shut it down properly
+  text: Unplug the appliances, let it run for a minute with no load, then switch off.
+- titlu: Maintain it
+  text: Run it once a month for 15 minutes. Change the oil and drain old fuel.
+greseli:
+- Leaving an extension reel half wound. It melts.
+- Keeping the fuel can next to the hot engine.
+planb: Want to power the house? An electrician fits a transfer switch, which separates the house from the grid.

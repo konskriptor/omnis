@@ -1,0 +1,26 @@
+baza: 6a1eda9f8b
+rezumat: You replace an old lamp holder with an identical one. For new wiring from the ceiling, call an electrician.
+timp: 30 minutes
+pericole:
+- Danger of death. Turn off the breaker and check with a tester, first somewhere live, then here.
+- Stop if the wires are burnt, crumbling or you don't recognise them.
+materiale:
+- A new lamp holder of the same size
+- Two-probe tester, small insulated screwdriver, connector block
+pasi:
+- titlu: Switch off and check
+  text: Breaker off, a note on the consumer unit, tester on the wires.
+- titlu: Take a photo
+  text: So you can see where each wire goes.
+- titlu: Undo the old holder
+  text: Loosen the contact screws and take out the wires.
+- titlu: Connect the wires
+  text: Live goes to the centre contact, at the bottom. Neutral, blue, to the thread around it. Green-yellow to the metal part of the lamp.
+- titlu: Check
+  text: No bare wire visible, screws tight, the cable clamped so that it doesn't pull on the contacts.
+- titlu: Fit it and test
+  text: Close the holder, put in the bulb, then switch on the breaker.
+greseli:
+- Connecting live to the thread. You touch the bulb and get a shock.
+- Leaving a metal body without an earth.
+planb: 'The simplest solution: a holder with push-in terminals and illustrated instructions, or a new lamp fitted by an electrician.'

@@ -1,0 +1,28 @@
+baza: eaca9d11c1
+rezumat: Fit the tap to the sink before you set it in place, then connect the waste and the water.
+timp: 2-3 hours
+pericole:
+- Turn off the water at the valves under the sink or at the meter.
+- Safety glasses when cutting the worktop. Check for cables or pipes underneath.
+materiale:
+- Sink, tap, trap with waste fitting, hoses
+- Sanitary silicone, screwdriver, spanners, jigsaw
+pasi:
+- titlu: Mark the cut-out
+  text: Use the template in the box. Check the distance to the wall and to the cabinet below.
+- titlu: Cut the worktop
+  text: Drill the corners, cut with the jigsaw and seal the cut edge with silicone so that it doesn't swell.
+- titlu: Fit the tap and the waste
+  text: On the sink, while it is still on the table. It is much easier.
+- titlu: Set the sink in place
+  text: Sealing tape or a bead of silicone under the rim, then tighten the clips underneath, one after another.
+- titlu: Connect the waste
+  text: The trap is tightened by hand, with the seals straight. The pipe slopes gently down towards the wall.
+- titlu: Connect the water
+  text: Hot on the left, cold on the right. Tighten by hand plus a quarter turn.
+- titlu: Test
+  text: Fill the sink, let it drain and check every joint with dry paper.
+greseli:
+- Cutting the worktop without checking the cabinet below.
+- Using the sink before the silicone has cured, 24 hours.
+planb: 'Does the sink sit on the cabinet, not in a worktop? Skip the cut-out: place it on the cabinet frame and fix it with brackets.'

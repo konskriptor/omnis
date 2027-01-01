@@ -1,0 +1,23 @@
+baza: 3017b91155
+rezumat: A single screw holds the cylinder. Take it out, turn the key slightly and the cylinder slides out.
+timp: 15 minutes
+materiale:
+- A new cylinder of the same dimensions
+- Cross-head screwdriver, ruler
+pasi:
+- titlu: Measure
+  text: From the middle of the screw to each end, for example 30/40 mm. The cylinder should not stick out more than 2-3 mm.
+- titlu: Remove the screw
+  text: It is on the edge of the door, below the latch, level with the cylinder.
+- titlu: Pull out the cylinder
+  text: Insert the key, turn it about 15-20 degrees and pull. The tongue in the middle must line up with the cylinder.
+- titlu: Insert the new one
+  text: With the key slightly turned, until the screw hole lines up.
+- titlu: Fit the screw
+  text: Don't tighten it hard. Try the key first.
+- titlu: Test with the door open
+  text: From both sides, several times, then close it.
+greseli:
+- Testing for the first time with the door closed.
+- Buying a cylinder that is too long and easy to snap from outside.
+planb: Key broken inside the cylinder? Try fine pliers or a thin jigsaw blade. If it won't come out, replace the cylinder.

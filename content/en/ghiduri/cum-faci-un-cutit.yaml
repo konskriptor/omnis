@@ -1,0 +1,30 @@
+baza: cb048a02c8
+rezumat: From a strip of steel that is already hardened, you get the shape by cutting and filing, without forging.
+timp: 1 day
+pericole:
+- Safety glasses and a particle mask (FFP2 or better), not just a simple dust mask. Don't wear loose gloves with machines that have a disc.
+- Rags with linseed oil can catch fire by themselves. Dry them spread out, outdoors.
+- Check the law before you carry a fixed-blade knife. In public it may be illegal.
+materiale:
+- An old saw blade or a strip of tool steel, 3-4 mm
+- Angle grinder or hacksaw, files, sandpaper
+- Hardwood for the handle, rivets, epoxy glue
+pasi:
+- titlu: Draw it
+  text: Make a cardboard pattern, hold it in your hand, then trace it onto the steel. A blade of 8-10 cm is easy to use.
+- titlu: Cut the shape
+  text: Stay one millimetre outside the line. Cool the steel in water often so that it keeps its hardness.
+- titlu: File the outline
+  text: Down to the line, with no sharp corners at the handle.
+- titlu: Make the bevel
+  text: File both faces towards the edge, evenly. Leave the edge one millimetre thick.
+- titlu: Drill for the rivets
+  text: Two or three holes in the handle. Hardened steel needs a carbide bit, slowly, with oil.
+- titlu: Fit the handle
+  text: Glue on the wooden scales, set the rivets, clamp for 24 hours, then round it off and apply linseed oil.
+- titlu: Sharpen last
+  text: Follow the guide on sharpening.
+greseli:
+- Overheating the steel. Where it turns blue, it has gone soft.
+- Sharpening before the handle is on, and cutting yourself.
+planb: 'Simpler: buy a ready-made blade and make only the handle.'

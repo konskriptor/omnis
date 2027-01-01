@@ -1,0 +1,33 @@
+baza: f55958e3f4
+rezumat: The right bit, the right speed, and hammer action only for masonry. The rest is patience.
+timp: 20 minutes
+pericole:
+- Check the wall with a detector. Don't drill above, below or level with sockets and switches, or near pipes.
+- Wear safety glasses. No loose gloves, wide sleeves or loose hair near the bit.
+- Unplug the drill or take out the battery when you change the bit.
+materiale:
+- Drill and safety glasses
+- 'A bit for the material: wood, metal or masonry'
+- Pencil, tape measure, paper tape
+- Wall plugs and screws
+pasi:
+- titlu: Choose the bit
+  text: A wood bit has a sharp point in the middle. A metal bit is shiny or dark. A masonry bit has a widened tip made of a different metal.
+- titlu: Mark the spot and the depth
+  text: Draw an X with the pencil. Stick a piece of tape on the bit at the length of the plug plus a few millimetres.
+- titlu: Set the drill
+  text: For wood and metal, no hammer. For concrete and solid brick, with hammer. For hollow brick and tiles, without. Check that it turns clockwise.
+- titlu: Start slowly
+  text: Put the tip on the X, hold the drill straight with both hands and start at low speed. Speed up once the bit has bitten.
+- titlu: Let the bit do the work
+  text: Push steadily, without leaning your body weight on it. Pull it out now and then to clear the dust.
+- titlu: Pull it out while it turns
+  text: Draw the bit out while it is still spinning. Clean the dust from the hole, push the plug in flush with the wall and drive the screw.
+greseli:
+- Drilling metal at high speed. Go slowly, with a drop of oil.
+- Using hammer action on tiles and cracking them.
+- Making the hole shorter than the plug.
+intrebari:
+- i: What if I hit something hard?
+  r: Stop. It may be rebar, a pipe or a cable. Move the hole a few centimetres.
+planb: Hole too big? Use a thicker plug. For something light, fill it with filler or chemical anchor and drill again once it is dry.

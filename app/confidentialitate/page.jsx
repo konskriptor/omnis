@@ -1,5 +1,6 @@
 import { EMAIL, OPERATOR } from '@/lib/contact';
-export const metadata = { title: 'Politica de confidențialitate' };
+import { meta } from '@/lib/pagina';
+export const metadata = meta('ro', 'confidentialitate', 'Politica de confidențialitate');
 export default function Confidentialitate() {
   const email = EMAIL();
   return (

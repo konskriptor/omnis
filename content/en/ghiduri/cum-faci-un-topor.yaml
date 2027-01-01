@@ -1,0 +1,28 @@
+baza: 14b0090316
+rezumat: At home you can realistically make the handle and fit it. The head is forged by a blacksmith or bought.
+timp: 1 day
+pericole:
+- A badly fixed head flies off. Check it before every use.
+- Rags with linseed oil can catch fire by themselves. Dry them spread out, outdoors.
+- Forging needs a workshop, equipment and training. Don't improvise it.
+materiale:
+- An old or new axe head
+- Ash or hornbeam, dry, with straight grain
+- Drawknife or plane, a wooden wedge and a metal one
+pasi:
+- titlu: Clean the head
+  text: Wire brush and vinegar for the rust. Throw it away if it has cracks.
+- titlu: Choose the wood
+  text: The grain runs along the handle, with no knots. If the grain runs out to the side, the handle snaps.
+- titlu: Shape the handle
+  text: Oval, slightly thicker at the end so that it doesn't slip. 40 cm for a hatchet, 70-80 cm for an axe.
+- titlu: Fit the eye
+  text: Thin the end until it goes in tightly, driving the head on from below by striking the other end of the handle.
+- titlu: Drive in the wedge
+  text: Cut a slot in the end, tap in the wooden wedge with glue, then the metal one at an angle.
+- titlu: Finish
+  text: 'Trim what sticks out, sandpaper, linseed oil. Don''t varnish it: it gets slippery.'
+greseli:
+- Using wet wood. It shrinks and the head comes loose.
+- Soaking the head in water to swell the wood. It lasts only a day.
+planb: Ready-made handles are sold in any hardware shop. Take the head with you to check the fit.

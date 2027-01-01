@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { catalog } from '@/lib/date';
-export const metadata = { title: 'Despre proiect' };
+import { meta } from '@/lib/pagina';
+export const metadata = meta('ro', 'despre', 'Despre proiect');
 export default async function Despre() {
   const { ghiduri, categorii } = await catalog(), gata = ghiduri.filter((g) => g.gata).length;
   return (

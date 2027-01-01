@@ -1,8 +1,9 @@
+import { T } from '@/lib/limba';
 import { numeLimba, traducere } from '@/lib/limbi';
-export const Limba = ({ l }) => <abbr className="limba" title={'În ' + numeLimba(l)}>{l.toUpperCase()}</abbr>;
-export const Traduce = ({ url, limbi, titlu }) => {
-  const t = limbi.includes('ro') ? null : traducere(url);
-  return t && <a className="traduce" href={t} rel="noreferrer" aria-label={'Tradu în română: ' + titlu}>Tradu în română</a>;
+export const Limba = ({ l, in_ = 'ro' }) => <abbr className="limba" title={T(in_)('În ' + numeLimba(l))}>{l.toUpperCase()}</abbr>;
+export const Traduce = ({ url, limbi, titlu, in_ = 'ro' }) => {
+  const t = limbi.includes(in_) ? null : traducere(url, in_), f = T(in_)('Tradu în română');
+  return t && <a className="traduce" href={t} rel="noreferrer" aria-label={f + ': ' + titlu}>{f}</a>;
 };
 export default function Resurse({ lista }) {
   return (

@@ -1,0 +1,310 @@
+{
+ "cum-suni-la-112-si-ce-spui": {
+  "slug": "how-to-call-112-and-what-to-say",
+  "titlu": "How to call 112 and what to say"
+ },
+ "resuscitare-rcp-si-defibrilator": {
+  "slug": "cpr-and-defibrillator",
+  "titlu": "CPR and using a defibrillator"
+ },
+ "inec-cu-mancare-adult-copil-sugar": {
+  "slug": "choking-adult-child-baby",
+  "titlu": "Choking: adult, child, baby"
+ },
+ "cum-opresti-o-sangerare": {
+  "slug": "how-to-stop-bleeding",
+  "titlu": "How to stop bleeding"
+ },
+ "arsuri": {
+  "slug": "burns",
+  "titlu": "Burns"
+ },
+ "hipotermie-si-insolatie": {
+  "slug": "hypothermia-and-heatstroke",
+  "titlu": "Hypothermia and heatstroke"
+ },
+ "electrocutare-ce-faci-si-ce-nu": {
+  "slug": "electric-shock-what-to-do",
+  "titlu": "Electric shock: what to do and what not to do"
+ },
+ "intoxicatie-cu-monoxid-de-carbon": {
+  "slug": "carbon-monoxide-poisoning",
+  "titlu": "Carbon monoxide poisoning"
+ },
+ "muscatura-de-vipera-caine-capusa": {
+  "slug": "viper-dog-and-tick-bites",
+  "titlu": "Viper, dog and tick bites"
+ },
+ "cum-aprinzi-focul-metode-amnar-vreascuri-vreme-umeda": {
+  "slug": "how-to-start-a-fire",
+  "titlu": "How to start a fire: methods, ferro rod, kindling, wet weather"
+ },
+ "cum-faci-un-adapost-sau-cort-din-materiale-din-natura": {
+  "slug": "how-to-build-a-natural-shelter",
+  "titlu": "How to build a shelter from natural materials"
+ },
+ "cum-iti-faci-un-cort-din-prelata": {
+  "slug": "how-to-pitch-a-tarp-shelter",
+  "titlu": "How to pitch a tarp shelter"
+ },
+ "cum-faci-un-filtru-de-apa-si-cum-o-faci-buna-de-baut": {
+  "slug": "how-to-filter-and-purify-water",
+  "titlu": "How to filter water and make it safe to drink"
+ },
+ "cum-faci-noduri-12-noduri-de-baza": {
+  "slug": "five-basic-knots",
+  "titlu": "How to tie knots: 5 basic knots"
+ },
+ "cum-faci-o-franghie-din-fibre-vegetale": {
+  "slug": "how-to-make-rope-from-plant-fibres",
+  "titlu": "How to make rope from plant fibres"
+ },
+ "cum-faci-un-arc": {
+  "slug": "how-to-make-a-bow",
+  "titlu": "How to make a bow"
+ },
+ "cum-faci-sageti-pentru-arc": {
+  "slug": "how-to-make-arrows",
+  "titlu": "How to make arrows"
+ },
+ "cum-functioneaza-capcanele-de-hrana": {
+  "slug": "how-food-traps-work",
+  "titlu": "How food traps work"
+ },
+ "cum-faci-un-cutit-fara-fier-silex-os-lemn": {
+  "slug": "how-to-make-a-knife-without-metal",
+  "titlu": "How to make a knife without metal: flint, bone, wood"
+ },
+ "cum-faci-un-topor-fara-fier": {
+  "slug": "how-to-make-a-stone-axe",
+  "titlu": "How to make a stone axe"
+ },
+ "rucsacul-de-urgenta-pentru-72-de-ore": {
+  "slug": "72-hour-emergency-bag",
+  "titlu": "The 72-hour emergency bag"
+ },
+ "ce-faci-o-saptamana-fara-curent-apa-sau-gaz": {
+  "slug": "a-week-without-power-water-or-gas",
+  "titlu": "A week without power, water or gas"
+ },
+ "plante-salbatice-comestibile-din-romania": {
+  "slug": "edible-wild-plants-of-romania",
+  "titlu": "Edible wild plants of Romania"
+ },
+ "ciuperci-de-ce-nu-le-culegi-dupa-poze": {
+  "slug": "why-not-to-pick-mushrooms-from-photos",
+  "titlu": "Mushrooms: why you shouldn't pick them from photos"
+ },
+ "teava-sparta-primele-10-minute": {
+  "slug": "burst-pipe-first-10-minutes",
+  "titlu": "Burst pipe: the first 10 minutes"
+ },
+ "unde-opresti-apa-gazul-si-curentul": {
+  "slug": "where-to-shut-off-water-gas-and-power",
+  "titlu": "Where to shut off water, gas and power"
+ },
+ "cum-folosesti-un-generator-in-siguranta": {
+  "slug": "how-to-use-a-generator-safely",
+  "titlu": "How to use a generator safely"
+ },
+ "semnale-de-salvare-si-cum-chemi-salvamont": {
+  "slug": "distress-signals-and-mountain-rescue",
+  "titlu": "Distress signals and how to call mountain rescue"
+ },
+ "cum-te-porti-daca-intalnesti-un-urs": {
+  "slug": "what-to-do-if-you-meet-a-bear",
+  "titlu": "What to do if you meet a bear"
+ },
+ "cum-pornesti-masina-cu-cabluri": {
+  "slug": "how-to-jump-start-a-car",
+  "titlu": "How to jump-start a car"
+ },
+ "cum-schimbi-o-roata-cu-pana": {
+  "slug": "how-to-change-a-flat-tyre",
+  "titlu": "How to change a flat tyre"
+ },
+ "cum-schimbi-un-robinet": {
+  "slug": "how-to-replace-a-tap",
+  "titlu": "How to replace a tap"
+ },
+ "paine-simpla-cu-drojdie": {
+  "slug": "simple-yeast-bread",
+  "titlu": "Simple yeast bread"
+ },
+ "cum-alegi-echipamentul-pentru-drumetie": {
+  "slug": "how-to-choose-hiking-gear",
+  "titlu": "How to choose hiking gear"
+ },
+ "cum-schimbi-un-butuc-de-usa": {
+  "slug": "how-to-replace-a-door-lock-cylinder",
+  "titlu": "How to replace a door lock cylinder"
+ },
+ "cum-reglezi-balamalele-unui-dulap": {
+  "slug": "how-to-adjust-cupboard-hinges",
+  "titlu": "How to adjust cupboard hinges"
+ },
+ "cum-aranjezi-un-pat": {
+  "slug": "how-to-make-a-bed",
+  "titlu": "How to make a bed"
+ },
+ "cum-scapi-de-mucegai": {
+  "slug": "how-to-get-rid-of-mould",
+  "titlu": "How to get rid of mould"
+ },
+ "cum-montezi-o-chiuveta": {
+  "slug": "how-to-install-a-kitchen-sink",
+  "titlu": "How to install a kitchen sink"
+ },
+ "cum-schimbi-un-furtun-de-dus": {
+  "slug": "how-to-replace-a-shower-hose",
+  "titlu": "How to replace a shower hose"
+ },
+ "cum-desfunzi-o-chiuveta-sau-un-wc": {
+  "slug": "how-to-unblock-a-sink-or-toilet",
+  "titlu": "How to unblock a sink or toilet"
+ },
+ "cum-schimbi-un-bec": {
+  "slug": "how-to-change-a-light-bulb",
+  "titlu": "How to change a light bulb"
+ },
+ "cum-schimbi-o-priza": {
+  "slug": "how-to-replace-a-socket",
+  "titlu": "How to replace a wall socket"
+ },
+ "cum-montezi-o-dulie": {
+  "slug": "how-to-replace-a-lamp-holder",
+  "titlu": "How to replace a lamp holder"
+ },
+ "cum-e-facuta-instalatia-electrica-a-unei-case": {
+  "slug": "how-house-wiring-works",
+  "titlu": "How house wiring works"
+ },
+ "cum-faci-focul-in-soba": {
+  "slug": "how-to-light-a-stove",
+  "titlu": "How to light a wood stove"
+ },
+ "cum-faci-un-filtru-de-aer": {
+  "slug": "how-to-make-an-air-filter",
+  "titlu": "How to make an air filter"
+ },
+ "racitor-de-aer-facut-acasa": {
+  "slug": "homemade-air-cooler",
+  "titlu": "Homemade air cooler"
+ },
+ "radiator-electric-cum-functioneaza-si-cum-il-repari": {
+  "slug": "electric-heater-how-it-works-and-what-to-check",
+  "titlu": "Electric heater: how it works and what you can check"
+ },
+ "cum-montezi-un-frigider": {
+  "slug": "how-to-install-a-fridge",
+  "titlu": "How to install a fridge"
+ },
+ "cum-montezi-o-masina-de-spalat": {
+  "slug": "how-to-install-a-washing-machine",
+  "titlu": "How to install a washing machine"
+ },
+ "curge-apa-de-la-masina-de-spalat": {
+  "slug": "washing-machine-leaking",
+  "titlu": "Washing machine leaking water"
+ },
+ "cum-faci-un-acoperis": {
+  "slug": "how-a-roof-is-built",
+  "titlu": "How a roof is built"
+ },
+ "cum-faci-caramida-din-pamant": {
+  "slug": "how-to-make-mud-bricks",
+  "titlu": "How to make mud bricks"
+ },
+ "cum-folosesti-o-surubelnita": {
+  "slug": "how-to-use-a-screwdriver",
+  "titlu": "How to use a screwdriver"
+ },
+ "tipuri-de-suruburi-capete-si-dibluri": {
+  "slug": "types-of-screws-heads-and-wall-plugs",
+  "titlu": "Types of screws, heads and wall plugs"
+ },
+ "cum-folosesti-o-bormasina": {
+  "slug": "how-to-use-a-drill",
+  "titlu": "How to use a drill"
+ },
+ "cum-ascuti-un-cutit": {
+  "slug": "how-to-sharpen-a-knife",
+  "titlu": "How to sharpen a knife"
+ },
+ "cum-ascuti-un-topor": {
+  "slug": "how-to-sharpen-an-axe",
+  "titlu": "How to sharpen an axe"
+ },
+ "cum-alegi-si-folosesti-o-drujba": {
+  "slug": "how-to-choose-and-use-a-chainsaw",
+  "titlu": "How to choose and use a chainsaw"
+ },
+ "vaselina-wd-40-si-altele-ce-pui-si-unde": {
+  "slug": "grease-wd-40-and-others-what-goes-where",
+  "titlu": "Grease, WD-40 and others: what goes where"
+ },
+ "cum-scoti-un-surub-rupt-sau-tocit": {
+  "slug": "how-to-remove-a-broken-or-stripped-screw",
+  "titlu": "How to remove a broken or stripped screw"
+ },
+ "cum-masori-ruleta-subler-nivela-multimetru": {
+  "slug": "how-to-measure-tape-calliper-level-multimeter",
+  "titlu": "How to measure: tape, calliper, spirit level, multimeter"
+ },
+ "cum-faci-o-cutie-din-lemn": {
+  "slug": "how-to-make-a-wooden-box",
+  "titlu": "How to make a wooden box"
+ },
+ "cum-faci-o-mobila-simpla": {
+  "slug": "how-to-make-simple-furniture",
+  "titlu": "How to make simple furniture"
+ },
+ "cum-faci-un-pat": {
+  "slug": "how-to-build-a-bed",
+  "titlu": "How to build a bed frame"
+ },
+ "cum-faci-un-cutit": {
+  "slug": "how-to-make-a-knife",
+  "titlu": "How to make a knife"
+ },
+ "cum-faci-un-topor": {
+  "slug": "how-to-make-an-axe",
+  "titlu": "How to make an axe"
+ },
+ "cum-lipesti-cu-letcon-sau-pistol-de-lipit": {
+  "slug": "how-to-solder",
+  "titlu": "How to solder with an iron or a soldering gun"
+ },
+ "cum-sudezi-cu-un-aparat-standard-electrod": {
+  "slug": "how-to-stick-weld",
+  "titlu": "How to stick weld (electrode welding)"
+ },
+ "cum-faci-sapun": {
+  "slug": "how-to-make-soap",
+  "titlu": "How to make soap"
+ },
+ "cum-faci-detergent-de-rufe": {
+  "slug": "how-to-make-laundry-detergent",
+  "titlu": "How to make laundry detergent"
+ },
+ "cum-faci-sampon": {
+  "slug": "how-to-make-shampoo",
+  "titlu": "How to make shampoo"
+ },
+ "cum-faci-o-lumanare": {
+  "slug": "how-to-make-a-candle",
+  "titlu": "How to make a candle"
+ },
+ "cum-faci-hartie": {
+  "slug": "how-to-make-paper",
+  "titlu": "How to make paper"
+ },
+ "cum-cosi-o-haina": {
+  "slug": "how-to-sew-a-garment",
+  "titlu": "How to sew a garment"
+ },
+ "cum-cosi-un-nasture-si-un-fermoar": {
+  "slug": "how-to-sew-on-a-button-and-a-zip",
+  "titlu": "How to sew on a button and a zip"
+ }
+}

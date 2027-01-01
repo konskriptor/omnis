@@ -1,0 +1,30 @@
+baza: b0e31e72fa
+rezumat: Hold the blade at the same angle on the stone until you feel a small burr on the other side, then repeat the other way.
+timp: 20 minutes
+pericole:
+- Work slowly and keep your fingers away from the edge. Don't test sharpness by running a finger along the blade.
+- Don't let children work alone.
+materiale:
+- A two-sided whetstone, for example 1000 and 3000 or 6000
+- Water and a damp towel, so that the stone doesn't slip
+- A sheet of paper for the test
+pasi:
+- titlu: Prepare the stone
+  text: If it is a water stone, soak it for 10-15 minutes if the packaging says so. Place it on the damp towel, coarse side up.
+- titlu: Find the angle
+  text: Hold the blade straight up, at 90 degrees. Tilt it by half, then by half again. You are at about 22 degrees. European knives are sharpened at around 20, Japanese ones at around 15.
+- titlu: Sharpen the first side
+  text: Move the blade across the stone from handle to tip, with light pressure and a constant angle. Make 10-15 passes and keep the stone wet.
+- titlu: Look for the burr
+  text: Move your finger lightly from the spine towards the edge, never along it. If you feel a slight roughness on the opposite side, this side is done.
+- titlu: Do the same on the other side
+  text: Same angle, same number of passes, until a burr appears on the first side.
+- titlu: Finish
+  text: Turn the stone to the fine side and repeat with very light pressure, 5-10 passes on each side.
+- titlu: Wash and test
+  text: Wash the blade and wipe it. A good knife cuts the sheet of paper without tearing it.
+greseli:
+- Changing the angle with every pass.
+- Pushing hard. You damage the edge instead of truing it.
+- Sharpening a serrated knife on a stone. That needs a different tool.
+planb: No stone? The unglazed bottom of a ceramic mug works for a quick touch-up, with a few light passes on each side.

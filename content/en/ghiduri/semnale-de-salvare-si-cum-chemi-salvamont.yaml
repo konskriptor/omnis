@@ -1,0 +1,25 @@
+baza: 51bc31dd3a
+rezumat: Call 112 and ask for mountain rescue (Salvamont in Romania). With no signal, send six signals a minute, with a one-minute break.
+timp: 5 minutes
+pericole:
+- Stay where you are after you have called, if the place is safe. If you move, the rescuers will search in vain.
+materiale:
+- Charged phone, whistle, torch
+- Something brightly coloured and an emergency foil blanket
+pasi:
+- titlu: Call 112 or Salvamont
+  text: In Romania, the Salvamont dispatch centre answers day and night on 0725 826 668 (0SALVAMONT). 112 also works through another operator's network. Give the trail, its markings, the last place you recognised, how many you are, who is injured and what the weather is like.
+- titlu: Give your coordinates
+  text: Read them from your maps app or from the “Apel 112” app.
+- titlu: No signal
+  text: Climb a little towards the ridge, if it is safe. Otherwise, whistle or flash a light six times in a minute, then wait a minute.
+- titlu: The rescuers' reply
+  text: Three signals a minute mean they have heard you. Keep going so that they can find you.
+- titlu: For a helicopter
+  text: Both arms raised in a V mean YES, I need help. One arm up and one down means NO. Gather up any light items around you.
+- titlu: While you wait
+  text: Insulate yourself from the ground, put on all your clothes, huddle together and eat a little.
+greseli:
+- Everyone leaving to get help while the injured person is left alone.
+- Draining the battery with other calls.
+planb: 'If there are at least three of you and no signal, one stays with the injured person while another goes with a note: the place, the time and their condition.'

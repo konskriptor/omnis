@@ -1,0 +1,25 @@
+baza: 391a45e050
+rezumat: The layers of a roof and their order, so that you understand the job and can check the builders.
+timp: 10 minutes
+pericole:
+- Falls from roofs kill. Working at height needs a harness, scaffolding and trained people.
+- The structure is calculated by a designer, and the work usually needs a permit.
+pasi:
+- titlu: What holds it up
+  text: The wall plate sits on the wall, posts and purlins carry the weight, rafters give the slope.
+- titlu: The pitch
+  text: It depends on the covering. Tiles need a steeper pitch than sheet metal. The manufacturer states the minimum.
+- titlu: The layers, from the bottom up
+  text: Ceiling, vapour barrier, insulation, air gap for ventilation, breathable membrane, battens, covering.
+- titlu: The air
+  text: It must come in at the eaves and go out at the ridge. Without it, the wood rots.
+- titlu: The weak points
+  text: Water gets in around chimneys, valleys, dormers and at the edges. Those places get metal flashing.
+- titlu: What you can check
+  text: 'From the ground, with binoculars: shifted tiles, lifted sheets, full gutters. From the attic: stains, and light where there shouldn''t be any.'
+- titlu: Temporary repair
+  text: From inside the attic, put a container under the leak and a plastic sheet that leads the water into it. Don't climb onto a wet roof.
+greseli:
+- Pressing the insulation against the membrane, with no air gap.
+- Choosing by price alone, without a written guarantee.
+planb: Has a storm torn off the roof? Cut the power in the wet rooms, take photos for the insurance and call a team with harnesses.

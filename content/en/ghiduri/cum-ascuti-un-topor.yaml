@@ -1,0 +1,27 @@
+baza: 5e5086af99
+rezumat: A file for the shape, a stone for the finish. The edge stays slightly rounded, not thin like a knife's.
+timp: 30 minutes
+pericole:
+- Clamp the axe in a vice. Thick gloves, and always push the file away from you towards the blade, clear of your fingers.
+materiale:
+- Flat file, vice, whetstone
+- Marker pen, safety glasses, gloves
+pasi:
+- titlu: Check it
+  text: If the head has cracks, stop using it.
+- titlu: Clamp it
+  text: Blade up, held firmly, with wood between the jaws.
+- titlu: Colour the edge
+  text: With the marker. Where the colour disappears is where you are working.
+- titlu: File
+  text: Push the file towards the edge, at about 25 degrees, with even strokes. Lift it on the way back.
+- titlu: Turn the blade over
+  text: The same number of strokes on the other side, until the nicks are gone.
+- titlu: Smooth it
+  text: Go over it with the wet stone in small circles, first the coarse side, then the fine one.
+- titlu: Protect it
+  text: 'Wipe, apply a little oil and put on the cover. Check the handle too: the head must not move.'
+greseli:
+- Using a grinder too much. The steel turns blue and soft.
+- Making the edge too thin, so it chips on knots.
+planb: No vice? Hold the axe to the edge of the table with two clamps.

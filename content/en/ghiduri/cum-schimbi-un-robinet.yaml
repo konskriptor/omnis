@@ -1,0 +1,31 @@
+baza: 0fc5886658
+rezumat: 'Replacing a mixer tap at a sink or washbasin: turn off the water, undo the hoses and the nut underneath, then fit the new tap the same way.'
+timp: 1 hour
+pericole:
+- Turn off the water before you undo anything. If the valves under the sink don't close fully, turn off the water at the meter.
+- Move sockets and extension leads from under the sink and keep them dry.
+materiale:
+- New tap and new flexible hoses
+- Open-ended or adjustable spanner; a box spanner for tight spots
+- Bucket, cloths, torch
+pasi:
+- titlu: Turn off the water
+  text: Close the two valves under the sink, clockwise. Open the tap and wait until nothing comes out.
+- titlu: Undo the hoses
+  text: Put the bucket underneath. Undo the hose nuts from the valves on the wall. A little more water will run out.
+- titlu: Remove the old tap
+  text: Under the sink you will find one or two nuts holding it. Undo them and lift the tap out. Clean the limescale off the sink.
+- titlu: Prepare the new tap
+  text: Screw the hoses into it by hand, then tighten gently with the spanner. Check that the seals are in place.
+- titlu: Fix the tap
+  text: Fit the base seal, pass the hoses through the hole and tighten the nut underneath. Ask someone to hold the tap straight.
+- titlu: Connect the water and check
+  text: 'Hot hose on the left, cold on the right. Tighten by hand plus a quarter turn. Open the water slowly and wipe the joints with dry paper: every drop shows.'
+greseli:
+- Overtightening and cutting the seal.
+- Twisting the flexible hoses.
+- Reusing the old hoses. Replace them, they are cheap.
+intrebari:
+- i: How do I know which hose I need?
+  r: Measure the length and take the old end as a sample. Get it slightly longer, so that it isn't stretched.
+planb: Is the tap only dripping? Often a new washer or ceramic cartridge is enough. Take the old part with you to the shop.

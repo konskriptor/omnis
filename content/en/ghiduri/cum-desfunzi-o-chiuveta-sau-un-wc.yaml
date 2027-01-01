@@ -1,0 +1,28 @@
+baza: 6cee3fce20
+rezumat: A plunger clears many blockages, and cleaning the trap clears most of the others. Leave chemicals until last.
+timp: 30 minutes
+pericole:
+- Never mix drain cleaners with each other, with bleach or with vinegar. They can release toxic gases.
+- If you have already poured in a chemical, don't use the plunger and don't open the trap. It may splash you.
+materiale:
+- A sink plunger; a separate one for the toilet
+- Bucket, gloves, cloths
+- Wire or a drain snake
+pasi:
+- titlu: Remove what you can see
+  text: Lift out the plug or strainer and take out hair and debris by hand, with gloves.
+- titlu: Block the overflow
+  text: Put a wet cloth in the hole at the top of the washbasin, or in the other bowl of the sink. Otherwise the plunger only pushes air.
+- titlu: Use the plunger
+  text: Leave enough water to cover the rubber. Push and pull in short strokes, 15-20 times, then lift sharply. Repeat a few times.
+- titlu: Clean the trap
+  text: Put the bucket under the bent pipe below the sink. Undo the nuts by hand, empty it, wash it somewhere else and refit it with the seals straight.
+- titlu: Use the snake
+  text: If the trap was clean, feed the snake into the pipe in the wall and turn it until it gets past the blockage. Then run warm water for a few minutes.
+- titlu: For the toilet
+  text: Use a flanged plunger and slow strokes. If the water rises, close the valve next to the cistern and wait for it to go down.
+greseli:
+- Flushing a blocked toilet again and again.
+- Tightening a plastic trap with pliers and cracking the nuts.
+- Pouring oil down the sink. It hardens in the pipes.
+planb: Have the sink, bath and toilet all blocked at once? The problem is in the main stack or the sewer. Stop using water and call the building manager or a plumber.

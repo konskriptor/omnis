@@ -1,0 +1,38 @@
+baza: 5bed6780ed
+rezumat: Choose by the thickness of the wood, not by power. Buy the protective gear together with the chainsaw.
+timp: 1 hour to choose and prepare
+pericole:
+- This guide is for cutting firewood that is already on the ground. Standing trees are felled by someone trained, and in forests and many towns you need approval.
+- 'Kickback: the tip of the bar touches something and the saw jumps at your face in an instant. Never cut with the tip.'
+- Don't work alone, on a ladder, in a tree or with the saw above your shoulders.
+materiale:
+- Helmet with visor, ear protection, safety glasses
+- Chainsaw trousers or chaps, gloves, steel-toe boots
+- Sawhorse, chain oil, round file to suit the chain
+pasi:
+- titlu: Choose the type
+  text: Battery or electric for branches and light use. Petrol for a lot of wood, far from a socket.
+- titlu: Choose the bar
+  text: No longer than you need. For home use, 30-40 cm is usually enough. A long one is heavy and harder to control.
+- titlu: Insist on the safety features
+  text: Chain brake, low-kickback chain, hand guard and throttle lock.
+- titlu: Check before you start
+  text: 'Chain sharp and tensioned: with the engine off and gloves on, it pulls slightly away from the bar and springs back. Oil full, screws tight.'
+- titlu: Refuel
+  text: Outdoors, with a cold engine, away from fire. Start the saw at least 3 metres from the fuel can.
+- titlu: Start it on the ground
+  text: Brake on, saw on the ground, held firmly with hand and foot. Never start it in mid-air.
+- titlu: Cut
+  text: The wood sits on the sawhorse, with no nails in it. Both hands on the handles, feet apart, body to one side of the bar.
+- titlu: Stop
+  text: Every time you move, put the brake on or switch off the engine. Wait for the chain to stop.
+greseli:
+- Cutting wood lying on the ground. The chain hits stones and goes blunt at once.
+- Cutting a bent branch under tension from above. It springs when you release it.
+- Working when you are tired or have been drinking.
+intrebari:
+- i: The chain smokes or cuts crooked.
+  r: Stop. It is blunt, too tight or without oil.
+- i: Is second-hand all right?
+  r: Yes, if the chain brake stops the chain instantly. If not, don't buy it.
+planb: Only a few branches? A good handsaw cuts quickly up to 10-15 cm and is much safer.

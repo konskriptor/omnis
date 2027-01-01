@@ -1,0 +1,23 @@
+baza: 634fe1226e
+rezumat: Four measuring tools and the typical mistake with each.
+timp: 20 minutes
+pericole:
+- With a multimeter, don't measure in a wall socket unless you are trained. Start with batteries.
+- Leads in the wrong jack mean a short circuit. Check the jacks before every measurement.
+pasi:
+- titlu: The tape measure
+  text: 'The hook moves slightly on purpose: it makes up for its own thickness. For precision, measure from 10 cm and subtract.'
+- titlu: The calliper
+  text: The large jaws measure the outside, the small ones the inside, the rod the depth. Close it and check that it reads zero.
+- titlu: Reading a vernier calliper
+  text: The zero on the slider gives you the whole millimetres. The line on the slider that matches one on the scale exactly gives you the tenths.
+- titlu: The spirit level
+  text: 'Bubble in the middle means level. Turn the level through 180 degrees: if the bubble moves, the level is faulty.'
+- titlu: Multimeter, voltage
+  text: Black lead in COM, red in V. Choose V with a straight line for batteries. A new AA battery reads around 1.5 V.
+- titlu: Multimeter, continuity
+  text: On the sound symbol, with the circuit off. If it beeps, the wire is intact.
+greseli:
+- Measuring resistance on a live circuit.
+- Leaving the red lead in the amps jack and then measuring voltage.
+planb: No calliper? Wrap a strip of paper around the pipe, mark it, measure and divide by 3.14.

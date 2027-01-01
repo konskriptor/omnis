@@ -1,0 +1,29 @@
+baza: c53455b8eb
+rezumat: Choose the screw by material and the bit by the shape of the head. The wrong bit is the main reason screws get stripped.
+timp: 15 minutes
+pasi:
+- titlu: Recognise the head
+  text: PH is the plain cross. PZ is the cross with four extra thin lines. TX is the six-pointed star. Hex has six sides. Slotted has a single groove.
+- titlu: Choose the bit size
+  text: The bit should go all the way in and not wobble. For furniture and wood, PZ2 is the most common. For Torx, TX20 and TX25.
+- titlu: Wood screw
+  text: 'It has a coarse thread and a sharp point. The right length: two thirds of the screw goes into the lower piece.'
+- titlu: Sheet metal screw
+  text: It is threaded right up to the head and cuts its own path. The self-drilling kind has a tip like a drill bit.
+- titlu: Drywall screw
+  text: Black, thin, with a bugle-shaped head. Stop when the head is just below the paper, without tearing it.
+- titlu: Bolt and nut
+  text: M8 means 8 mm in diameter. Add a washer so that it doesn't bite into the material.
+- titlu: Choose the plug to suit the wall
+  text: In concrete and solid brick, an ordinary plastic plug. In hollow brick, a long expanding plug. In plasterboard, a special self-drive or toggle fixing.
+greseli:
+- Using PH instead of PZ. It fits, but it slips and ruins the screw.
+- Hanging something heavy on plasterboard with an ordinary plug.
+- Using drywall screws for heavy shelves. They are brittle and can snap.
+intrebari:
+- i: Which drill bit goes with the plug?
+  r: The diameter is written on the plug. An 8 plug needs an 8 bit.
+imagine:
+  alt: 'Six screw heads: slotted, Phillips, Pozidriv, Torx, hex and square'
+  text: Pozidriv has four thin lines between the arms of the cross. Phillips does not.
+planb: Stripped head? Put a piece of wide rubber band between bit and screw, push hard and turn slowly. If the head sticks out a little, grip it with pliers.

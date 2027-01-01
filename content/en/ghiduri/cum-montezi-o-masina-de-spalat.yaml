@@ -1,0 +1,25 @@
+baza: 39f8a225a1
+rezumat: Remove the transit bolts, connect the water and waste, level it, then test it empty.
+timp: 1 hour
+pericole:
+- Don't run the machine with the transit bolts in. You will wreck it.
+- An earthed socket, no extension lead.
+materiale:
+- Inlet hose with washers, spirit level, spanners, bucket
+pasi:
+- titlu: Remove the transit bolts
+  text: They are at the back, 3-5 of them. Plug the holes and keep the bolts for when you move.
+- titlu: Connect the water
+  text: The hose to the cold water valve. A washer at both ends, tightened by hand.
+- titlu: Connect the waste
+  text: The hose rises to 60-90 cm, then goes into the trap or the pipe, no more than 15 cm inside, without an airtight seal.
+- titlu: Position and level it
+  text: A firm floor. Adjust the feet until it no longer rocks, then tighten their lock nuts.
+- titlu: Check
+  text: Open the valve and watch for drips for five minutes.
+- titlu: First wash
+  text: No laundry, at 60 degrees, with a little detergent.
+greseli:
+- Pushing the waste hose in too far, so the water siphons back.
+- Leaving it on a soft floor, where it “walks” across the bathroom.
+planb: Does it shake hard when spinning? Check the transit bolts first, then the feet, then how full you loaded it.

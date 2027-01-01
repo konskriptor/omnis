@@ -1,0 +1,152 @@
+{
+ "supravietuire": {
+  "slug": "survival",
+  "nume": "Survival",
+  "descriere": "Fire, shelter, water, food."
+ },
+ "orientare-si-navigatie": {
+  "slug": "navigation",
+  "nume": "Navigation",
+  "descriere": "Map, compass, stars, GPS."
+ },
+ "outdoor": {
+  "slug": "outdoors",
+  "nume": "Outdoors",
+  "descriere": "Hiking, fishing, mountains."
+ },
+ "comunicatii-de-urgenta": {
+  "slug": "emergency-communication",
+  "nume": "Emergency communication",
+  "descriere": "Morse, radio, signals."
+ },
+ "prim-ajutor": {
+  "slug": "first-aid",
+  "nume": "First aid",
+  "descriere": "Emergencies and the first minutes."
+ },
+ "scule-si-bricolaj": {
+  "slug": "tools-and-diy",
+  "nume": "Tools and DIY",
+  "descriere": "Drilling, screws, sharpening, measuring."
+ },
+ "casa-si-instalatii": {
+  "slug": "home-maintenance",
+  "nume": "Home maintenance",
+  "descriere": "Doors, cupboards, mould, main shut-off valves."
+ },
+ "energie": {
+  "slug": "energy",
+  "nume": "Energy",
+  "descriere": "Solar, wind, batteries, generators."
+ },
+ "apa-si-fantani": {
+  "slug": "water-and-wells",
+  "nume": "Water and wells",
+  "descriere": "Pumps, wells, filtering."
+ },
+ "electronica-si-it": {
+  "slug": "electronics-and-it",
+  "nume": "Electronics and IT",
+  "descriere": "TVs, phones, computers."
+ },
+ "tehnologie": {
+  "slug": "technology",
+  "nume": "Technology",
+  "descriere": "AI, automation, smart home."
+ },
+ "auto-si-mecanica": {
+  "slug": "car-and-mechanics",
+  "nume": "Car and mechanics",
+  "descriere": "Maintenance and repairs."
+ },
+ "bicicleta": {
+  "slug": "bicycle",
+  "nume": "Bicycle",
+  "descriere": "Tyres, chain, brakes, spokes."
+ },
+ "gradinarit-si-agricultura": {
+  "slug": "gardening-and-farming",
+  "nume": "Gardening and farming",
+  "descriere": "Vegetables, fruit trees, soil, greenhouse."
+ },
+ "animale-si-stupina": {
+  "slug": "animals-and-beekeeping",
+  "nume": "Animals and beekeeping",
+  "descriere": "Hives, honey, hens."
+ },
+ "retete-simple": {
+  "slug": "simple-recipes",
+  "nume": "Simple recipes",
+  "descriere": "Soups, eggs, potatoes, bread."
+ },
+ "gastronomie-si-conservare": {
+  "slug": "food-and-preserving",
+  "nume": "Food and preserving",
+  "descriere": "Preserves, pickles, meat, bread."
+ },
+ "facut-in-casa": {
+  "slug": "homemade",
+  "nume": "Homemade",
+  "descriere": "Soap, candles, paper, sewing."
+ },
+ "finante-personale": {
+  "slug": "personal-finance",
+  "nume": "Personal finance",
+  "descriere": "Budget, loans, savings."
+ },
+ "viata-de-zi-cu-zi": {
+  "slug": "everyday-life",
+  "nume": "Everyday life",
+  "descriere": "What everyone should know."
+ },
+ "stiinta": {
+  "slug": "science",
+  "nume": "Science",
+  "descriere": "Experiments and explanations."
+ },
+ "istorie-si-cultura": {
+  "slug": "history-and-culture",
+  "nume": "History and culture",
+  "descriere": "Traditions and crafts."
+ },
+ "geografie": {
+  "slug": "sky-and-weather",
+  "nume": "Sky and weather",
+  "descriere": "Clouds, forecasts, sundials."
+ },
+ "instalatii-sanitare": {
+  "slug": "plumbing",
+  "nume": "Plumbing",
+  "descriere": "Taps, sinks, pipes, unblocking."
+ },
+ "electricitate-in-casa": {
+  "slug": "home-electrics",
+  "nume": "Home electrics",
+  "descriere": "Bulbs, sockets, lamp holders, consumer unit."
+ },
+ "incalzire-si-climatizare": {
+  "slug": "heating-and-cooling",
+  "nume": "Heating and cooling",
+  "descriere": "Stoves, radiators, cooling, fresh air."
+ },
+ "electrocasnice": {
+  "slug": "household-appliances",
+  "nume": "Household appliances",
+  "descriere": "Washing machine and fridge fitting and repairs."
+ },
+ "constructii": {
+  "slug": "building",
+  "nume": "Building",
+  "descriere": "Roofs and bricks."
+ },
+ "tamplarie": {
+  "slug": "woodworking",
+  "nume": "Woodworking",
+  "descriere": "Boxes, beds, simple furniture."
+ },
+ "metal-si-sudura": {
+  "slug": "metal-and-welding",
+  "nume": "Metal and welding",
+  "descriere": "Soldering, welding, knives and axes."
+ }
+}

@@ -1,0 +1,25 @@
+baza: 9023b3d851
+rezumat: Penetrating spray cleans and loosens. It lubricates a little, but it doesn't replace grease. For lubrication, choose to suit the part.
+timp: 10 minutes
+pericole:
+- Sprays are flammable. No flames, and keep a window open.
+- Don't put oil or grease on brakes, or on oxygen equipment.
+pasi:
+- titlu: Penetrating spray, such as WD-40
+  text: Rusty screws, moisture, adhesive residue. It leaves a thin film of oil that doesn't last long on moving parts.
+- titlu: Lithium grease
+  text: 'Gate hinges, bearings, metal runners. It stays put but collects dust. Not on rubber: it damages some types over time.'
+- titlu: Silicone spray
+  text: Rubber seals, door gaskets, plastic, drawers. It doesn't attack rubber.
+- titlu: Graphite or dry PTFE
+  text: Locks and latches. Oil gathers dust and jams them.
+- titlu: Light machine oil
+  text: Sewing machines, scissors, tools. One drop, then wipe.
+- titlu: Copper grease
+  text: Bolts that get hot and must come undone years later.
+- titlu: Bicycle chain
+  text: Only special chain oil. Penetrating spray washes the lubricant off.
+greseli:
+- Putting new lubricant over old dirt. Clean first.
+- Using too much.
+planb: A hinge squeaks and you have nothing at home? Take out the pin and rub it with a little candle wax.

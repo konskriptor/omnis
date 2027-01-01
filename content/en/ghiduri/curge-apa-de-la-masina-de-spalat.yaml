@@ -1,0 +1,35 @@
+baza: 59dc5f8ccf
+rezumat: Cut the power and the water, see where the puddle starts, then check the hoses, door, drawer and filter.
+timp: 30 minutes
+pericole:
+- Don't touch the machine or step in the puddle while it is plugged in. Turn off the breaker first, with dry hands.
+- The water in the machine may be hot. Let it cool before you open the filter.
+materiale:
+- Basin, towels, torch, cloth
+- New washers for the inlet hose
+pasi:
+- titlu: Turn everything off
+  text: The breaker at the consumer unit, then pull out the plug. Close the machine's water valve.
+- titlu: See where it starts
+  text: Dry the floor. Look at the back, under the door, at the drawer and down at the filter. The position of the puddle points to the culprit.
+- titlu: At the back, while filling
+  text: The inlet hose. Look for cracks, replace the washers and tighten it by hand.
+- titlu: At the back, while draining
+  text: The waste hose is loose or cracked, or the house drain is blocked and the water comes back.
+- titlu: At the front, by the door
+  text: Wipe lint, hair and detergent off the seal. Look for tears. Check that no clothing is trapped.
+- titlu: At the drawer
+  text: 'Take it out and wash it. Use less detergent: too much foam overflows.'
+- titlu: At the bottom, by the filter
+  text: Put down the basin, drain the water, clean the filter and screw it back firmly.
+- titlu: Test
+  text: Everything dry, then run a short programme without laundry and stay next to the machine until the end.
+greseli:
+- Running it again “to see whether it still leaks” without having checked anything.
+- Leaving the filter half tightened after cleaning.
+intrebari:
+- i: Can I use it until the technician comes?
+  r: No. Water reaching the electrical parts can give you a shock.
+- i: The water has reached the neighbours.
+  r: Turn off the water, tell them at once and take photos for the insurance.
+planb: Leaking from under the middle, and everything above is fine? It may be the pump, an internal hose or the tub seal. Leave it off, with the valve closed, and call a repair technician.

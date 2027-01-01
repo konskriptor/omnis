@@ -1,0 +1,25 @@
+baza: adb3914787
+rezumat: 'Try the gentle methods first: pressure, oil, heat. The extractor comes last.'
+timp: 15-40 minutes
+pericole:
+- Safety glasses when drilling. Don't apply heat near fuel, plastic or batteries.
+materiale:
+- New bits, locking pliers, penetrating oil
+- Screw extractor set, metal drill bits
+pasi:
+- titlu: Soak it
+  text: Penetrating oil and a 15-30 minute wait. Give the head a few short taps with a hammer.
+- titlu: Get more grip
+  text: A new bit, perhaps one size bigger for a stripped head, tapped gently into it. Put a wide rubber band between them. Push hard and turn slowly.
+- titlu: Grab it
+  text: If at least 3 mm sticks out, grip it with the locking pliers.
+- titlu: Cut a new slot
+  text: With a mini grinder or hacksaw, for a flat screwdriver.
+- titlu: Use the extractor
+  text: Drill exactly in the centre, with a bit smaller than the screw. Insert the extractor and turn it anticlockwise.
+- titlu: Last resort
+  text: Drill off the head completely, remove the part and grip the remaining shank with pliers.
+greseli:
+- Carrying on with a slipping bit and finishing off the head.
+- Snapping the extractor in the hole. It is very hard and difficult to remove.
+planb: In wood, drill around it with a small hole saw and glue in a wooden plug.

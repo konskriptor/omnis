@@ -1,0 +1,28 @@
+baza: 56bae60dc6
+rezumat: Heat the part, not the solder. The solder melts on the hot part and flows by itself.
+timp: 30 minutes
+pericole:
+- The tip is over 300 degrees. Keep it in its stand and unplug it when you leave.
+- Ventilate. Wash your hands, especially if the solder contains lead.
+- Don't solder on appliances that are plugged in.
+materiale:
+- A 30-60 W iron or a soldering gun, a stand, a damp sponge
+- 0.7-1 mm solder with flux
+- Small pliers, desoldering braid
+pasi:
+- titlu: Clean and tin the tip
+  text: When it is hot, wipe it on the sponge and melt a little solder on it. It should shine.
+- titlu: Prepare the wires
+  text: Strip one centimetre, twist them and coat them with a little solder.
+- titlu: Hold the parts
+  text: They must stay still until the joint has cooled.
+- titlu: Heat both parts
+  text: Hold the tip on the joint for 2-3 seconds.
+- titlu: Add solder to the part
+  text: On the side opposite the tip. When it flows, stop. Take away the solder first, then the tip.
+- titlu: Check
+  text: A good joint is shiny, like a small cone. A dull or ball-shaped one must be redone.
+greseli:
+- Melting solder on the tip and dabbing it on a cold part.
+- Holding it there too long and lifting the track off the board.
+planb: A soldering gun is good for thick wires. For circuit boards, use an iron with a fine tip and adjustable temperature.

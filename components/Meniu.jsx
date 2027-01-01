@@ -3,13 +3,20 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, ChevronDown, House, LayoutGrid, Siren, Star, X } from 'lucide-react';
+import { limbaDin } from '@/lib/limba';
 import Icon from '@/components/Icon';
-const PE = (cale, u) => (u === '/' ? cale === '/' : cale === u || cale.startsWith(u + '/') || (u === '/cauta' && /^\/(ghid|categorii)\//.test(cale)));
+const PE = (cale, u) => (u === '/' || u === '/en' ? cale === u : cale === u || cale.startsWith(u + '/') || (u === '/cauta' && /^\/(ghid|categorii)\//.test(cale)) || (u === '/en/guides' && /^\/en\/(guide|category)\//.test(cale)));
 const FATA = [['/cauta', 'Ghiduri'], ['/academia', 'Academia'], ['/scule', 'Scule'], ['/calculatoare', 'Calculatoare'], ['/urgente', 'Urgențe']];
 const REST = [['/gradina', 'Calendarul grădinii', 'calendar'], ['/navigator', 'Navigator', 'navigator'], ['/offline', 'Fără internet', 'offline'], ['/colectia-mea', 'Colecția mea', 'stea'], ['/resurse', 'Resurse', 'resurse']];
 const LOCAL = [['/asistent', 'Asistent', 'asistent'], ['/biblioteca', 'Biblioteca', 'biblioteca']];
 const IC = { '/academia': 'academia', '/scule': 'scule', '/calculatoare': 'calcul' };
+const FATA_EN = [['/en/guides', 'Guides'], ['/en/emergency', 'Emergencies'], ['/en/my-collection', 'My collection'], ['/en/about', 'About']];
+const MeniuEn = ({ cale }) => <nav className="meniu" aria-label="Main">{FATA_EN.map(([u, t]) => <Link key={u} href={u} aria-current={PE(cale, u) ? 'page' : undefined}>{t}</Link>)}</nav>;
 export default function Meniu({ local }) {
+  const cale = usePathname();
+  return limbaDin(cale) === 'en' ? <MeniuEn cale={cale} /> : <MeniuRo local={local} />;
+}
+function MeniuRo({ local }) {
   const cale = usePathname(), [desc, setDesc] = useState(false), ref = useRef(null), rest = [...REST, ...(local ? LOCAL : [])];
   useEffect(() => { setDesc(false); }, [cale]);
   useEffect(() => {
@@ -28,6 +35,12 @@ export default function Meniu({ local }) {
   );
 }
 export function BaraJos({ local }) {
+  const cale = usePathname();
+  return limbaDin(cale) === 'en' ? (
+    <nav className="jos patru" aria-label="Quick menu">{[['/en', 'Home', House], ['/en/guides', 'Guides', BookOpen], ['/en/emergency', 'Emergencies', Siren], ['/en/my-collection', 'Collection', Star]].map(([u, t, I]) => <Link key={u} href={u} aria-current={PE(cale, u) ? 'page' : undefined}><I size={22} strokeWidth={1.8} aria-hidden="true" />{t}</Link>)}</nav>
+  ) : <BaraRo local={local} />;
+}
+function BaraRo({ local }) {
   const cale = usePathname(), d = useRef(null), toate = [...FATA.slice(1, 4).map(([u, t]) => [u, t, IC[u]]), ...REST.filter(([u]) => u !== '/colectia-mea'), ...(local ? LOCAL : [])];
   useEffect(() => { d.current?.close(); }, [cale]);
   return (

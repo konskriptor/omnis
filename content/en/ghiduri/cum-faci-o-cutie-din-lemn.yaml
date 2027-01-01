@@ -1,0 +1,28 @@
+baza: cbc8c90363
+rezumat: Four sides, a base and careful measuring. Make your first box with glue and screws.
+timp: 3 hours
+pericole:
+- Safety glasses when cutting and a mask when sanding. Keep your hands away from the blade.
+materiale:
+- 18 mm board, 6 mm plywood for the base
+- Saw, try square, tape measure, pencil
+- Wood glue, 4 x 40 screws, clamps, sandpaper
+pasi:
+- titlu: Measure and write it down
+  text: Two long sides and two short ones. The short sides sit between the long ones, so subtract twice the thickness of the board.
+- titlu: Cut square
+  text: Mark with the square and cut on the outer side of the line. Cut matching sides together.
+- titlu: Drill first
+  text: 2.5-3 mm holes, 2 cm from the edge, so that the wood doesn't split.
+- titlu: Glue and screw
+  text: Glue on the ends, hold with clamps, then drive the screws.
+- titlu: Check the diagonals
+  text: Measure from corner to corner. If they are equal, the box is square.
+- titlu: Fit the base
+  text: Glue the plywood and fix it from below.
+- titlu: Finish
+  text: Sandpaper 120, then 220, along the grain. Oil or varnish.
+greseli:
+- Forgetting to subtract the thickness of the wood.
+- Driving screws near the edge without pilot holes.
+planb: No good saw? Many DIY stores cut boards to size.

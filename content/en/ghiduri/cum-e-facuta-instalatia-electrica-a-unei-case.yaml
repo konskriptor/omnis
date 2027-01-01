@@ -1,0 +1,24 @@
+baza: 9eb1f0e4fc
+rezumat: How current travels from the street to the socket and what each part does. This guide is for understanding, not for doing the work.
+timp: 10 minutes
+pericole:
+- Design and work are done by a licensed electrician (authorised by ANRE in Romania). A mistake kills, or starts fires years later.
+pasi:
+- titlu: The supply
+  text: The supplier brings the current to the meter. From there a thick cable goes to the consumer unit.
+- titlu: The consumer unit
+  text: The main switch turns everything off. The circuit breakers cut a circuit in case of overload or short circuit.
+- titlu: The RCD
+  text: 'It trips in a fraction of a second when current leaks through a person. Press the T button at least once every 3 months: it must trip. If it doesn''t, call an electrician.'
+- titlu: The circuits
+  text: Lighting, sockets, oven, washing machine and water heater have separate lines, with cables of different thickness.
+- titlu: The colours
+  text: Green-yellow is earth, blue is neutral, brown, black or grey is live. Old houses, and countries outside Europe, may use others.
+- titlu: Earthing
+  text: It takes leaking current into the ground, not through you. Without it, the casing of a faulty appliance stays live.
+- titlu: Warning signs
+  text: A burning smell, warm sockets, flickering lights, a breaker that trips often. Switch off and call an electrician.
+greseli:
+- Replacing a breaker with a bigger one so that it stops tripping. The cable catches fire.
+- Plugging extension leads into each other.
+planb: Old house with aluminium wires or no RCD? Ask for an inspection. It costs less than a fire.

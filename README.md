@@ -36,6 +36,8 @@ Arhivele stau în `../arhive`, în afara proiectului. Lista lor este în `conten
 - `public/sw.js` și `lib/pachete.js`: citirea fără internet. Merge doar pe HTTPS.
 - `content/pachete/`: PDF-urile de pe pagina „Fără internet”, generate din ghiduri. Nu se schimbă singure când modifici un ghid.
 - `content/scule.json`, `content/trasee.json`, `content/calendar.json`: enciclopedia sculelor, Academia și calendarul grădinii.
+- `content/en/`: ghidurile traduse (`ghiduri/<slug romanesc>.yaml`), titlurile și adresele lor (`ghiduri.json`) și categoriile. Sursele, imaginile și filmele vin din ghidul românesc. Dacă schimbi un ghid românesc, schimbă și traducerea.
+- `lib/texte/en.json`, `lib/limba.js`, `proxy.js`: textele interfeței și adresele fiecărei limbi. Paginile comune sunt în `components/pagini/`.
 - `lib/geo.js`: coordonate, UTM, distanțe și poziția soarelui pentru Navigator.
 - `lib/colectie.js`: favorite și pași bifați, doar în browser.
 

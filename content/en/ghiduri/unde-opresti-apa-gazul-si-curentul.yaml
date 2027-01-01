@@ -1,0 +1,26 @@
+baza: 280dbd0a9e
+rezumat: Three taps and switches that everyone in the house should know before they need them.
+timp: 20 minutes
+pericole:
+- 'Smell of gas: don''t switch on lights, don''t use sockets or flames. Open the windows, turn off the gas, get out, and call 112 and the gas distributor from outside.'
+- Don't turn the gas back on yourself after the distributor has shut it off.
+materiale:
+- Labels and a waterproof marker
+- Torch
+pasi:
+- titlu: Find the water
+  text: 'Look for the main stopcock near the meter: bathroom, kitchen, hallway or outside chamber. Close it, check at a tap that the water has stopped, then open it again.'
+- titlu: Find the power
+  text: Open the consumer unit and identify the main switch. Turn off the breakers one at a time and note what goes off.
+- titlu: Find the gas
+  text: The valve is usually yellow, near the meter or where the pipe enters the house. When the handle is across the pipe, it is closed. Don't operate it as a test.
+- titlu: Label everything
+  text: Write “WATER”, “GAS” and “POWER” and stick the labels next to each one.
+- titlu: Make a sheet for the fridge
+  text: Write where the valves are, 112, the gas distributor's emergency number from your bill, the building manager and a neighbour.
+- titlu: Show everyone
+  text: Walk the whole family through it. An older child can learn to turn off the water.
+greseli:
+- Hiding the consumer unit or the stopcock behind furniture.
+- Calling from inside when it smells of gas. Call from outside.
+planb: In Romania, Distrigaz Sud Rețele customers can call 0800 877 778, free, day and night. For other distributors, the emergency number is on the bill. If you can't find it, call 112.

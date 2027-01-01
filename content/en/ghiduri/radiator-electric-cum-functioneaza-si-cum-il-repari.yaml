@@ -1,0 +1,24 @@
+baza: 63e4328a39
+rezumat: Current heats an element, the thermostat switches it off, and thermal cut-outs prevent fire. You check only what is outside the casing.
+timp: 10 minutes
+pericole:
+- Don't open the heater and don't bypass the thermostat or the thermal cut-out. They are all that stands between you and a fire.
+- Don't build a 230 V heater.
+- Plug it straight into a wall socket, never into an extension lead. Keep it a metre from curtains, bed and clothes.
+pasi:
+- titlu: How it works
+  text: A 2,000 W model draws almost 9 amps. That is why weak sockets and extension leads heat up.
+- titlu: Types
+  text: A convector heats the air, an oil-filled one stays warm after you switch it off, an infrared one heats only what is in front of it.
+- titlu: It won't start
+  text: Check the socket with a lamp, then the breaker, the thermostat at maximum and the tip-over switch underneath.
+- titlu: It switches on and off
+  text: It may be full of dust or covered. Unplug it, let it cool and vacuum the outer grilles.
+- titlu: The socket is warm or brown
+  text: Switch off, stop using it and call an electrician.
+- titlu: When to throw it away
+  text: Cut cable, burning smell, sparks, leaking oil. Take it to an electrical waste collection point.
+greseli:
+- Drying clothes on it.
+- Leaving it on while you sleep or when you go out.
+planb: Too expensive to run? Draught-proof the windows and heat a single room.

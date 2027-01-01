@@ -1,0 +1,27 @@
+baza: 291c1bf50a
+rezumat: Switch off the light, let it cool, match the base and the power.
+timp: 5 minutes
+pericole:
+- Turn off the breaker, not just the switch, if the lamp holder is old or cracked, or if the bulb has broken in it.
+- A stable ladder, not a swivel chair. Old bulbs stay hot for several minutes.
+materiale:
+- 'A bulb with the same base: E27 wide, E14 narrow, GU10 with two pins'
+pasi:
+- titlu: Switch off and wait
+  text: Switch off, five minutes to cool.
+- titlu: Unscrew the old bulb
+  text: Anticlockwise. For GU10, push gently and give it a quarter turn.
+- titlu: Choose the new bulb
+  text: 'Look at the lumens, not the watts. An old 60 W bulb equals about 800 lumens. Warm light: 2700 K.'
+- titlu: Respect the lamp's limit
+  text: The maximum power is written on the holder. LEDs use much less.
+- titlu: Screw it in
+  text: Clockwise, until it stops, without force. Switch on.
+- titlu: If an energy-saving bulb breaks
+  text: It contains a little mercury. Get people and pets out, air the room for 5-10 minutes, pick up the pieces with card and tape, not with the vacuum cleaner.
+- titlu: Dispose of it properly
+  text: LED and energy-saving bulbs go to special collection points.
+greseli:
+- Using an ordinary bulb with a dimmer switch. It must say “dimmable”.
+- Using an indoor bulb in the bathroom or outdoors.
+planb: Has the bulb broken off in the holder? Breaker off, gloves on, and turn the base with long-nosed pliers.

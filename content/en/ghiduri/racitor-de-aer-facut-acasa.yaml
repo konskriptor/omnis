@@ -1,0 +1,29 @@
+baza: d28467318e
+rezumat: A fan blowing over bottles of ice cools a person, not a room.
+timp: 30 minutes
+pericole:
+- Keep water away from the fan, extension lead and socket. The bottles sit in a tray in front of it, not on it.
+- In a heatwave, elderly people, children and the ill need a place that is really cool.
+materiale:
+- A desk fan
+- 3-4 plastic bottles of water with a little salt, frozen
+- A tray and a towel
+pasi:
+- titlu: Freeze the bottles
+  text: Fill them three quarters full, or they will crack. Leave them overnight.
+- titlu: Prepare the tray
+  text: A towel underneath to catch the water.
+- titlu: Set it up
+  text: The tray 30-40 cm in front of the fan, on a stable surface, lower than the fan.
+- titlu: Sit in front of it
+  text: At 1-2 metres. The effect lasts a few hours.
+- titlu: A wet towel instead of ice
+  text: It helps only when the air is dry. In muggy weather it adds moisture and you feel worse.
+- titlu: Swap the bottles
+  text: Use two sets, in turn.
+- titlu: Cool the house in other ways
+  text: Blinds down during the day, outside ones if possible, and windows wide open at night.
+greseli:
+- Believing it lowers the room temperature. The freezer heats the kitchen back up.
+- Letting the water run onto the floor.
+planb: 'No ice: a damp towel on the back of your neck and a fan. Above 35 degrees, a fan alone does not help: go somewhere with air conditioning.'

@@ -1,0 +1,27 @@
+baza: 4d5c9677ff
+rezumat: A room fan with a filter attached cleans dust and smoke from a room.
+timp: 20 minutes
+pericole:
+- Don't leave it running unattended and don't cover the motor. Use a fan made after 2012, undamaged, without an extension lead.
+- It does not stop carbon monoxide or gases.
+materiale:
+- A square or round floor fan
+- A flat ventilation filter, fine class (MERV 13 or ePM1), about the size of the fan
+- Adhesive tape, cardboard
+pasi:
+- titlu: Find the direction
+  text: There is an arrow on the filter frame. It shows which way the air flows.
+- titlu: Tape on the filter
+  text: Behind the fan, where it draws in air. The arrow points towards the fan.
+- titlu: Seal it
+  text: Tape all the way round. Where air escapes, dust escapes too.
+- titlu: Place it well
+  text: Away from curtains and walls, with the windows closed.
+- titlu: Check the motor
+  text: After an hour, if it is hot, switch off and give up.
+- titlu: Change the filter
+  text: When it turns grey, usually after 2-3 months.
+greseli:
+- Fitting the filter the wrong way round.
+- Using a thick filter on a weak fan that can barely pull air through.
+planb: In wildfire smoke, stay in a single room with damp cloths along the doors, and run the filter there.

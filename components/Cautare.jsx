@@ -1,10 +1,12 @@
 'use client';
 import { useMemo, useRef, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
+import { cale, limbaDin, T } from '@/lib/limba';
 import { cauta } from '@/lib/text';
 
 export default function Cautare({ ghiduri, categorii, mare = false, initial = '' }) {
+  const l = limbaDin(usePathname()), t = T(l);
   const [q, setQ] = useState(initial);
   const [ales, setAles] = useState(-1);
   const [deschis, setDeschis] = useState(false);
@@ -22,25 +24,25 @@ export default function Cautare({ ghiduri, categorii, mare = false, initial = ''
     } else if (e.key === 'Escape') setDeschis(false);
     else if (e.key === 'Enter' && arata && ales >= 0 && rez[ales]) {
       e.preventDefault();
-      router.push('/ghid/' + rez[ales].slug);
+      router.push(cale(l, 'ghid', rez[ales].slug));
     }
   };
   return (
-    <form className={'cauta' + (mare ? ' mare' : '')} action="/cauta" role="search" ref={ref}
+    <form className={'cauta' + (mare ? ' mare' : '')} action={cale(l, 'cauta')} role="search" ref={ref}
       onFocus={() => setDeschis(true)} onBlur={(e) => { if (!ref.current.contains(e.relatedTarget)) setDeschis(false); }}>
       <Search size={mare ? 24 : 20} aria-hidden="true" />
-      <input name="q" value={q} autoComplete="off" enterKeyHint="search" placeholder={mare ? 'Ce vrei să înveți astăzi?' : 'Ex.: cum repar un televizor'} aria-label="Caută un ghid"
+      <input name="q" value={q} autoComplete="off" enterKeyHint="search" placeholder={mare ? t('Ce vrei să înveți astăzi?') : t('Ex.: cum repar un televizor')} aria-label={t('Caută un ghid')}
         role="combobox" aria-expanded={arata} aria-controls="sugestii" aria-autocomplete="list" aria-activedescendant={arata && ales >= 0 ? 'sug-' + ales : undefined}
         onChange={(e) => { setQ(e.target.value); setAles(-1); setDeschis(true); }} onKeyDown={taste} />
-      <button type="submit">Caută</button>
+      <button type="submit">{t('Caută')}</button>
       {arata && (
-        <div className="sugestii" id="sugestii" role="listbox" aria-label="Sugestii">
+        <div className="sugestii" id="sugestii" role="listbox" aria-label={t('Sugestii')}>
           {rez.map((g, i) => (
-            <a key={g.slug} id={'sug-' + i} role="option" aria-selected={i === ales} href={'/ghid/' + g.slug}>
+            <a key={g.slug} id={'sug-' + i} role="option" aria-selected={i === ales} href={cale(l, 'ghid', g.slug)}>
               <span>{g.titlu}</span><small>{nume[g.categorie]}{g.gata ? '' : ' · în pregătire'}</small>
             </a>
           ))}
-          {!rez.length && <p>Nu am găsit nimic. Încearcă un singur cuvânt, de exemplu „priză”.</p>}
+          {!rez.length && <p>{t('Nu am găsit nimic. Încearcă un singur cuvânt, de exemplu „priză”.')}</p>}
         </div>
       )}
     </form>

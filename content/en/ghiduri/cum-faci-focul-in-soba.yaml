@@ -1,0 +1,29 @@
+baza: 92f62a699d
+rezumat: Clean chimney, dry wood, plenty of air at the start. Don't close the damper while there are still embers.
+timp: 20 minutes
+pericole:
+- Carbon monoxide kills in your sleep. Fit an alarm and don't close the damper while there are embers or flames.
+- No petrol, spirits or oil. No plastic, painted wood or rubbish.
+- Have the chimney swept and checked at least once a year.
+materiale:
+- Wood dried for at least a year, kindling, paper
+- A metal container with a lid for the ashes
+pasi:
+- titlu: Check the draught
+  text: 'Open the damper and the air door. Hold a lit match at the door: the flame should be drawn towards the chimney.'
+- titlu: Clean out
+  text: Remove the cold ashes and leave a thin layer.
+- titlu: Build it
+  text: Two thin logs at the bottom, kindling crosswise above, firelighter on top. Lit from the top, the fire gives off less smoke.
+- titlu: Light it
+  text: Leave the air fully open until the logs catch.
+- titlu: Add wood
+  text: Two or three logs at a time, once there are embers. Don't fill the stove to the top.
+- titlu: Adjust
+  text: Reduce the air when it burns well. The flame should be lively, not smothered.
+- titlu: The ashes
+  text: In a metal container with a lid, outdoors, at least 3 metres from the house. Embers in the ashes can smoulder for days.
+greseli:
+- Drying laundry on the stove.
+- Burning wet wood. It makes soot, and soot catches fire.
+planb: Is the chimney roaring like a train? The soot is burning. Close the air, get out of the house and call 112.

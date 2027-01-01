@@ -1,0 +1,25 @@
+baza: cf222dafc3
+rezumat: 'Cold: take off wet clothes, insulate, warm up slowly. Heat: shade and immediate, strong cooling with cold water.'
+timp: 5 minutes, learn it now
+pericole:
+- Confusion, slurred speech or passing out, in the cold or the heat, means 112.
+- Don't give alcohol, don't rub frozen skin and don't give drinks to someone who is confused.
+pasi:
+- titlu: 'Cold: recognise it'
+  text: Strong shivering, slow speech, clumsiness. When the shivering stops and the person gets sleepy, it is very serious.
+- titlu: 'Cold: find shelter'
+  text: Get them out of the wind and rain. Insulate them from the ground. Move them gently.
+- titlu: 'Cold: dry and cover'
+  text: Take off wet clothes, put on dry ones, blankets, a hat, and an emergency foil blanket over the top.
+- titlu: 'Cold: give something warm'
+  text: 'Only if they are awake and can swallow: a warm, sweet drink without alcohol.'
+- titlu: 'Heat: recognise it'
+  text: Hot skin, confusion, unsteady walking, seizures or passing out. That is heatstroke.
+- titlu: 'Heat: cool first'
+  text: Call 112, move them into the shade, take off extra clothes. Put them in cold water up to the neck if they are awake and you can hold them safely. Otherwise, keep wetting them and fan them.
+- titlu: 'Heat: for how long'
+  text: Cool for at least 15 minutes or until they recover. Cooling does not wait for the ambulance.
+greseli:
+- Putting someone with hypothermia in a hot bath.
+- Leaving a child in the car “for two minutes”.
+planb: Dizzy and sweating heavily, but thinking clearly? Shade, legs up, water in small sips. If they haven't recovered in 30 minutes, call 112.

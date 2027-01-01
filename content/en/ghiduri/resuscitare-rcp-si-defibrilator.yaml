@@ -1,0 +1,29 @@
+baza: 5d5eefc469
+rezumat: Not responding? Call 112 on speaker. Not breathing normally? Push hard and fast in the middle of the chest and don't stop.
+timp: 10 minutes, learn it now
+pericole:
+- If this is an emergency right now, call 112. The operator will guide you step by step.
+- 'Check for danger first: electricity, gas, traffic, fire.'
+- Slow, noisy gasping is not normal breathing. Start CPR.
+pasi:
+- titlu: Check for a response
+  text: Gently shake their shoulders and shout.
+- titlu: Call 112
+  text: As soon as you see they are not responding. Put the phone on speaker. Send someone to fetch a defibrillator.
+- titlu: Look at the breathing
+  text: Gently tilt the head back and lift the chin. Watch the chest for no more than 10 seconds. If you aren't sure, assume they are not breathing normally.
+- titlu: Push on the chest
+  text: Heel of one hand on the lower half of the breastbone, the other hand on top, arms straight. Push down 5-6 cm, 100-120 times a minute. Let the chest come back up each time.
+- titlu: Rescue breaths, if you are trained
+  text: 30 compressions, then 2 breaths, just enough to make the chest rise. If you are not trained, keep pushing without stopping.
+- titlu: The defibrillator
+  text: Switch it on and listen. Stick the pads on bare skin, as shown in the picture on them. Nobody touches the person during the analysis or the shock. Then start pushing again at once.
+- titlu: Children and babies
+  text: Start with 5 breaths, then 30 compressions and 2 breaths. Push down one third of the depth of the chest. For a baby, use both thumbs, with your hands around the chest.
+greseli:
+- Waiting to see whether they come round by themselves.
+- Stopping often to check.
+intrebari:
+- i: Can I hurt them?
+  r: A broken rib heals. Without compressions, a person with no pulse dies within minutes.
+planb: Getting tired? Swap every 2 minutes, without a break. Carry on until they breathe normally or the crew takes over.

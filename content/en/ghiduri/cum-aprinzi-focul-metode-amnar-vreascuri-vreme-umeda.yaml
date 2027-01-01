@@ -1,0 +1,34 @@
+baza: 6ee3226302
+rezumat: A fire catches when you have three sizes of dry wood and air between them. The preparation takes longer than the lighting.
+timp: 20 minutes
+pericole:
+- In the forest, fires are allowed only in specially designated places. Don't light one in the wind, on dry vegetation or near tents.
+- Don't use petrol, spirits or any other flammable liquid. The flame can flash back at you.
+- Keep a bucket of water by the fire and never leave it unattended.
+materiale:
+- 'Tinder: birch bark, dry grass, cotton wool or paper'
+- Dry kindling, from matchstick-thin to pencil-thin
+- Wood as thick as your wrist
+- Matches, a lighter or a ferro rod
+- Water to put it out
+pasi:
+- titlu: Choose and clear the spot
+  text: Use a built fire pit, at least 100 metres from the edge of the forest. Clear leaves and grass for at least a metre and a half all around, down to bare soil.
+- titlu: Prepare all the wood first
+  text: 'Make three piles: tinder, thin kindling and thick wood. Good firewood snaps with a crack. If it bends, it is wet or green.'
+- titlu: Build the fire
+  text: Put a handful of tinder in the middle and lean the thin kindling around it like a tent. Leave an opening towards the wind and space for air between the sticks.
+- titlu: Light the tinder from below
+  text: Hold the flame under the tinder, on the side facing the wind. With a ferro rod, rest the tip in the tinder and push the scraper slowly and firmly, so that the sparks land on it.
+- titlu: Feed it gradually
+  text: When the thin kindling is burning, add slightly thicker pieces. Put the big wood on only when you have steady flames and embers.
+- titlu: Put it out completely
+  text: Pour on water, stir the ashes with a stick and pour again. Leave only when everything feels cold to the back of your hand.
+greseli:
+- Adding thick wood too early and smothering the fire.
+- Collecting too little kindling. Gather three times more than you think you need.
+- Packing the wood so tightly that no air gets in.
+intrebari:
+- i: Why is there so much smoke?
+  r: The wood is wet or there isn't enough air. Space the wood out and add dry kindling.
+planb: 'In wet weather, look for dead branches still on the tree, not on the ground. Split a thicker piece: the core is usually dry. Build the fire on a layer of sticks, not directly on wet ground. A ball of cotton wool with a little petroleum jelly burns for several minutes and lights easily.'

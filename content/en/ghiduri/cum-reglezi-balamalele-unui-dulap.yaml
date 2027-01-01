@@ -1,0 +1,20 @@
+baza: 70bb38ea98
+rezumat: You can straighten a door that sags or rubs with two or three screws, without taking it off.
+timp: 15 minutes
+materiale:
+- Cross-head screwdriver, usually PZ2
+pasi:
+- titlu: Check the fixing first
+  text: Tighten the screws that hold the hinge to the cupboard and to the door. Sometimes that solves the problem.
+- titlu: Move the door left or right
+  text: Turn the front screw of the hinge, the one nearest the door. If the door is crooked, adjust only the top hinge or only the bottom one.
+- titlu: Move the door in or out
+  text: The rear screw moves the door towards the cupboard or away from it. On some models you loosen it, move the door by hand and tighten it. On others you just turn it.
+- titlu: Raise or lower the door
+  text: Slightly loosen the screws of the plate fixed to the cupboard, move the door up or down and tighten them again. Ask someone to hold the door.
+- titlu: Work a little at a time
+  text: Give it half a turn, close the door, look at the gaps and repeat.
+greseli:
+- Turning several screws at once, so you no longer know what you changed.
+- Loosening all the screws, so the door falls off.
+planb: Has the hole in the chipboard widened so the screw no longer holds? Push in toothpicks with wood glue, let it dry, trim them flush and put the screw back.

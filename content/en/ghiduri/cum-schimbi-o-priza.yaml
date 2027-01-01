@@ -1,0 +1,33 @@
+baza: e26d72220b
+rezumat: You replace an old socket with a new one in the same place. If you have any doubt, call a licensed electrician.
+timp: 30 minutes
+pericole:
+- Danger of death. Turn off the circuit's breaker and check with a voltage tester that there is no power before you touch the wires.
+- Try the tester first on a socket that works. A broken tester looks the same as no power.
+- Stop and call an electrician if you see burnt wires, cracked insulation, aluminium wires, wires you don't recognise, or only two wires at a socket with an earth contact.
+materiale:
+- A new socket, same type and current rating
+- Two-probe voltage tester
+- Insulated screwdriver
+- Phone, to take a photo of the wires
+pasi:
+- titlu: Turn off the power
+  text: 'Switch off the room''s breaker at the consumer unit. If you don''t know which one it is, turn off the main switch. Stick on a note: “Work in progress, do not switch on”.'
+- titlu: Check twice
+  text: Try the tester on a live socket, then on the one you are working on, between all the contacts. Finally, try it again on the live one.
+- titlu: Remove the old socket
+  text: Undo the middle screw, take off the cover, then the screws or claws that hold the mechanism. Pull it out gently and test again, directly at the wires.
+- titlu: Take a photo and disconnect the wires
+  text: Green-yellow is earth. Blue is neutral. Brown, black or grey is live. Old houses, and countries outside Europe, may use other colours, so don't rely on them alone.
+- titlu: Connect the new socket
+  text: Green-yellow goes to the earth contact, blue to N, live to L. If there are two wires of each, put them back together as they were. Tighten well and tug each wire gently.
+- titlu: Fit it and test
+  text: Push the wires into the box without crushing them, fix the mechanism straight and put on the cover. Only then switch on the breaker and test.
+greseli:
+- Trusting that the lamp no longer works. Another circuit may still be live.
+- Leaving a wire loosely tightened. It heats up and can catch fire.
+- Leaving the earth unconnected because “it works anyway”.
+intrebari:
+- i: Can I move the socket or add a new one?
+  r: That changes the installation and must be done by a licensed electrician (authorised by ANRE in Romania).
+planb: If the breaker trips when you switch it on, leave it off and call an electrician. Until then, don't use the socket either.

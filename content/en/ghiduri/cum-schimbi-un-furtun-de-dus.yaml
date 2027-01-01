@@ -1,0 +1,22 @@
+baza: d27bd87fce
+rezumat: Undo two nuts by hand, check the washers and fit the new hose.
+timp: 5 minutes
+materiale:
+- A new hose with washers, a cloth
+pasi:
+- titlu: Turn off the water at the tap
+  text: You don't need to shut it off for the whole house.
+- titlu: Undo the old hose
+  text: First from the shower head, then from the tap, anticlockwise. If it won't move, use a cloth and pliers.
+- titlu: Clean the thread
+  text: Limescale comes off with vinegar and a small brush.
+- titlu: Fit the washers
+  text: One at each end. Without them it leaks. If you have a washer, you don't need PTFE tape.
+- titlu: Tighten by hand
+  text: The conical end goes to the shower head, the end with the nut to the tap.
+- titlu: Test
+  text: Hot and cold water. If it drips, tighten a little more.
+greseli:
+- Gripping the chrome directly with pliers and scratching it.
+- Leaving the old washer stuck in the tap.
+planb: Does the shower head drip or spray sideways? Leave it overnight in vinegar mixed half and half with water.

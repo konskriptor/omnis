@@ -1,0 +1,26 @@
+baza: a5a3120c84
+rezumat: Grated soap, washing soda and a little percarbonate. Good for ordinary laundry, weaker than modern detergent.
+timp: 15 minutes
+pericole:
+- Washing soda irritates the eyes and lungs. Gloves, no dust, away from children.
+- Vinegar and bleach must never meet, not even in the rinse. They make toxic gas.
+- Don't mix the detergent with bleach. Put a label on the jar.
+materiale:
+- 200 g laundry soap, finely grated
+- 200 g washing soda, 100 g sodium percarbonate
+- A jar with a lid
+pasi:
+- titlu: Grate the soap
+  text: Dry, as finely as you can.
+- titlu: Mix
+  text: With the washing soda, without raising dust. Keep the percarbonate separate and add it at washing time.
+- titlu: Dose
+  text: 2 tablespoons per load, straight into the drum. One tablespoon of percarbonate for whites, above 40 degrees.
+- titlu: Add to the rinse
+  text: A little vinegar, in the softener compartment, against limescale.
+- titlu: Clean the machine
+  text: Once a month, empty, at 60-90 degrees.
+greseli:
+- Using it on wool and silk. The soda ruins them.
+- Using too much soap. It builds up in the laundry and the machine.
+planb: Have your towels stopped absorbing? Soap has built up. Wash them once, hot, with washing soda and no soap.

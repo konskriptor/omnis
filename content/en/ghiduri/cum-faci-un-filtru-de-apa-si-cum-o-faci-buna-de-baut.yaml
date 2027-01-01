@@ -1,0 +1,31 @@
+baza: bf11be202b
+rezumat: A homemade filter makes water clear, but not safe. It becomes drinkable after boiling or disinfecting.
+timp: 30 minutes
+pericole:
+- Clear water can still contain germs. Filter first, then boil or disinfect.
+- Don't use water that smells of fuel or chemicals, or that comes from near industry. Neither boiling nor a filter will fix it.
+- If you have bottled water, drink that first.
+materiale:
+- A 2-litre plastic bottle and a knife
+- Clean cloth, sand, gravel
+- Charcoal from burnt wood, cold and crushed, optional
+- A pot and something to heat it on
+pasi:
+- titlu: Let the water settle
+  text: Leave it in a container for an hour or more, so the mud sinks. Then gently draw off the clear water from the top.
+- titlu: Make the filter
+  text: Cut off the bottom of the bottle and turn it neck down. Add, in order, cloth, charcoal, sand and gravel. Throw away the water from the first two passes.
+- titlu: Pour the water slowly
+  text: Let it drip into a clean container. Repeat until it runs clear. At this point the water is only clear, not safe.
+- titlu: Boil the water
+  text: Bring it to a rolling boil and keep it there for one minute. Above 2,000 metres, boil for three minutes. Let it cool by itself.
+- titlu: Keep it clean
+  text: Store the water in clean containers with lids. Don't dip your hands or used mugs in it.
+greseli:
+- Drinking the water straight after filtering.
+- Using dirty, unwashed sand.
+- Pouring boiled water back into the container you fetched it in.
+intrebari:
+- i: Does boiling remove chemicals too?
+  r: No. It kills germs, but metals, pesticides and fuels stay in the water.
+planb: 'If you can''t boil it, use water disinfection tablets, following the leaflet. Household bleach works only if it is plain, unscented and without detergent, with 5-9% sodium hypochlorite: 2 drops per litre of clear water, stir and wait at least 30 minutes. For cloudy or very cold water, double the dose.'

@@ -1,0 +1,30 @@
+baza: 225392f079
+rezumat: Turn off the water first, then the power in the wet area, and only then mop up.
+timp: 10 minutes
+pericole:
+- Don't step into water that reaches sockets, extension leads or appliances. Cut the power first, if you can reach the consumer unit without getting wet.
+- If water is coming through the ceiling and it bulges, get out from under it. It may collapse.
+materiale:
+- Adjustable spanner, buckets, cloths
+- Repair clamp or self-fusing silicone tape
+- Torch
+pasi:
+- titlu: Turn off the water
+  text: Close the main stopcock, usually near the meter, in the bathroom, hallway or an outside chamber. In a block of flats, if it doesn't work, call the building manager to shut off the riser.
+- titlu: Cut the power in that area
+  text: If water has reached sockets or light fittings, switch off the breakers. If the consumer unit is wet or you are standing in water, don't touch it and call 112.
+- titlu: Drain the pipes
+  text: Open the lowest tap in the house to let out the remaining water. Turn off the boiler or water heater, following its instructions.
+- titlu: Stop the leak
+  text: Dry the pipe and tighten a repair clamp with a rubber seal over it. Silicone tape, stretched hard and wrapped in several layers, holds temporarily.
+- titlu: Tell people and take photos
+  text: Let the neighbours below know. Take photos before you clean up, for the insurance.
+- titlu: Dry out quickly
+  text: Remove the water, open the windows and lift furniture and rugs. Mould can appear within a day or two.
+greseli:
+- Looking for the bucket first and the stopcock second.
+- Treating the tape as a permanent repair.
+intrebari:
+- i: How do I prepare?
+  r: Find the main stopcock today, close it and open it once. Show it to everyone in the house.
+planb: Stopcock stuck? Don't force it until it breaks. Call the building manager or the water company and ask them to shut it off from the street.

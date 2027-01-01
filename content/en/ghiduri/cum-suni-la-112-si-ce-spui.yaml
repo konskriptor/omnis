@@ -1,0 +1,27 @@
+baza: 1d3b166730
+rezumat: Say where you are, what happened and how many people need help. Then answer the questions, and don't be the first to hang up.
+timp: 5 minutes, read it now
+pericole:
+- If this is an emergency right now, stop reading. Call 112.
+- 'Get out of danger first, then call: fire, smoke, gas, traffic.'
+pasi:
+- titlu: Say where you are
+  text: 'Town, street, number, entrance, floor. On the road: road number, kilometre marker and direction. In the mountains: the trail, its markings and the last place you recognised.'
+- titlu: Say what happened
+  text: 'One sentence: “A man has collapsed and isn''t responding”, “A kitchen is on fire”.'
+- titlu: Say how many people
+  text: How many are injured, roughly how old they are, whether they are conscious and whether they are breathing.
+- titlu: Answer the questions
+  text: The operator may put you through to the ambulance, fire or police service. Keep your answers short and to the point.
+- titlu: Don't hang up first
+  text: Stay on the line until you are told you can hang up. If you are given first aid instructions, put the phone on speaker.
+- titlu: Keep the phone free
+  text: They may call you back. Send someone into the street to show the way, and switch the lights on.
+greseli:
+- Hanging up as soon as you have given the address.
+- Assuming somebody else has already called.
+- Calling 112 for information. You block the line for someone in danger.
+intrebari:
+- i: How do I teach children?
+  r: 'Practise without calling: their home address, their full name and what they would say on the phone.'
+planb: Don't know where you are? Describe what you can see around you. In Romania, the “Apel 112” app sends your coordinates, and many phones send their location by themselves. People with hearing or speech impairments who have registered with STS, the Romanian agency that runs 112, can text 113.

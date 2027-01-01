@@ -25,7 +25,7 @@ self.addEventListener('fetch', (e) => {
         if (x.status >= 500) { const c = await pagina(u.pathname); if (c) return c; }
         if (x.ok && !x.redirected && !u.search) e.waitUntil(pastreaza(VIZITATE, u.pathname, cuData(x.clone()), 80));
         return x;
-      } catch { return (await pagina(u.pathname)) || (await pagina('/offline')) || Response.error(); }
+      } catch { return (await pagina(u.pathname)) || (/^\/en(\/|$)/.test(u.pathname) && (await pagina('/en'))) || (await pagina('/offline')) || Response.error(); }
     })());
   } else if (u.pathname.startsWith('/media/')) {
     e.respondWith(fetch(r).then((x) => { if (x.ok) e.waitUntil(pastreaza(STATIC, r, x.clone(), 300)); return x; }).catch(async () => (await cauta(r)) || Response.error()));

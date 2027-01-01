@@ -1,0 +1,23 @@
+baza: deb9f4ce9d
+rezumat: Don't run, don't go closer, don't feed it. Talk calmly and back away slowly, facing it.
+timp: 5 minutes
+pericole:
+- If the bear is in a town or village, or poses a danger, call 112 from a distance.
+- A bear cub means its mother is close. Leave at once the way you came.
+pasi:
+- titlu: Avoid the encounter
+  text: Walk in a group, on a marked trail, in daylight. Talk loudly or make noise, especially near water and thickets. Keep dogs on a lead.
+- titlu: If it is far away and hasn't seen you
+  text: Back away quietly and take a wide detour, or turn round.
+- titlu: If it has seen you
+  text: Stop. Talk calmly and move your arms slowly so that it understands you are human. Take small steps back. Don't turn your back on it.
+- titlu: Don't run and don't climb
+  text: A bear is faster than you and can climb. Running triggers its instinct to chase.
+- titlu: If it attacks
+  text: Use bear spray, if you have it, from a few metres away. If it knocks you down, lie on your belly with your hands laced behind your neck and your rucksack on, and stay still until it leaves.
+- titlu: From the car
+  text: Don't stop and don't open the window. Feeding bears is illegal in Romania and makes them dangerous.
+greseli:
+- Going closer for a photo.
+- Leaving food in the tent. Keep it far from where you sleep.
+planb: After any encounter, tell 112 or Salvamont so that others can be warned.
