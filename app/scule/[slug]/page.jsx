@@ -6,7 +6,8 @@ import Lista from '@/components/Lista';
 import Print from '@/components/Print';
 import { Limba, Traduce } from '@/components/Resurse';
 import { catalog } from '@/lib/date';
-import { scule } from '@/lib/module';
+import Foto from '@/components/Foto';
+import { poze, scule } from '@/lib/module';
 export async function generateMetadata({ params }) { const { slug } = await params, s = (await scule()).find((x) => x.slug === slug); return s ? { title: s.nume + ': cum se folosește', description: s.ce, alternates: { canonical: '/scule/' + slug } } : {}; }
 const Lst = ({ l }) => <ul>{l.map((x) => <li key={x}>{x}</li>)}</ul>;
 export default async function Scula({ params }) {
@@ -19,6 +20,7 @@ export default async function Scula({ params }) {
       <header className="titlucat"><i className="sem atelier"><Icon name={s.icon} size={40} /></i><h1>{s.nume}</h1></header>
       <p className="intro">{s.ce}</p>
       <div className="actiuni noprint"><Print /></div>
+      <Foto p={(await poze())['scule/' + slug]} mare />
       {s.protectie.length > 0 && <section className="pericol"><h2><HardHat size={24} aria-hidden="true" /> Protecție</h2><Lst l={s.protectie} /></section>}
       <section><h2>La ce o folosești</h2><Lst l={s.folos} /></section>
       <section><h2>Cum o folosești</h2><ol className="pasi simpli">{s.cum.map((x) => <li key={x}><p>{x}</p></li>)}</ol></section>

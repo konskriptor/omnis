@@ -31,11 +31,11 @@ export function Pasi({ g, pasi }) {
         const gata = v.includes('p' + i);
         return (
           <li key={i} className={gata ? 'facut' : undefined}>
-            <div className={p.imagine ? 'cu' : undefined}>
+            <div className={p.imagine || p.foto ? 'cu' : undefined}>
               <div><h3>{p.titlu}</h3><p>{p.text}</p>
                 <div className="unelte noprint"><button type="button" aria-pressed={gata} aria-label={t('Pasul {n} e făcut', { n: i + 1 })} onClick={() => comutaBifa(g, 'p' + i)}><Check size={18} aria-hidden="true" />{t(gata ? 'Făcut' : 'Bifează')}</button>{p.minute && <Cronometru minute={p.minute} />}</div>
               </div>
-              {p.imagine && <img src={'/media/' + p.imagine} alt={p.alt || ''} />}
+              {p.foto}{p.imagine && <img src={'/media/' + p.imagine} alt={p.alt || ''} />}
             </div>
           </li>
         );

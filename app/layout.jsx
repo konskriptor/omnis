@@ -58,11 +58,12 @@ export default async function Layout({ children }) {
               <Link href="/navigator">Navigator</Link>
               <Link href="/offline">Folosește fără internet</Link>
               <Link href="/colectia-mea">Colecția mea</Link>
+              <Link href="/fotografii">Fotografii și autori</Link>
               <Link href="/resurse">Resurse în alte limbi</Link>
               <Link href="/contact">Contact / Propune un subiect</Link>
               <Link href="/confidentialitate">Politica de confidențialitate</Link>
               {local && <><Link href="/biblioteca">Biblioteca offline</Link><Link href="/asistent">Asistent de căutare</Link></>}
-              </> : ['despre', 'cauta', 'urgente', 'colectia', 'contact', 'confidentialitate'].map((k) => <Link key={k} href={cale(l, k)}>{t('subsol:' + k)}</Link>)}
+              </> : ['despre', 'cauta', 'urgente', 'colectia', 'fotografii', 'contact', 'confidentialitate'].map((k) => <Link key={k} href={cale(l, k)}>{t('subsol:' + k)}</Link>)}
             </nav>
           </div>
           <p className="copy"><span>© 2026-2027 Omnis • {t('Fără reclame, mereu.')}</span><span>{t('Construit de Aurelian (Bobi).')}</span></p>

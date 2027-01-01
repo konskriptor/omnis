@@ -2,8 +2,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import QRCode from 'qrcode';
 import { Clock, Gauge, TriangleAlert, ShieldCheck } from 'lucide-react';
-import { scule } from '@/lib/module';
+import { poze, scule } from '@/lib/module';
 import { adrese, cale, LOCALE, T } from '@/lib/limba';
+import Foto from '@/components/Foto';
 import Numere from '@/components/Numere';
 import { catalog, ghid, inLimbi, SITE_URL } from '@/lib/date';
 import { Actiuni, Materiale, Pasi, Terminat } from '@/components/Lucru';
@@ -48,7 +49,8 @@ export default async function Ghid({ l, slug }) {
     </section>
   );
   const g = { slug: m.ro, titlu: m.titlu }, unelte = l === 'ro' ? (await scule()).filter((s) => s.ghiduri.includes(slug)) : [];
-  const pasi = d.pasi.map((p) => ({ ...p, minute: minute(p.ro || p.text) }));
+  const P = await poze(), chei = (s) => P['ghid/' + m.ro + s];
+  const pasi = d.pasi.map((p, i) => ({ ...p, foto: p.imagine ? undefined : chei('#' + (i + 1)) && <Foto p={chei('#' + (i + 1))} l={l} />, minute: minute(p.ro || p.text) }));
   const cuprins = [['siguranta', 'Înainte să începi', d.pericole?.length], ['materiale', 'Ce îți trebuie', d.materiale?.length], ['pasi', 'Pas cu pas', 1], ['greseli', 'Greșeli frecvente', d.greseli?.length], ['planb', 'Planul B', d.planb], ['intrebari', 'Întrebări frecvente', d.intrebari?.length], ['surse', 'Surse', 1]].filter((x) => x[2]);
   return (
     <div className="ghid-pagina">
@@ -65,6 +67,7 @@ export default async function Ghid({ l, slug }) {
         <div className="actiuni noprint"><Print /><Actiuni g={g} /></div>
         {l !== 'ro' && cat.ro === 'prim-ajutor' && <Numere l={l} />}
       </header>
+      <Foto p={chei('')} l={l} mare />
       {d.pericole?.length > 0 && <section className="pericol" id="siguranta"><h2>{t('Înainte să începi')}</h2><ul>{d.pericole.map((x) => <li key={x}>{x}</li>)}</ul></section>}
       {d.materiale?.length > 0 && <section id="materiale"><h2>{t('Ce îți trebuie')}</h2><Materiale g={g} lista={d.materiale} />{unelte.length > 0 && <p className="cuscule noprint">Cum folosești sculele: {unelte.map((s, i) => <span key={s.slug}>{i > 0 && ', '}<Link href={'/scule/' + s.slug}>{s.nume.toLowerCase().replace('torx', 'Torx')}</Link></span>)}</p>}</section>}
       {d.imagine && <figure className="plansa"><img src={'/media/' + d.imagine.fisier} alt={d.imagine.alt} /><figcaption>{d.imagine.text}</figcaption></figure>}
