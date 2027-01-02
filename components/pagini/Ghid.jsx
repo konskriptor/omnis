@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import QRCode from 'qrcode';
-import { Clock, Gauge, TriangleAlert, ShieldCheck } from 'lucide-react';
+import { Clock, Gauge, TriangleAlert, ShieldCheck, Coins, Users } from 'lucide-react';
 import { poze, scule, trasee } from '@/lib/module';
 import { adrese, cale, LOCALE, T } from '@/lib/limba';
 import Foto from '@/components/Foto';
@@ -9,6 +9,7 @@ import Numere from '@/components/Numere';
 import { catalog, ghid, inLimbi, SITE_URL } from '@/lib/date';
 import { Actiuni, Materiale, Pasi, Terminat } from '@/components/Lucru';
 import Print from '@/components/Print';
+import { COST, OAMENI } from '@/lib/cost';
 import Icon from '@/components/Icon';
 import Lista from '@/components/Lista';
 import { Limba, Traduce } from '@/components/Resurse';
@@ -61,12 +62,15 @@ export default async function Ghid({ l, slug }) {
     <article className="ghid">
       <header>
         {fir}<h1>{m.titlu}</h1><p className="intro">{d.rezumat}</p>
-        <ul className="fise">
+        <ul className={m.oameni ? 'fise multe' : 'fise'}>
           <li><Gauge aria-hidden="true" /><span>{t('Dificultate')}<b>{t(m.dificultate)}</b></span></li>
           <li><Clock aria-hidden="true" /><span>{t('Timp')}<b>{d.timp}</b></span></li>
+          {m.cost >= 0 && <li><Coins aria-hidden="true" /><span>{t('Cost')}<b>{t(COST[m.cost])}</b></span></li>}
+          {m.oameni && <li><Users aria-hidden="true" /><span>{t('Oameni')}<b>{t(OAMENI[m.oameni])}</b></span></li>}
           <li><TriangleAlert aria-hidden="true" /><span>{t('Risc')}<b>{t('risc:' + m.risc)}</b></span></li>
           <li><ShieldCheck aria-hidden="true" /><span>{t('Stare')}<b>{t(d.stare)}</b></span></li>
         </ul>
+        {m.cost > 0 && <p className="nota">{t('Costul e estimat, doar pentru materiale și piese, fără scule.')}</p>}
         <div className="actiuni noprint"><Print /><Actiuni g={g} /></div>
         {l !== 'ro' && cat.ro === 'prim-ajutor' && <Numere l={l} />}
       </header>

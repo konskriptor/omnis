@@ -230,7 +230,9 @@
    "categorie": "supravietuire",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": true
+   "lansare": true,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-adapost-sau-cort-din-materiale-din-natura",
@@ -238,7 +240,9 @@
    "categorie": "supravietuire",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-iti-faci-un-cort-din-prelata",
@@ -246,7 +250,9 @@
    "categorie": "supravietuire",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-filtru-de-apa-si-cum-o-faci-buna-de-baut",
@@ -254,7 +260,9 @@
    "categorie": "supravietuire",
    "dificultate": "Mediu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-noduri-12-noduri-de-baza",
@@ -262,7 +270,9 @@
    "categorie": "supravietuire",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-o-franghie-din-fibre-vegetale",
@@ -270,7 +280,9 @@
    "categorie": "supravietuire",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-arc",
@@ -278,7 +290,9 @@
    "categorie": "supravietuire",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-sageti-pentru-arc",
@@ -286,7 +300,9 @@
    "categorie": "supravietuire",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-functioneaza-capcanele-de-hrana",
@@ -302,7 +318,9 @@
    "categorie": "supravietuire",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-topor-fara-fier",
@@ -310,7 +328,9 @@
    "categorie": "supravietuire",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "rucsacul-de-urgenta-pentru-72-de-ore",
@@ -318,7 +338,9 @@
    "categorie": "supravietuire",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "ce-faci-o-saptamana-fara-curent-apa-sau-gaz",
@@ -350,7 +372,9 @@
    "categorie": "orientare-si-navigatie",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": true
+   "lansare": true,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-te-orientezi-noaptea-dupa-stele",
@@ -358,7 +382,9 @@
    "categorie": "orientare-si-navigatie",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-ceas-solar",
@@ -366,7 +392,9 @@
    "categorie": "geografie",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-citesti-o-harta-topografica",
@@ -374,7 +402,9 @@
    "categorie": "orientare-si-navigatie",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-folosesti-harti-offline-si-gps-pe-telefon",
@@ -382,7 +412,9 @@
    "categorie": "orientare-si-navigatie",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "marcajele-turistice-din-muntii-romaniei",
@@ -398,7 +430,9 @@
    "categorie": "outdoor",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-carlig-de-pescuit",
@@ -406,7 +440,9 @@
    "categorie": "outdoor",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-te-porti-daca-intalnesti-un-urs",
@@ -422,7 +458,9 @@
    "categorie": "outdoor",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 1
   },
   {
    "slug": "codul-morse-sunet-si-lumina",
@@ -430,7 +468,9 @@
    "categorie": "comunicatii-de-urgenta",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-telegraf-simplu",
@@ -438,7 +478,9 @@
    "categorie": "comunicatii-de-urgenta",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 2
   },
   {
    "slug": "cum-faci-un-radio-cu-galena",
@@ -446,7 +488,9 @@
    "categorie": "comunicatii-de-urgenta",
    "dificultate": "Greu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "semnale-de-salvare-si-cum-chemi-salvamont",
@@ -454,7 +498,9 @@
    "categorie": "comunicatii-de-urgenta",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-suni-la-112-si-ce-spui",
@@ -534,7 +580,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "tipuri-de-suruburi-capete-si-dibluri",
@@ -550,7 +598,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-ascuti-un-cutit",
@@ -558,7 +608,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": true
+   "lansare": true,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-ascuti-un-topor",
@@ -566,7 +618,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-cutit",
@@ -574,7 +628,9 @@
    "categorie": "metal-si-sudura",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-topor",
@@ -582,7 +638,9 @@
    "categorie": "metal-si-sudura",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-alegi-si-folosesti-o-drujba",
@@ -590,7 +648,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Greu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 2
   },
   {
    "slug": "cum-lipesti-cu-letcon-sau-pistol-de-lipit",
@@ -598,7 +658,9 @@
    "categorie": "metal-si-sudura",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-sudezi-cu-un-aparat-standard-electrod",
@@ -606,7 +668,9 @@
    "categorie": "metal-si-sudura",
    "dificultate": "Greu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "vaselina-wd-40-si-altele-ce-pui-si-unde",
@@ -622,7 +686,9 @@
    "categorie": "tamplarie",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-o-mobila-simpla",
@@ -630,7 +696,9 @@
    "categorie": "tamplarie",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 2
   },
   {
    "slug": "cum-faci-un-pat",
@@ -638,7 +706,9 @@
    "categorie": "tamplarie",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 2
   },
   {
    "slug": "cum-scoti-un-surub-rupt-sau-tocit",
@@ -646,7 +716,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-masori-ruleta-subler-nivela-multimetru",
@@ -654,7 +726,9 @@
    "categorie": "scule-si-bricolaj",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-un-bec",
@@ -662,7 +736,9 @@
    "categorie": "electricitate-in-casa",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-o-priza",
@@ -670,7 +746,9 @@
    "categorie": "electricitate-in-casa",
    "dificultate": "Mediu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-montezi-o-dulie",
@@ -678,7 +756,9 @@
    "categorie": "electricitate-in-casa",
    "dificultate": "Mediu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-e-facuta-instalatia-electrica-a-unei-case",
@@ -694,7 +774,9 @@
    "categorie": "instalatii-sanitare",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-montezi-o-chiuveta",
@@ -702,7 +784,9 @@
    "categorie": "instalatii-sanitare",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-un-furtun-de-dus",
@@ -710,7 +794,9 @@
    "categorie": "instalatii-sanitare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-montezi-un-frigider",
@@ -718,7 +804,9 @@
    "categorie": "electrocasnice",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "cum-montezi-o-masina-de-spalat",
@@ -726,7 +814,9 @@
    "categorie": "electrocasnice",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "curge-apa-de-la-masina-de-spalat",
@@ -734,7 +824,9 @@
    "categorie": "electrocasnice",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-un-butuc-de-usa",
@@ -742,7 +834,9 @@
    "categorie": "casa-si-instalatii",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-reglezi-balamalele-unui-dulap",
@@ -750,7 +844,9 @@
    "categorie": "casa-si-instalatii",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-aranjezi-un-pat",
@@ -758,7 +854,9 @@
    "categorie": "casa-si-instalatii",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-focul-in-soba",
@@ -766,7 +864,9 @@
    "categorie": "incalzire-si-climatizare",
    "dificultate": "Ușor",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-acoperis",
@@ -782,7 +882,9 @@
    "categorie": "constructii",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-filtru-de-aer",
@@ -790,7 +892,9 @@
    "categorie": "incalzire-si-climatizare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "racitor-de-aer-facut-acasa",
@@ -798,7 +902,9 @@
    "categorie": "incalzire-si-climatizare",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "radiator-electric-cum-functioneaza-si-cum-il-repari",
@@ -814,7 +920,9 @@
    "categorie": "casa-si-instalatii",
    "dificultate": "Ușor",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-desfunzi-o-chiuveta-sau-un-wc",
@@ -822,7 +930,9 @@
    "categorie": "instalatii-sanitare",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "teava-sparta-primele-10-minute",
@@ -830,7 +940,9 @@
    "categorie": "instalatii-sanitare",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-scapi-de-mucegai",
@@ -838,7 +950,9 @@
    "categorie": "casa-si-instalatii",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-o-lanterna",
@@ -846,7 +960,9 @@
    "categorie": "energie",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-dinam",
@@ -854,7 +970,9 @@
    "categorie": "energie",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-o-eoliana-de-12-v",
@@ -870,7 +988,9 @@
    "categorie": "energie",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "sistem-mic-panou-solar-baterie-invertor",
@@ -886,7 +1006,9 @@
    "categorie": "energie",
    "dificultate": "Mediu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-o-pompa-de-apa",
@@ -894,7 +1016,9 @@
    "categorie": "apa-si-fantani",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "pompa-fara-curent-manuala-si-berbec-hidraulic",
@@ -918,7 +1042,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Greu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 2
   },
   {
    "slug": "cum-repari-un-telefon-ecran-baterie-mufa",
@@ -926,7 +1052,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-bateria-la-un-laptop",
@@ -934,7 +1062,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-asamblezi-un-pc",
@@ -942,7 +1072,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 1
   },
   {
    "slug": "cum-instalezi-o-imprimanta",
@@ -950,7 +1082,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-server-de-imprimante",
@@ -958,7 +1092,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-arhivezi-mailuri-in-pst",
@@ -966,7 +1102,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-site-in-wordpress",
@@ -974,7 +1112,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-setezi-cloudflare",
@@ -982,7 +1122,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-setezi-tailscale",
@@ -990,7 +1132,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-backup-regula-3-2-1",
@@ -998,7 +1142,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-recunosti-o-inselatorie-online",
@@ -1006,7 +1152,9 @@
    "categorie": "electronica-si-it",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-iti-faci-un-home-assistant",
@@ -1014,7 +1162,9 @@
    "categorie": "tehnologie",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-rulezi-un-ai-local",
@@ -1022,7 +1172,9 @@
    "categorie": "tehnologie",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-uleiul-de-motor",
@@ -1030,7 +1182,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": true
+   "lansare": true,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-antigelul",
@@ -1038,7 +1192,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-placutele-de-frana",
@@ -1046,7 +1202,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Greu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-bateria-la-masina",
@@ -1054,7 +1212,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-o-roata-cu-pana",
@@ -1062,7 +1222,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-umfli-o-roata-de-masina",
@@ -1070,7 +1232,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-alimentezi-benzina-motorina-gpl",
@@ -1078,7 +1242,8 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "oameni": 1
   },
   {
    "slug": "cum-pornesti-masina-cu-cabluri",
@@ -1086,7 +1251,9 @@
    "categorie": "auto-si-mecanica",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 2
   },
   {
    "slug": "ce-inseamna-martorii-din-bord",
@@ -1102,7 +1269,9 @@
    "categorie": "bicicleta",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-lantul",
@@ -1110,7 +1279,9 @@
    "categorie": "bicicleta",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-schimbi-si-reglezi-franele",
@@ -1118,7 +1289,9 @@
    "categorie": "bicicleta",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-reglezi-spitele",
@@ -1126,7 +1299,9 @@
    "categorie": "bicicleta",
    "dificultate": "Greu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-solar",
@@ -1134,7 +1309,9 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 2
   },
   {
    "slug": "cum-ingrijesti-plantele-din-solar",
@@ -1142,7 +1319,8 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "oameni": 1
   },
   {
    "slug": "cum-uzi-in-solar-si-in-camp",
@@ -1150,7 +1328,8 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "oameni": 1
   },
   {
    "slug": "cum-pregatesti-terenul-arat-sapat-prasit",
@@ -1158,7 +1337,8 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "oameni": 2
   },
   {
    "slug": "cum-semeni-castraveti-rosii-vinete-ardei",
@@ -1166,7 +1346,9 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-semeni-grau-si-porumb",
@@ -1174,7 +1356,8 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "oameni": 1
   },
   {
    "slug": "cum-recoltezi-legumele",
@@ -1182,7 +1365,9 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-recoltezi-graul-si-porumbul",
@@ -1190,7 +1375,8 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "oameni": 2
   },
   {
    "slug": "cum-plantezi-un-pom-fructifer",
@@ -1198,7 +1384,9 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "tutun-plantare-recoltare-depozitare",
@@ -1222,7 +1410,9 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-tai-si-altoiesti-pomii",
@@ -1230,7 +1420,9 @@
    "categorie": "gradinarit-si-agricultura",
    "dificultate": "Greu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-un-stup",
@@ -1238,7 +1430,9 @@
    "categorie": "animale-si-stupina",
    "dificultate": "Greu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "cum-recoltezi-mierea-si-ceara",
@@ -1246,7 +1440,9 @@
    "categorie": "animale-si-stupina",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 1
   },
   {
    "slug": "cum-cresti-gaini",
@@ -1254,7 +1450,9 @@
    "categorie": "animale-si-stupina",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 4,
+   "oameni": 1
   },
   {
    "slug": "faina-de-porumb-si-de-grau",
@@ -1262,7 +1460,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "muraturi",
@@ -1270,7 +1470,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "varza-murata",
@@ -1278,7 +1480,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-pastrezi-fructe-si-legume-iarna",
@@ -1286,7 +1490,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-pastrezi-carnea-la-frigider-si-congelator",
@@ -1318,7 +1524,8 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "oameni": 2
   },
   {
    "slug": "zahar-si-sirop-din-sfecla",
@@ -1326,7 +1533,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Greu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "ceaiuri-tei-musetel-menta",
@@ -1334,7 +1543,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "paine-cu-maia",
@@ -1342,7 +1553,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "conserve-la-borcan-fara-risc",
@@ -1350,7 +1563,9 @@
    "categorie": "gastronomie-si-conservare",
    "dificultate": "Mediu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-sapun",
@@ -1358,7 +1573,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Greu",
    "risc": "Ridicat",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-detergent-de-rufe",
@@ -1366,7 +1583,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-sampon",
@@ -1374,7 +1593,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-o-lumanare",
@@ -1382,7 +1603,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Ușor",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cum-faci-hartie",
@@ -1390,7 +1613,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-cosi-o-haina",
@@ -1398,7 +1623,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-cosi-un-nasture-si-un-fermoar",
@@ -1406,7 +1633,9 @@
    "categorie": "facut-in-casa",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "buget-de-familie",
@@ -1414,7 +1643,9 @@
    "categorie": "finante-personale",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-citesti-o-oferta-de-credit-dae-ircc",
@@ -1430,7 +1661,8 @@
    "categorie": "viata-de-zi-cu-zi",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "oameni": 1
   },
   {
    "slug": "ce-acte-iti-trebuie-si-unde-buletin-pasaport",
@@ -1446,7 +1678,9 @@
    "categorie": "stiinta",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "mestesuguri-romanesti-pe-cale-de-disparitie",
@@ -1470,7 +1704,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "ciorba-de-cartofi",
@@ -1478,7 +1714,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "ciorba-de-fasole-boabe",
@@ -1486,7 +1724,9 @@
    "categorie": "retete-simple",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "supa-de-pui-cu-taitei-sau-galuste",
@@ -1494,7 +1734,9 @@
    "categorie": "retete-simple",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "oua-ochiuri-omleta-si-oua-fierte",
@@ -1502,7 +1744,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "cartofi-prajiti",
@@ -1510,7 +1754,9 @@
    "categorie": "retete-simple",
    "dificultate": "Mediu",
    "risc": "Mediu",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "piure-de-cartofi",
@@ -1518,7 +1764,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "mamaliga",
@@ -1526,7 +1774,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "paine-simpla-cu-drojdie",
@@ -1534,7 +1784,9 @@
    "categorie": "retete-simple",
    "dificultate": "Mediu",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "clatite",
@@ -1542,7 +1794,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "orez-si-pilaf",
@@ -1550,7 +1804,9 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "paste-cu-sos-de-rosii",
@@ -1558,21 +1814,27 @@
    "categorie": "retete-simple",
    "dificultate": "Ușor",
    "risc": "Scăzut",
-   "lansare": false
+   "lansare": false,
+   "cost": 1,
+   "oameni": 1
   },
   {
    "slug": "primele-zile-cu-un-caine",
    "titlu": "Primele zile cu un câine",
    "categorie": "animale-de-companie",
    "dificultate": "Ușor",
-   "risc": "Mediu"
+   "risc": "Mediu",
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "primele-zile-cu-o-pisica",
    "titlu": "Primele zile cu o pisică",
    "categorie": "animale-de-companie",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "prim-ajutor-pentru-caini-si-pisici",
@@ -1586,21 +1848,27 @@
    "titlu": "Cum sortezi corect gunoiul",
    "categorie": "reciclare",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "ce-faci-cu-bateriile-uleiul-si-electronicele",
    "titlu": "Ce faci cu bateriile, uleiul și electronicele vechi",
    "categorie": "reciclare",
    "dificultate": "Ușor",
-   "risc": "Mediu"
+   "risc": "Mediu",
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "mobila-din-paleti",
    "titlu": "Cum faci o canapea din paleți",
    "categorie": "reciclare",
    "dificultate": "Mediu",
-   "risc": "Mediu"
+   "risc": "Mediu",
+   "cost": 3,
+   "oameni": 2
   },
   {
    "slug": "meseria-de-electrician",
@@ -1628,56 +1896,72 @@
    "titlu": "Alfabetul Braille: cum citești cu degetele",
    "categorie": "limbaje",
    "dificultate": "Mediu",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "cum-comunici-cu-o-persoana-surda",
    "titlu": "Cum comunici cu o persoană surdă și unde înveți primele semne",
    "categorie": "limbaje",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "alfabetul-fonetic-alfa-bravo",
    "titlu": "Alfabetul fonetic: Alfa, Bravo, Charlie",
    "categorie": "limbaje",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "casa-sigura-pentru-copii",
    "titlu": "Casa sigură pentru copii mici",
    "categorie": "copii",
    "dificultate": "Ușor",
-   "risc": "Mediu"
+   "risc": "Mediu",
+   "cost": 3,
+   "oameni": 1
   },
   {
    "slug": "jocuri-fara-ecran",
    "titlu": "10 jocuri fără ecran, în casă și afară",
    "categorie": "copii",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "ce-poate-face-un-copil-la-fiecare-varsta",
    "titlu": "Ce poate face un copil singur, la fiecare vârstă",
    "categorie": "copii",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 2
   },
   {
    "slug": "cum-sta-in-picioare-un-pod",
    "titlu": "Cum stă în picioare un pod",
    "categorie": "inginerie",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "parghii-si-scripeti",
    "titlu": "Pârghii și scripeți: cum ridici mult cu puțină forță",
    "categorie": "inginerie",
    "dificultate": "Ușor",
-   "risc": "Mediu"
+   "risc": "Mediu",
+   "cost": 2,
+   "oameni": 1
   },
   {
    "slug": "cum-functioneaza-un-motor",
@@ -1691,21 +1975,27 @@
    "titlu": "Constelațiile fiecărui anotimp",
    "categorie": "astronomie",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "fazele-lunii",
    "titlu": "Fazele Lunii: cum le recunoști și de ce apar",
    "categorie": "astronomie",
    "dificultate": "Ușor",
-   "risc": "Scăzut"
+   "risc": "Scăzut",
+   "cost": 0,
+   "oameni": 1
   },
   {
    "slug": "primul-telescop",
    "titlu": "Cum alegi primul telescop",
    "categorie": "astronomie",
    "dificultate": "Ușor",
-   "risc": "Mediu"
+   "risc": "Mediu",
+   "cost": 4,
+   "oameni": 1
   }
  ]
 }

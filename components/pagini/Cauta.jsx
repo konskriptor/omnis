@@ -7,10 +7,10 @@ import { cauta } from '@/lib/text';
 import { scule } from '@/lib/module';
 import { cale, T } from '@/lib/limba';
 import Cautare from '@/components/Cautare';
-import Lista from '@/components/Lista';
+import Rezultate from '@/components/Rezultate';
 export default async function Cauta({ l, searchParams }) {
   const t = T(l);
-  const v = (await searchParams).q;
+  const sp = await searchParams, v = sp.q, din = (k, L) => (L.includes(sp[k]) ? sp[k] : '');
   const q = (Array.isArray(v) ? v[0] : v || '').slice(0, 100).trim();
   const h = await headers(), local = l === 'ro' && configurat() && !h.get('cf-connecting-ip') && adresaLocala(h.get('host'));
   const { categorii, ghiduri } = await catalog(l);
@@ -23,8 +23,7 @@ export default async function Cauta({ l, searchParams }) {
       <Cautare key={q} ghiduri={ghiduri} categorii={categorii} initial={q} />
       {q && local && <p className="nota"><Link className="btn" href={'/asistent?q=' + encodeURIComponent(q)}>Întreabă asistentul despre asta</Link></p>}
       {unelte.length > 0 && <p className="cuscule">{t('În enciclopedia sculelor')}: {unelte.map((s, i) => <span key={s.slug}>{i > 0 && ', '}<Link href={cale(l, 'scula', s.slug)}>{s.titlu}</Link></span>)}</p>}
-      <p className="nota">{rez.length === 1 ? t('1 subiect') : t('{n} subiecte', { n: rez.length })}</p>
-      {rez.length ? <Lista l={l} ghiduri={rez} nume={nume} /> : <p>{t('Încearcă un singur cuvânt, de exemplu „priză” sau „ulei”.')}</p>}
+      <Rezultate key={'r' + q} ghiduri={rez.map(({ slug, titlu, categorie, dificultate, risc, gata, cost, oameni }) => ({ slug, titlu, categorie, dificultate, risc, gata, cost, oameni }))} nume={nume} asistent={Boolean(local)} initial={{ cost: din('cost', ['0', '1', '2', '3']), oameni: din('oameni', ['1']), greu: din('greu', ['Ușor', 'Mediu', 'Greu']) }} />
     </section>
   );
 }
