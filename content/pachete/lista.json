@@ -34,9 +34,9 @@
  {
   "id": "gradina",
   "fisier": "OMNIS-Gradina-si-animale.pdf",
-  "ghiduri": 18,
-  "pagini": 33,
-  "octeti": 919816,
+  "ghiduri": 19,
+  "pagini": 35,
+  "octeti": 965735,
   "data": "2 ianuarie 2027"
  },
  {
@@ -58,9 +58,9 @@
  {
   "id": "tot",
   "fisier": "OMNIS-complet.pdf",
-  "ghiduri": 187,
-  "pagini": 364,
-  "octeti": 6747708,
+  "ghiduri": 188,
+  "pagini": 366,
+  "octeti": 6790740,
   "data": "2 ianuarie 2027"
  }
 ]

@@ -34,9 +34,9 @@
  {
   "id": "gradina",
   "fisier": "OMNIS-EN-Garden-and-animals.pdf",
-  "ghiduri": 18,
-  "pagini": 36,
-  "octeti": 856747,
+  "ghiduri": 19,
+  "pagini": 38,
+  "octeti": 899651,
   "data": "2 January 2027"
  },
  {
@@ -58,9 +58,9 @@
  {
   "id": "tot",
   "fisier": "OMNIS-EN-complete.pdf",
-  "ghiduri": 187,
-  "pagini": 373,
-  "octeti": 6463336,
+  "ghiduri": 188,
+  "pagini": 375,
+  "octeti": 6504277,
   "data": "2 January 2027"
  }
 ]
