@@ -223,7 +223,6 @@
  "Sursele confirmă mai ales regulile de siguranță. Restul e scris din cunoștințe generale, cu ajutorul AI.": "The sources mainly confirm the safety rules. The rest is written from general knowledge, with the help of AI.",
  "Pagina e scrisă din cunoștințe generale, cu ajutorul AI, fără o sursă verificată.": "This page is written from general knowledge, with the help of AI, without a verified source.",
  "Ce este fiecare sculă, la ce o folosești, cum o ții în mână, ce greșeli eviți și ce protecție porți.": "What each tool is, what it is for, how to hold it, which mistakes to avoid and what protection to wear.",
- "Trasee de învățare pas cu pas: scule, casă, supraviețuire, prim ajutor, munte, grădină, mașină și calculator.": "Step-by-step learning paths: tools, home, survival, first aid, mountains, garden, car and computer.",
  "Trasee de învățare, de la primul ghid la test.": "Learning paths, from the first guide to the test.",
  "Ce e fiecare sculă și cum o ții în mână.": "What each tool is and how to hold it.",
  "subsol:academia": "Academy",
@@ -704,5 +703,9 @@
  "Cap hexagonal": "Hex head",
  "Se prinde din afară, cu cheie fixă, inelară sau tubulară. Măsoară între două laturi opuse.": "Gripped from outside with a spanner or socket. Measure between two opposite sides.",
  "{n} s. Prima poză durează mai mult, cât pornește modelul.": "{n} s. The first photo takes longer, while the model starts.",
- "Numele e în engleză, pentru că nu avem încă o traducere verificată.": ""
+ "Numele e în engleză, pentru că nu avem încă o traducere verificată.": "",
+ "Învață mai departe": "Keep learning",
+ "Ghidul {a} din {b}": "Guide {a} of {b}",
+ "Urmează": "Next",
+ "Trasee de învățare pas cu pas: scule, casă, supraviețuire, prim ajutor, munte, grădină, mașină, astronomie, meserii și copii.": "Step-by-step learning paths: tools, home, survival, first aid, mountains, garden, car, astronomy, trades and children."
 }

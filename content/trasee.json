@@ -603,5 +603,438 @@
     "e": "La fel și dacă fișierele sunt criptate de un virus."
    }
   ]
+ },
+ {
+  "slug": "cerul-noptii",
+  "nume": "Cerul nopții",
+  "icon": "telescop",
+  "domeniu": "natura",
+  "descriere": "De la Carul Mare la primul telescop, pe rând.",
+  "module": [
+   {
+    "nume": "Găsește-ți reperele",
+    "ghiduri": [
+     "cum-te-orientezi-noaptea-dupa-stele",
+     "constelatiile-fiecarui-anotimp"
+    ]
+   },
+   {
+    "nume": "Luna și telescopul",
+    "ghiduri": [
+     "fazele-lunii",
+     "primul-telescop"
+    ]
+   },
+   {
+    "nume": "Cerul de zi",
+    "ghiduri": [
+     "cum-faci-un-ceas-solar",
+     "cum-citesti-vremea-dupa-nori"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Spre ce stea duc cele două stele din fața Carului Mare?",
+    "v": [
+     "Sirius",
+     "Vega",
+     "Steaua Polară"
+    ],
+    "c": 2,
+    "e": "Steaua Polară arată nordul și stă aproape nemișcată toată noaptea."
+   },
+   {
+    "i": "De ce are Luna faze?",
+    "v": [
+     "O acoperă umbra Pământului",
+     "Vedem altă parte din jumătatea luminată",
+     "O acoperă norii"
+    ],
+    "c": 1,
+    "e": "Umbra Pământului apare doar la eclipsele de Lună."
+   },
+   {
+    "i": "Ce contează cel mai mult la un telescop?",
+    "v": [
+     "Diametrul și stabilitatea",
+     "Mărirea scrisă pe cutie",
+     "Culoarea"
+    ],
+    "c": 0,
+    "e": "Diametrul strânge lumina, iar o montură stabilă ține imaginea pe loc."
+   }
+  ]
+ },
+ {
+  "slug": "primul-animal",
+  "nume": "Primul animal de companie",
+  "icon": "laba",
+  "domeniu": "gradina",
+  "descriere": "Câine sau pisică: primele zile și ce faci la nevoie.",
+  "module": [
+   {
+    "nume": "Primele zile",
+    "ghiduri": [
+     "primele-zile-cu-un-caine",
+     "primele-zile-cu-o-pisica"
+    ]
+   },
+   {
+    "nume": "La nevoie",
+    "ghiduri": [
+     "prim-ajutor-pentru-caini-si-pisici",
+     "muscatura-de-vipera-caine-capusa"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Câinele a mâncat ciocolată. Ce faci întâi?",
+    "v": [
+     "Îl faci să vomite",
+     "Suni imediat la veterinar",
+     "Aștepți să vezi dacă îi e rău"
+    ],
+    "c": 1,
+    "e": "Semnele pot apărea târziu. Vomitatul îl provoci doar dacă îți spune veterinarul."
+   },
+   {
+    "i": "Unde stă pisica în primele zile?",
+    "v": [
+     "Liberă în toată casa",
+     "Afară",
+     "Într-o cameră liniștită"
+    ],
+    "c": 2,
+    "e": "O singură cameră, cu tot ce-i trebuie. Restul casei îl deschizi pe rând."
+   },
+   {
+    "i": "Ce medicament de om îi poți da pisicii?",
+    "v": [
+     "Niciunul",
+     "Paracetamol",
+     "Ibuprofen"
+    ],
+    "c": 0,
+    "e": "Paracetamolul o poate omorî. Doar veterinarul alege tratamentul."
+   }
+  ]
+ },
+ {
+  "slug": "cum-functioneaza-lucrurile",
+  "nume": "Cum funcționează lucrurile",
+  "icon": "roata",
+  "domeniu": "energie",
+  "descriere": "Poduri, motoare, curent și radio, înțelese cu mâinile.",
+  "module": [
+   {
+    "nume": "Forțe",
+    "ghiduri": [
+     "cum-sta-in-picioare-un-pod",
+     "parghii-si-scripeti"
+    ]
+   },
+   {
+    "nume": "Mișcare și curent",
+    "ghiduri": [
+     "cum-functioneaza-un-motor",
+     "cum-faci-un-dinam",
+     "cum-faci-o-eoliana-de-12-v"
+    ]
+   },
+   {
+    "nume": "Mesaje la distanță",
+    "ghiduri": [
+     "cum-faci-un-telegraf-simplu",
+     "cum-faci-un-radio-cu-galena"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "La o grindă încărcată la mijloc, ce se întinde?",
+    "v": [
+     "Partea de jos",
+     "Partea de sus",
+     "Nimic"
+    ],
+    "c": 0,
+    "e": "Sus se strânge, jos se întinde. De aceea foaia plată cade, iar cea pliată ține."
+   },
+   {
+    "i": "Ce câștigi cu un scripete mobil?",
+    "v": [
+     "Viteză",
+     "Tragi cu jumătate din forță",
+     "Nimic"
+    ],
+    "c": 1,
+    "e": "Greutatea atârnă de două fire. În schimb tragi de două ori mai multă frânghie."
+   },
+   {
+    "i": "În care timp primește motorul putere?",
+    "v": [
+     "Admisie",
+     "Compresie",
+     "Ardere"
+    ],
+    "c": 2,
+    "e": "Gazul fierbinte împinge pistonul în jos. Ceilalți trei timpi doar pregătesc."
+   }
+  ]
+ },
+ {
+  "slug": "alege-ti-o-meserie",
+  "nume": "Alege-ți o meserie",
+  "icon": "casca",
+  "domeniu": "atelier",
+  "descriere": "Trei meserii, fiecare cu primele lucrări de încercat acasă.",
+  "module": [
+   {
+    "nume": "Electrician",
+    "ghiduri": [
+     "meseria-de-electrician",
+     "cum-e-facuta-instalatia-electrica-a-unei-case",
+     "cum-lipesti-cu-letcon-sau-pistol-de-lipit"
+    ]
+   },
+   {
+    "nume": "Instalator",
+    "ghiduri": [
+     "meseria-de-instalator",
+     "cum-schimbi-un-robinet",
+     "cum-desfunzi-o-chiuveta-sau-un-wc"
+    ]
+   },
+   {
+    "nume": "Tâmplar",
+    "ghiduri": [
+     "meseria-de-tamplar",
+     "cum-masori-ruleta-subler-nivela-multimetru",
+     "cum-faci-o-cutie-din-lemn"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Cine are voie să lucreze la instalația de gaz?",
+    "v": [
+     "Orice instalator",
+     "Doar cine e autorizat",
+     "Proprietarul"
+    ],
+    "c": 1,
+    "e": "Pentru gaz ai nevoie de autorizare separată, oricât de priceput ai fi."
+   },
+   {
+    "i": "Ce faci înainte să închizi peretele peste țevi?",
+    "v": [
+     "Proba de presiune",
+     "Zugrăvești",
+     "Nimic"
+    ],
+    "c": 0,
+    "e": "O îmbinare care picură se repară ușor acum și foarte greu după aceea."
+   },
+   {
+    "i": "Cum începi cel mai bine în tâmplărie?",
+    "v": [
+     "Cumperi toate mașinile",
+     "Iei direct o comandă mare",
+     "Înveți să tai drept și să ascuți o daltă"
+    ],
+    "c": 2,
+    "e": "Cu puține scule bune faci o cutie și un raft. Mașinile vin pe rând."
+   }
+  ]
+ },
+ {
+  "slug": "casa-fara-risipa",
+  "nume": "Casă fără risipă",
+  "icon": "reciclare",
+  "domeniu": "atelier",
+  "descriere": "Sortezi, repari și refolosești în loc să arunci.",
+  "module": [
+   {
+    "nume": "Aruncă la locul potrivit",
+    "ghiduri": [
+     "cum-sortezi-corect-gunoiul",
+     "ce-faci-cu-bateriile-uleiul-si-electronicele",
+     "compost"
+    ]
+   },
+   {
+    "nume": "Repară",
+    "ghiduri": [
+     "cum-cosi-un-nasture-si-un-fermoar",
+     "cum-scoti-petele"
+    ]
+   },
+   {
+    "nume": "Fă ceva nou",
+    "ghiduri": [
+     "cum-faci-hartie",
+     "mobila-din-paleti"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Cum duci la magazin o sticlă cu garanție?",
+    "v": [
+     "Turtită",
+     "Goală și neturtită, cu eticheta citibilă",
+     "Fără etichetă"
+    ],
+    "c": 1,
+    "e": "Aparatul citește eticheta. O sticlă turtită nu mai e acceptată."
+   },
+   {
+    "i": "Ce faci cu uleiul de la prăjit?",
+    "v": [
+     "Îl torni la chiuvetă",
+     "Îl torni la toaletă",
+     "Îl strângi într-un bidon și îl duci la colectare"
+    ],
+    "c": 2,
+    "e": "În țeavă se întărește și o înfundă."
+   },
+   {
+    "i": "Ce paleți sunt buni pentru mobilă?",
+    "v": [
+     "Cei cu HT pe ștampilă",
+     "Cei cu MB pe ștampilă",
+     "Oricare"
+    ],
+    "c": 0,
+    "e": "HT înseamnă tratat termic. MB înseamnă bromură de metil, un gaz toxic."
+   }
+  ]
+ },
+ {
+  "slug": "coduri-si-semne",
+  "nume": "Coduri și semne",
+  "icon": "maini",
+  "domeniu": "viata",
+  "descriere": "Feluri de a te înțelege: cu degetele, cu lumina, la stație.",
+  "module": [
+   {
+    "nume": "Când nu se aude bine",
+    "ghiduri": [
+     "alfabetul-fonetic-alfa-bravo",
+     "codul-morse-sunet-si-lumina"
+    ]
+   },
+   {
+    "nume": "Cu mâinile și cu privirea",
+    "ghiduri": [
+     "alfabetul-braille",
+     "cum-comunici-cu-o-persoana-surda"
+    ]
+   },
+   {
+    "nume": "Când ceri ajutor",
+    "ghiduri": [
+     "cum-suni-la-112-si-ce-spui",
+     "semnale-de-salvare-si-cum-chemi-salvamont"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Cum spui litera B la stația radio?",
+    "v": [
+     "Beta",
+     "Bravo",
+     "Barbu"
+    ],
+    "c": 1,
+    "e": "În alfabetul fonetic internațional, B este Bravo."
+   },
+   {
+    "i": "Câte puncte are o celulă Braille?",
+    "v": [
+     "Șase",
+     "Patru",
+     "Zece"
+    ],
+    "c": 0,
+    "e": "Două coloane de câte trei puncte."
+   },
+   {
+    "i": "Vorbești cu o persoană surdă prin interpret. La cine te uiți?",
+    "v": [
+     "La interpret",
+     "În jos",
+     "La persoana surdă"
+    ],
+    "c": 2,
+    "e": "Cu ea vorbești. Interpretul doar duce mesajul."
+   }
+  ]
+ },
+ {
+  "slug": "familie-cu-copii",
+  "nume": "Familie cu copii",
+  "icon": "copil",
+  "domeniu": "viata",
+  "descriere": "Casă sigură, urgențe știute dinainte și timp petrecut împreună.",
+  "module": [
+   {
+    "nume": "Casa și urgențele",
+    "ghiduri": [
+     "casa-sigura-pentru-copii",
+     "inec-cu-mancare-adult-copil-sugar",
+     "arsuri"
+    ]
+   },
+   {
+    "nume": "Joacă",
+    "ghiduri": [
+     "jocuri-fara-ecran",
+     "experimente-sigure-cu-copiii"
+    ]
+   },
+   {
+    "nume": "Pe picioarele lui",
+    "ghiduri": [
+     "ce-poate-face-un-copil-la-fiecare-varsta",
+     "cum-recunosti-o-inselatorie-online"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "i": "Cât se poate deschide un geam la care ajunge copilul?",
+    "v": [
+     "Cel mult 10 cm",
+     "Cel mult 30 cm",
+     "Oricât, dacă are plasă de țânțari"
+    ],
+    "c": 0,
+    "e": "Plasa de țânțari nu oprește un copil."
+   },
+   {
+    "i": "Cât timp poate sta un copil mic singur în cadă?",
+    "v": [
+     "Un minut",
+     "Deloc",
+     "Cât răspunzi la telefon"
+    ],
+    "c": 1,
+    "e": "Se poate îneca în câțiva centimetri de apă, fără zgomot."
+   },
+   {
+    "i": "Cum îl înveți o treabă nouă?",
+    "v": [
+     "Îi dai zece odată",
+     "O folosești ca pedeapsă",
+     "I-o arăți, o faceți împreună, apoi o face singur"
+    ],
+    "c": 2,
+    "e": "Câte o treabă pe rând. Patul strâmb e tot pat făcut."
+   }
+  ]
  }
 ]

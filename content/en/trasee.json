@@ -382,5 +382,298 @@
     "e": "The same happens if the files are encrypted by a virus."
    }
   ]
+ },
+ "cerul-noptii": {
+  "slug": "the-night-sky",
+  "nume": "The night sky",
+  "descriere": "From the Plough to your first telescope, step by step.",
+  "module": [
+   "Find your landmarks",
+   "The Moon and the telescope",
+   "The daytime sky"
+  ],
+  "test": [
+   {
+    "i": "Which star do the two stars at the front of the Plough point to?",
+    "v": [
+     "Sirius",
+     "Vega",
+     "The Pole Star"
+    ],
+    "c": 2,
+    "e": "The Pole Star shows north and stays almost still all night."
+   },
+   {
+    "i": "Why does the Moon have phases?",
+    "v": [
+     "The Earth's shadow covers it",
+     "We see a different part of its lit half",
+     "Clouds cover it"
+    ],
+    "c": 1,
+    "e": "The Earth's shadow only appears during lunar eclipses."
+   },
+   {
+    "i": "What matters most in a telescope?",
+    "v": [
+     "Its diameter and stability",
+     "The magnification on the box",
+     "Its colour"
+    ],
+    "c": 0,
+    "e": "The diameter gathers light, and a steady mount keeps the image still."
+   }
+  ]
+ },
+ "primul-animal": {
+  "slug": "your-first-pet",
+  "nume": "Your first pet",
+  "descriere": "Dog or cat: the first days and what to do in an emergency.",
+  "module": [
+   "The first days",
+   "In an emergency"
+  ],
+  "test": [
+   {
+    "i": "Your dog has eaten chocolate. What do you do first?",
+    "v": [
+     "Make it vomit",
+     "Call the vet at once",
+     "Wait and see if it gets ill"
+    ],
+    "c": 1,
+    "e": "Symptoms can appear late. Make it vomit only if the vet tells you to."
+   },
+   {
+    "i": "Where does a cat stay in the first days?",
+    "v": [
+     "Free in the whole house",
+     "Outdoors",
+     "In one quiet room"
+    ],
+    "c": 2,
+    "e": "One room, with everything it needs. Open up the rest of the house gradually."
+   },
+   {
+    "i": "Which human medicine can you give a cat?",
+    "v": [
+     "None",
+     "Paracetamol",
+     "Ibuprofen"
+    ],
+    "c": 0,
+    "e": "Paracetamol can kill it. Only the vet chooses the treatment."
+   }
+  ]
+ },
+ "cum-functioneaza-lucrurile": {
+  "slug": "how-things-work",
+  "nume": "How things work",
+  "descriere": "Bridges, engines, electricity and radio, understood by making.",
+  "module": [
+   "Forces",
+   "Motion and electricity",
+   "Messages over distance"
+  ],
+  "test": [
+   {
+    "i": "In a beam loaded in the middle, which part is stretched?",
+    "v": [
+     "The bottom",
+     "The top",
+     "Nothing"
+    ],
+    "c": 0,
+    "e": "The top is squeezed, the bottom stretched. That is why the flat sheet falls and the folded one holds."
+   },
+   {
+    "i": "What do you gain with a moving pulley?",
+    "v": [
+     "Speed",
+     "You pull with half the force",
+     "Nothing"
+    ],
+    "c": 1,
+    "e": "The weight hangs from two strands. In return, you pull twice as much rope."
+   },
+   {
+    "i": "In which stroke does the engine get its power?",
+    "v": [
+     "Intake",
+     "Compression",
+     "Power"
+    ],
+    "c": 2,
+    "e": "The hot gas pushes the piston down. The other three strokes only prepare for it."
+   }
+  ]
+ },
+ "alege-ti-o-meserie": {
+  "slug": "choose-a-trade",
+  "nume": "Choose a trade",
+  "descriere": "Three trades, each with first jobs to try at home.",
+  "module": [
+   "Electrician",
+   "Plumber",
+   "Carpenter"
+  ],
+  "test": [
+   {
+    "i": "Who is allowed to work on a gas installation?",
+    "v": [
+     "Any plumber",
+     "Only licensed people",
+     "The owner"
+    ],
+    "c": 1,
+    "e": "Gas needs a separate licence, however skilled you are."
+   },
+   {
+    "i": "What do you do before closing the wall over the pipes?",
+    "v": [
+     "A pressure test",
+     "Paint",
+     "Nothing"
+    ],
+    "c": 0,
+    "e": "A dripping joint is easy to fix now and very hard later."
+   },
+   {
+    "i": "What is the best way to start in carpentry?",
+    "v": [
+     "Buy every machine",
+     "Take on a big order right away",
+     "Learn to cut straight and sharpen a chisel"
+    ],
+    "c": 2,
+    "e": "With a few good tools you can make a box and a shelf. The machines come one at a time."
+   }
+  ]
+ },
+ "casa-fara-risipa": {
+  "slug": "a-home-without-waste",
+  "nume": "A home without waste",
+  "descriere": "Sort, repair and reuse instead of throwing away.",
+  "module": [
+   "Throw it in the right place",
+   "Repair",
+   "Make something new"
+  ],
+  "test": [
+   {
+    "i": "How do you take a deposit bottle back to the shop in Romania?",
+    "v": [
+     "Crushed",
+     "Empty and not crushed, with a readable label",
+     "Without a label"
+    ],
+    "c": 1,
+    "e": "The machine reads the label. It no longer accepts a crushed bottle."
+   },
+   {
+    "i": "What do you do with frying oil?",
+    "v": [
+     "Pour it down the sink",
+     "Pour it down the toilet",
+     "Collect it in a container and hand it in"
+    ],
+    "c": 2,
+    "e": "It sets in the pipe and blocks it."
+   },
+   {
+    "i": "Which pallets are good for furniture?",
+    "v": [
+     "Those with HT on the stamp",
+     "Those with MB on the stamp",
+     "Any"
+    ],
+    "c": 0,
+    "e": "HT means heat-treated. MB means methyl bromide, a toxic gas."
+   }
+  ]
+ },
+ "coduri-si-semne": {
+  "slug": "codes-and-signs",
+  "nume": "Codes and signs",
+  "descriere": "Ways to be understood: with your fingers, with light, on the radio.",
+  "module": [
+   "When it's hard to hear",
+   "With your hands and eyes",
+   "When you ask for help"
+  ],
+  "test": [
+   {
+    "i": "How do you say the letter B on the radio?",
+    "v": [
+     "Beta",
+     "Bravo",
+     "Bob"
+    ],
+    "c": 1,
+    "e": "In the international phonetic alphabet, B is Bravo."
+   },
+   {
+    "i": "How many dots does a Braille cell have?",
+    "v": [
+     "Six",
+     "Four",
+     "Ten"
+    ],
+    "c": 0,
+    "e": "Two columns of three dots."
+   },
+   {
+    "i": "You talk to a deaf person through an interpreter. Who do you look at?",
+    "v": [
+     "The interpreter",
+     "The floor",
+     "The deaf person"
+    ],
+    "c": 2,
+    "e": "That is who you are talking to. The interpreter only passes on the message."
+   }
+  ]
+ },
+ "familie-cu-copii": {
+  "slug": "family-with-children",
+  "nume": "Family with children",
+  "descriere": "A safe home, emergencies learnt in advance and time spent together.",
+  "module": [
+   "The home and emergencies",
+   "Play",
+   "Standing on their own feet"
+  ],
+  "test": [
+   {
+    "i": "How far may a window within a child’s reach open?",
+    "v": [
+     "10 cm at most",
+     "30 cm at most",
+     "Any amount, if it has a mosquito screen"
+    ],
+    "c": 0,
+    "e": "A mosquito screen does not stop a child."
+   },
+   {
+    "i": "How long can a small child stay alone in the bath?",
+    "v": [
+     "One minute",
+     "Not at all",
+     "As long as a phone call"
+    ],
+    "c": 1,
+    "e": "A child can drown in a few centimetres of water, without a sound."
+   },
+   {
+    "i": "How do you teach a child a new chore?",
+    "v": [
+     "Give them ten at once",
+     "Use it as punishment",
+     "Show it, do it together, then they do it alone"
+    ],
+    "c": 2,
+    "e": "One chore at a time. A crooked bed is still a made bed."
+   }
+  ]
  }
 }

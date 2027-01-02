@@ -2,13 +2,14 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import QRCode from 'qrcode';
 import { Clock, Gauge, TriangleAlert, ShieldCheck } from 'lucide-react';
-import { poze, scule } from '@/lib/module';
+import { poze, scule, trasee } from '@/lib/module';
 import { adrese, cale, LOCALE, T } from '@/lib/limba';
 import Foto from '@/components/Foto';
 import Numere from '@/components/Numere';
 import { catalog, ghid, inLimbi, SITE_URL } from '@/lib/date';
 import { Actiuni, Materiale, Pasi, Terminat } from '@/components/Lucru';
 import Print from '@/components/Print';
+import Icon from '@/components/Icon';
 import Lista from '@/components/Lista';
 import { Limba, Traduce } from '@/components/Resurse';
 
@@ -50,6 +51,8 @@ export default async function Ghid({ l, slug }) {
   );
   const g = { slug: m.ro, titlu: m.titlu }, unelte = (await scule(l)).filter((s) => s.ghiduri.includes(m.ro));
   const P = await poze(), chei = (s) => P['ghid/' + m.ro + s];
+  // traseele din Academie in care apare ghidul, cu locul lui si ce urmeaza
+  const inTrasee = (await trasee(l)).map((x) => { const S = x.module.flatMap((y) => y.ghiduri).map((r) => ghiduri.find((y) => y.ro === r && y.gata)).filter(Boolean), i = S.findIndex((y) => y.ro === m.ro); return i >= 0 && { x, loc: i + 1, din: S.length, urm: S[i + 1] }; }).filter(Boolean);
   const pasi = d.pasi.map((p, i) => ({ ...p, foto: p.imagine ? undefined : chei('#' + (i + 1)) && <Foto p={chei('#' + (i + 1))} l={l} />, minute: minute(p.ro || p.text) }));
   const cuprins = [['siguranta', 'Înainte să începi', d.pericole?.length], ['materiale', 'Ce îți trebuie', d.materiale?.length], ['pasi', 'Pas cu pas', 1], ['greseli', 'Greșeli frecvente', d.greseli?.length], ['planb', 'Planul B', d.planb], ['intrebari', 'Întrebări frecvente', d.intrebari?.length], ['surse', 'Surse', 1]].filter((x) => x[2]);
   return (
@@ -85,6 +88,7 @@ export default async function Ghid({ l, slug }) {
         <Qr url={SITE_URL() + cale(l, 'ghid', slug)} titlu={t('Ghidul online')} text={t('Scanează de pe foaia printată ca să ajungi la varianta la zi.')} />
       </section>
       <section className="surse" id="surse"><h2>{t('Surse')}</h2><Surse l={l} lista={d.surse || []} />{d.maimult && <><h2>{t('Mai multe detalii')}</h2><Surse l={l} lista={d.maimult} /></>}<p>{t('Actualizat')}: {data(d.actualizat, l)}. {l !== 'ro' && t('Tradus din română cu ajutorul AI. Dacă diferă ceva, varianta în română are întâietate.') + ' '}<Link className="noprint" href={cale(l, 'contact') + '?ghid=' + m.ro}>{t('Raportează o greșeală')}</Link></p></section>
+      {inTrasee.length > 0 && <section className="noprint"><h2>{t('Învață mai departe')}</h2><ul className="urmeaza">{inTrasee.map(({ x, loc, din, urm }) => <li key={x.slug}><i className={'sem ' + x.domeniu}><Icon name={x.icon} size={26} /></i><div><Link href={cale(l, 'traseu', x.slug)}>{x.nume}</Link><p>{t('Ghidul {a} din {b}', { a: loc, b: din })}{urm && <>. {t('Urmează')}: <Link href={cale(l, 'ghid', urm.slug)}>{urm.titlu}</Link></>}</p></div></li>)}</ul></section>}
       <section className="noprint"><h2>{t('Din aceeași categorie')}</h2><Lista l={l} ghiduri={alte} /></section>
     </article>
     </div>

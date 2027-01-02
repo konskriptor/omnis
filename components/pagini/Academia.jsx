@@ -4,7 +4,7 @@ import { Bara } from '@/components/Academie';
 import { cale, T } from '@/lib/limba';
 import { meta } from '@/lib/pagina';
 import { trasee } from '@/lib/module';
-export const metaAcademia = (l) => meta(l, 'academia', 'Academia', 'Trasee de învățare pas cu pas: scule, casă, supraviețuire, prim ajutor, munte, grădină, mașină și calculator.');
+export const metaAcademia = (l) => meta(l, 'academia', 'Academia', 'Trasee de învățare pas cu pas: scule, casă, supraviețuire, prim ajutor, munte, grădină, mașină, astronomie, meserii și copii.');
 export default async function Academia({ l }) {
   const t = T(l);
   return (

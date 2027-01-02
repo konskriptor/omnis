@@ -19,7 +19,7 @@ const MENIU = {
     fata: [['/en/guides', 'Guides'], ['/en/academy', 'Academy', 'academia'], ['/en/tools', 'Tools', 'scule'], ['/en/calculators', 'Calculators', 'calcul'], ['/en/emergency', 'Emergencies']],
     rest: [['/en/garden-calendar', 'Garden calendar', 'calendar'], ['/en/navigator', 'Navigator', 'navigator'], ['/en/offline', 'Offline', 'offline'], ['/en/my-collection', 'My collection', 'stea'], ['/en/resources', 'Resources', 'resurse']],
     local: [['/en/identify', 'Identify', 'identifica']],
-    jos: [['/en', 'Home', House], ['/en/guides', 'Guides', BookOpen], ['/en/emergency', 'Emergencies', Siren], ['/en/my-collection', 'Collection', Star]],
+    jos: [['/en', 'Home', House], ['/en/guides', 'Guides', BookOpen], ['/en/emergency', 'Emergency', Siren], ['/en/my-collection', 'Collection', Star]],
     t: { principal: 'Main', multe: 'More', meniu: 'Menu', rapid: 'Quick menu', inchide: 'Close menu' },
   },
 };
