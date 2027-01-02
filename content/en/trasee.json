@@ -317,7 +317,38 @@
    "A whole meal",
    "Dough"
   ],
-  "test": []
+  "test": [
+   {
+    "i": "How long do you boil an egg for a hard yolk?",
+    "v": [
+     "10-12 minutes",
+     "3 minutes",
+     "5 minutes"
+    ],
+    "c": 0,
+    "e": "In gently boiling water. Then move it straight into cold water."
+   },
+   {
+    "i": "You left cooked rice on the stove overnight. What do you do?",
+    "v": [
+     "Heat it thoroughly",
+     "Throw it away",
+     "Rinse it and eat it cold"
+    ],
+    "c": 1,
+    "e": "It can develop a toxin that heating does not remove, even if it smells fine."
+   },
+   {
+    "i": "When do you add the borș, the souring liquid, to vegetable soup?",
+    "v": [
+     "At the start",
+     "Together with the potatoes",
+     "At the end"
+    ],
+    "c": 2,
+    "e": "The sourness keeps potatoes hard, so cook them first."
+   }
+  ]
  },
  "atelierul-celor-mici": {
   "slug": "the-little-workshop",

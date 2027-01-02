@@ -494,7 +494,38 @@
     ]
    }
   ],
-  "test": []
+  "test": [
+   {
+    "i": "Cât fierbi un ou ca gălbenușul să fie tare?",
+    "v": [
+     "10-12 minute",
+     "3 minute",
+     "5 minute"
+    ],
+    "c": 0,
+    "e": "În apă care fierbe încet. Apoi îl muți imediat în apă rece."
+   },
+   {
+    "i": "Ai uitat orezul fiert pe aragaz peste noapte. Ce faci?",
+    "v": [
+     "Îl încălzești bine",
+     "Îl arunci",
+     "Îl speli și îl mănânci rece"
+    ],
+    "c": 1,
+    "e": "Poate face o toxină care nu dispare la încălzire, chiar dacă miroase bine."
+   },
+   {
+    "i": "Când pui borșul în ciorba de legume?",
+    "v": [
+     "La început",
+     "Odată cu cartofii",
+     "La sfârșit"
+    ],
+    "c": 2,
+    "e": "Acreala ține cartofii tari, deci întâi îi fierbi pe ei."
+   }
+  ]
  },
  {
   "slug": "atelierul-celor-mici",

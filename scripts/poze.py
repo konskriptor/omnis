@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Descarca pozele alese (scripts/poze-alese.json) de pe Wikimedia Commons, le micsoreaza si scrie content/poze.json cu autorul si licenta.
-Pozele proprii: pune-le in folderul ale-mele, cu numele <slug>.jpg (poza principala) sau <slug>--3.jpg (pasul 3). Au intaietate. Datele ascunse (GPS, telefon) se sterg."""
+Pozele proprii: pune-le in folderul ale-mele, cu numele <slug>.jpg (poza principala) sau <slug>--3.jpg (pasul 3). Merg si numerele din scripts/poze-mele.json: 7.jpg sau 07.jpg. Au intaietate. Datele ascunse (GPS, telefon) se sterg."""
 import html, io, json, os, re, time, urllib.error, urllib.parse, urllib.request
 from PIL import Image, ImageOps
 API = os.environ.get('COMMONS', 'https://commons.wikimedia.org/w/api.php')
@@ -63,8 +63,15 @@ def main():
         print('ok', k, os.path.getsize(f'{C}/media/{p["f"]}') // 1024, 'KB', flush=True); time.sleep(PAUZA)
     mele = 0
     if os.path.isdir(MELE):
-        cat = {g['slug']: g['titlu'] for g in citeste(C + '/catalog.json', {})['ghiduri']}; sc = {x['slug']: x['nume'] for x in citeste(C + '/scule.json', [])}; en = citeste(C + '/en/ghiduri.json', {})
+        cat = {g['slug']: g['titlu'] for g in citeste(C + '/catalog.json', {})['ghiduri']}; sc = {x['slug']: x['nume'] for x in citeste(C + '/scule.json', [])}; en = citeste(C + '/en/ghiduri.json', {}); lista = citeste(S + '/scripts/poze-mele.json', {})
         for f in sorted(os.listdir(MELE)):
+            if re.search(r'\.hei[cf]$', f, re.I): rau.append((f, 'e HEIC, salveaz-o ca JPG')); continue
+            z = re.fullmatch(r'0*(\d+)\.(jpe?g|png|webp)', f, re.I); z = z and lista.get(z[1])
+            if z:
+                k = ('scule/' if z['slug'] in sc else 'ghid/') + z['slug']
+                try: nou[k] = {**scrie(Image.open(f'{MELE}/{f}'), k), 'autor': AUTOR, 'alt': dict(ro=z['ro'], en=z['en'])}; mele += 1
+                except OSError: rau.append((f, 'nu se poate citi'))
+                continue
             x = re.fullmatch(r'([a-z0-9-]+?)(?:--(\d+))?\.(jpe?g|png|webp)', f, re.I)
             if not x or x[1] not in (sc if x[1] in sc else cat): rau.append((f, 'nume necunoscut')); continue
             s, n = x[1], x[2]; k = ('scule/' if s in sc else 'ghid/') + s + ('#' + n if n else ''); t = sc.get(s) or cat[s]
